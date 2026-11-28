@@ -31297,9 +31297,8 @@
     "source": "manual"
   },
   "คอนดอม": {
-    "ipa": "/kʰɔːn˧.dɔːm˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰɔn˧.dɔm˥˩/",
+    "source": "manual"
   },
   "คอนดิชั่น": {
     "ipa": "/kʰɔːn˧.di˨˩.t͡ɕʰan˥˩/",
@@ -31560,9 +31559,8 @@
     "model": "claude-opus-4.6"
   },
   "คอมมิคส์": {
-    "ipa": "/kʰɔm˧.mik̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰɔm˧.mik̚˨˩/",
+    "source": "manual"
   },
   "คอมมิชชั่น": {
     "ipa": "/kʰɔm˧.mit̚˦˥.t͡ɕʰan˥˩/",
@@ -52057,9 +52055,8 @@
     "model": "claude-opus-4.6"
   },
   "ดิจิตอล": {
-    "ipa": "/di˨˩.t͡ɕi˨˩.tɔn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/di˦˥.t͡ɕi˨˩.tɔw˥˩/",
+    "source": "manual"
   },
   "ดิจิตัลลิส": {
     "ipa": "/di˨˩.t͡ɕi˨˩.tan˧.lit̚˦˥/",
@@ -76782,9 +76779,8 @@
     "model": "claude-opus-4.6"
   },
   "นิวทริโน": {
-    "ipa": "/niw˧.tʰri˦˥.noː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/niw˧.tʰri˧.noː˥˩/",
+    "source": "manual"
   },
   "นิวนอร์มัล": {
     "ipa": "/niw˧.nɔː˧.man˧/",
@@ -77068,9 +77064,8 @@
     "model": "claude-opus-4.6"
   },
   "นิโคตินิค": {
-    "ipa": "/ni˦˥.kʰoː˧.tiː˧.nik̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ni˦˥.kʰoː˧.ti˧.nik̚˨˩/",
+    "source": "manual"
   },
   "นิโคบาร์": {
     "ipa": "/ni˦˥.kʰoː˧.baː˧/",
@@ -123334,9 +123329,8 @@
     "model": "claude-opus-4.6"
   },
   "รอยัลคลิฟบีช": {
-    "ipa": "/rɔː˧.jan˧.kʰlip̚˦˥.biːt̚˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/rɔː˧.jɔw˥˩.kʰlip̚˦˥.biːt͡ɕʰ˨˩/",
+    "source": "manual"
   },
   "รอยัลตี้": {
     "ipa": "/rɔː˧.jan˧.tiː˥˩/",
@@ -123724,9 +123718,8 @@
     "model": "claude-opus-4.6"
   },
   "ระบบดิจิตอล": {
-    "ipa": "/ra˦˥.bop̚˨˩.di˨˩.t͡ɕi˨˩.tɔn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ra˦˥.bop̚˨˩.di˦˥.t͡ɕi˨˩.tɔw˥˩/",
+    "source": "manual"
   },
   "ระบบทุนนิยม": {
     "ipa": "/ra˦˥.bop̚˨˩.tʰun˧.ni˦˥.jom˧/",
@@ -144938,9 +144931,8 @@
     "model": "claude-opus-4.6"
   },
   "สตาร์สเตจ": {
-    "ipa": "/sa˨˩.taːs˥˩.teːt̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.taː˧.sa˨˩.teːt̚˨˩/",
+    "source": "manual"
   },
   "สติปัญญา": {
     "ipa": "/sa˨˩.ti˨˩.pan˧.jaː˧/",
@@ -158039,9 +158031,8 @@
     "model": "claude-opus-4.6"
   },
   "สเตเดี้ยม": {
-    "ipa": "/sa˨˩.teː˧.dia̯m˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.teː˧.dia̯m˥˩/",
+    "source": "manual"
   },
   "สเต็ดเล่อร์": {
     "ipa": "/sa˨˩.tet̚˨˩.lɤː˨˩/",
@@ -158330,9 +158321,8 @@
     "model": "claude-opus-4.6"
   },
   "สไมล์": {
-    "ipa": "/sa˨˩.maj˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.maːj˧/",
+    "source": "manual"
   },
   "สไลด์": {
     "ipa": "/sa˨˩.laj˧/",
@@ -169489,9 +169479,8 @@
     "model": "claude-opus-4.6"
   },
   "อพอลโล": {
-    "ipa": "/ʔa˨˩.pʰɔn˧.loː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔa˨˩.pʰɔn˧.loː˥˩/",
+    "source": "manual"
   },
   "อพาร์ตเมนต์": {
     "ipa": "/ʔa˨˩.pʰaːt̚˥˩.men˧/",
@@ -171644,9 +171633,8 @@
     "model": "claude-opus-4.6"
   },
   "ออปติคอล": {
-    "ipa": "/ʔɔːp̚˨˩.ti˨˩.kʰɔːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔɔp̚˦˥.ti˨˩.kʰɔw˥˩/",
+    "source": "manual"
   },
   "ออปติคัล": {
     "ipa": "/ʔɔːp̚˨˩.ti˨˩.kʰan˧/",
@@ -177099,14 +177087,12 @@
     "model": "claude-opus-4.6"
   },
   "อีสเทิร์น": {
-    "ipa": "/ʔiːt̚˨˩.tʰɤːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔiːs˦˥.tʰɤn˥˩/",
+    "source": "manual"
   },
   "อีสเทิร์นซีบอร์ด": {
-    "ipa": "/ʔiːt̚˨˩.tʰɤːn˧.siː˧.bɔːt̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔiːs˦˥.tʰɤn˥˩.siː˧.bɔːt̚˨˩/",
+    "source": "manual"
   },
   "อีหนู": {
     "ipa": "/ʔiː˧.nuː˩˩˦/",
@@ -184732,9 +184718,8 @@
     "source": "manual"
   },
   "เคเอฟซี": {
-    "ipa": "/kʰeː˧.ʔeːf˧.siː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰeː˧.ʔef˦˥.siː˧/",
+    "source": "manual"
   },
   "เคโม": {
     "ipa": "/kʰeː˧.moː˧/",
@@ -185905,9 +185890,8 @@
     "model": "claude-opus-4.6"
   },
   "เจ็ตสกี": {
-    "ipa": "/t͡ɕet̚˨˩.sa˨˩.kiː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/t͡ɕet̚˦˥.sa˨˩.kiː˧/",
+    "source": "manual"
   },
   "เจ็ท": {
     "ipa": "/t͡ɕet̚˨˩/",
@@ -195872,9 +195856,8 @@
     "model": "claude-opus-4.6"
   },
   "เพนตะไฮดรอกซิโน": {
-    "ipa": "/pʰen˧.taʔ˨˩.haj˧.drɔːk̚˥˩.si˦˥.noː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰen˧.taʔ˨˩.haj˧.drɔk̚˦˥.si˧.noː˧/",
+    "source": "manual"
   },
   "เพนตากอน": {
     "ipa": "/pʰen˧.taː˧.kɔːn˧/",
@@ -197002,9 +196985,8 @@
     "model": "claude-opus-4.6"
   },
   "เฟิร์สต์คลาส": {
-    "ipa": "/fɤːs˥˩.kʰlaːs˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/fɤːs˦˥.kʰlaːs˦˥/",
+    "source": "manual"
   },
   "เฟี้ยง": {
     "ipa": "/fia̯ŋ˦˥/",
@@ -197376,9 +197358,8 @@
     "model": "claude-opus-4.6"
   },
   "เมทิล": {
-    "ipa": "/meː˧.tʰin˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/meː˧.tʰiw˥˩/",
+    "source": "manual"
   },
   "เมทิลแอลกอฮอล์": {
     "ipa": "/meː˧.tʰin˧.ʔɛw˧.kɔː˧.hɔː˧/",
@@ -197395,9 +197376,8 @@
     "model": "claude-opus-4.6"
   },
   "เมธิล": {
-    "ipa": "/meː˧.tʰin˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/meː˧.tʰiw˥˩/",
+    "source": "manual"
   },
   "เมธี": {
     "ipa": "/meː˧.tʰiː˧/",
@@ -197434,9 +197414,8 @@
     "model": "claude-opus-4.6"
   },
   "เมมโมรี": {
-    "ipa": "/meːm˧.moː˧.riː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/mem˧.moː˧.riː˥˩/",
+    "source": "manual"
   },
   "เมมโมรี่": {
     "ipa": "/meːm˧.moː˧.riː˥˩/",
@@ -207388,9 +207367,8 @@
     "source": "manual"
   },
   "เอทิล": {
-    "ipa": "/ʔeː˧.tʰin˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔeː˧.tʰiw˥˩/",
+    "source": "manual"
   },
   "เอทิลิดีนไดอาเซเตท": {
     "ipa": "/ʔeː˧.tʰi˦˥.li˦˥.diːn˧.daj˧.ʔaː˧.seː˧.teːt̚˨˩/",
@@ -207403,7 +207381,7 @@
     "model": "claude-opus-4.6"
   },
   "เอทิลแอลกอฮอล์": {
-    "ipa": "/ʔeː˧.tʰin˧.ʔɛw˧.kɔː˧.hɔː˧/",
+    "ipa": "/ʔeː˧.tʰiw˥˩.ʔɛw˧.kɔː˧.hɔː˧/",
     "source": "manual"
   },
   "เอทิโอเปีย": {
@@ -207450,14 +207428,12 @@
     "model": "claude-opus-4.6"
   },
   "เอนดอร์ฟิน": {
-    "ipa": "/ʔeːn˧.dɔː˧.fin˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔen˧.dɔː˧.fin˧/",
+    "source": "manual"
   },
   "เอนดอร์ฟีน": {
-    "ipa": "/ʔeːn˧.dɔː˧.fiːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔen˧.dɔː˧.fiːn˧/",
+    "source": "manual"
   },
   "เอนดิ้ง": {
     "ipa": "/ʔeːn˧.diŋ˥˩/",
@@ -210397,9 +210373,8 @@
     "model": "claude-opus-4.6"
   },
   "แคลช": {
-    "ipa": "/kʰlɛːt̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰlɛːt͡ɕʰ˦˥/",
+    "source": "manual"
   },
   "แคลซีน": {
     "ipa": "/kʰɛw˧.siːn˧/",
@@ -217138,9 +217113,8 @@
     "model": "claude-opus-4.6"
   },
   "แอนดรูว์": {
-    "ipa": "/ʔɛːn˧.druː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔɛn˧.druː˧/",
+    "source": "manual"
   },
   "แอนดี้": {
     "ipa": "/ʔɛːn˧.diː˥˩/",
@@ -217173,9 +217147,8 @@
     "model": "claude-opus-4.6"
   },
   "แอนติสปาสโมดิก": {
-    "ipa": "/ʔɛːn˧.tiʔ˨˩.sa˨˩.paːt̚˨˩.moː˧.dik̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔɛn˧.tiː˥˩.sa˨˩.paːs˦˥.moː˧.dik̚˨˩/",
+    "source": "manual"
   },
   "แอนติออกซิแดนท์": {
     "ipa": "/ʔɛːn˧.tiʔ˨˩.ʔɔːk̚˨˩.si˧.dɛːn˧/",
@@ -217313,9 +217286,8 @@
     "model": "claude-opus-4.6"
   },
   "แอปพลิเคชั่น": {
-    "ipa": "/ʔɛːp̚˨˩.pʰliʔ˦˥.kʰeː˧.t͡ɕʰan˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔɛp̚˦˥.pʰliʔ˦˥.kʰeː˧.t͡ɕʰan˥˩/",
+    "source": "manual"
   },
   "แอปส์": {
     "ipa": "/ʔɛːp̚˨˩/",
@@ -217343,9 +217315,8 @@
     "model": "claude-opus-4.6"
   },
   "แอพเพริท": {
-    "ipa": "/ʔɛːp̚˨˩.pʰɤː˧.rit̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔɛp̚˦˥.pʰeː˧.rit̚˦˥/",
+    "source": "manual"
   },
   "แอฟริกัน": {
     "ipa": "/ʔɛːp̚˨˩.ri˦˥.kan˧/",
@@ -217694,9 +217665,8 @@
     "model": "claude-opus-4.6"
   },
   "แอ๊กชั่น": {
-    "ipa": "/ʔɛːk̚˦˥.t͡ɕʰan˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔɛk̚˦˥.t͡ɕʰan˥˩/",
+    "source": "manual"
   },
   "แอ๊ค": {
     "ipa": "/ʔɛːk̚˦˥/",
@@ -221958,9 +221928,8 @@
     "model": "claude-opus-4.6"
   },
   "โพลี่ฟีนอล": {
-    "ipa": "/pʰoː˧.liː˥˩.fiː˧.nɔːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰoː˧.liː˥˩.fiː˧.nɔw˥˩/",
+    "source": "manual"
   },
   "โพล่": {
     "ipa": "/pʰloː˥˩/",
@@ -225263,14 +225232,12 @@
     "model": "claude-opus-4.6"
   },
   "โฮป": {
-    "ipa": "/hoːp̚˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/hoːp̚˦˥/",
+    "source": "manual"
   },
   "โฮปเวลล์": {
-    "ipa": "/hoːp̚˥˩.weːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/hoːp̚˦˥.weːn˧/",
+    "source": "manual"
   },
   "โฮม": {
     "ipa": "/hoːm˧/",
@@ -225316,14 +225283,12 @@
     "source": "manual"
   },
   "โฮลวีต": {
-    "ipa": "/hoːn˧.wiːt̚˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/hoːw˧.wiːt̚˦˥/",
+    "source": "manual"
   },
   "โฮลวีท": {
-    "ipa": "/hoːn˧.wiːt̚˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/hoːw˧.wiːt̚˦˥/",
+    "source": "manual"
   },
   "โฮลสวีต": {
     "ipa": "/hoːn˧.sa˨˩.wiːt̚˥˩/",
@@ -227848,9 +227813,8 @@
     "model": "claude-opus-4.6"
   },
   "ไดรว์": {
-    "ipa": "/draj˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/draj˦˥/",
+    "source": "manual"
   },
   "ไดรเวอร์": {
     "ipa": "/draj˧.wɤː˥˩/",
@@ -228834,9 +228798,8 @@
     "model": "claude-opus-4.6"
   },
   "ไบรท์สไมล์": {
-    "ipa": "/braj˧.sa˨˩.maj˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/braj˧.sa˨˩.maːj˧/",
+    "source": "manual"
   },
   "ไบรอัน": {
     "ipa": "/braj˧.ʔan˧/",
@@ -229606,9 +229569,8 @@
     "source": "wiktionary"
   },
   "ไฟแนนเชียล": {
-    "ipa": "/faj˧.nɛːn˧.t͡ɕʰia̯n˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/faj˧.nɛn˧.t͡ɕʰia̯w˥˩/",
+    "source": "manual"
   },
   "ไฟแรง": {
     "ipa": "/faj˧.rɛːŋ˧/",
