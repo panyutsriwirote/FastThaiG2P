@@ -674,9 +674,8 @@
     "source": "wiktionary"
   },
   "กรณิการ์": {
-    "ipa": "/kɔːn˧.ni˦˥.kaː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ka˨˩.ra˦˥.ni˦˥.kaː˧/",
+    "source": "manual"
   },
   "กรณีจำเป็น": {
     "ipa": "/kɔː˧.ra˦˥.niː˧.t͡ɕam˧.pen˧/",
@@ -1625,9 +1624,8 @@
     "source": "wiktionary"
   },
   "กรสานต์": {
-    "ipa": "/kɔːn˧.ra˦˥.saːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kra˨˩.saːn˩˩˦/",
+    "source": "manual"
   },
   "กรสาปน": {
     "ipa": "/kɔːn˧.ra˦˥.saːp̚˨˩/",
@@ -10817,9 +10815,8 @@
     "source": "manual"
   },
   "กามราคะ": {
-    "ipa": "/kaːm˧.raː˧.kʰaʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kaːm˧.ma˦˥.raː˧.kʰaʔ˦˥/",
+    "source": "manual"
   },
   "กามวิตก": {
     "ipa": "/kaːm˧.wi˦˥.tok̚˨˩/",
@@ -14356,14 +14353,12 @@
     "model": "claude-opus-4.6"
   },
   "การิตการก": {
-    "ipa": "/kaː˧.rit̚˨˩.kaː˧.rok̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kaː˧.rit̚˦˥.ta˨˩.kaː˧.rok̚˦˥/",
+    "source": "manual"
   },
   "การิตวาจก": {
-    "ipa": "/kaː˧.rit̚˨˩.waː˧.t͡ɕok̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kaː˧.rit̚˦˥.ta˨˩.waː˧.t͡ɕok̚˨˩/",
+    "source": "manual"
   },
   "การุญ": {
     "ipa": "/kaː˧.run˧/",
@@ -15445,9 +15440,8 @@
     "source": "manual"
   },
   "กาฬปักษี": {
-    "ipa": "/kaːn˧.pak̚˨˩.siː˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kaː˧.la˦˥.pak̚˨˩.siː˩˩˦/",
+    "source": "manual"
   },
   "กาฬปักษ์": {
     "ipa": "/kaːn˧.pak̚˨˩/",
@@ -17387,9 +17381,8 @@
     "source": "manual"
   },
   "กุลธิดา": {
-    "ipa": "/kun˧.tʰi˦˥.daː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kun˧.la˦˥.tʰi˦˥.daː˧/",
+    "source": "manual"
   },
   "กุลบุตร": {
     "ipa": "/kun˧.la˦˥.but̚˨˩/",
@@ -26184,9 +26177,8 @@
     "model": "claude-opus-4.6"
   },
   "คมิกภัต": {
-    "ipa": "/kʰa˦˥.mik̚˨˩.kʰa˦˥.pʰat̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰa˦˥.mi˦˥.ka˨˩.pʰat̚˦˥/",
+    "source": "manual"
   },
   "คมเข้ม": {
     "ipa": "/kʰom˧.kʰem˥˩/",
@@ -33633,9 +33625,8 @@
     "model": "claude-opus-4.6"
   },
   "คำสร้อย": {
-    "ipa": "/kʰam˧.srɔːj˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰam˧.sɔj˥˩/",
+    "source": "manual"
   },
   "คำสอน": {
     "ipa": "/kʰam˧.sɔːn˩˩˦/",
@@ -44354,9 +44345,8 @@
     "model": "claude-opus-4.6"
   },
   "ชัยเภรี": {
-    "ipa": "/t͡ɕʰaj˧.pʰeː˧.riː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/t͡ɕʰaj˧.ja˦˥.pʰeː˧.riː˧/",
+    "source": "manual"
   },
   "ชัวชม": {
     "ipa": "/t͡ɕʰua̯˧.t͡ɕʰom˧/",
@@ -66969,9 +66959,8 @@
     "source": "wiktionary"
   },
   "ทัพสัมภาระ": {
-    "ipa": "/tʰap̚˦˥.sam˩˩˦.pʰaː˧.raʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/tʰap̚˦˥.pʰa˦˥.sam˩˩˦.pʰaː˧.raʔ˦˥/",
+    "source": "manual"
   },
   "ทัพหน้า": {
     "ipa": "/tʰap̚˦˥.naː˥˩/",
@@ -67955,9 +67944,8 @@
     "source": "manual"
   },
   "ทาสปัญญา": {
-    "ipa": "/tʰaːt̚˥˩.pan˧.jaː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/tʰaːt̚˥˩.sa˨˩.pan˧.jaː˧/",
+    "source": "manual"
   },
   "ทาเลนต์": {
     "ipa": "/tʰaː˧.len˧/",
@@ -72863,9 +72851,8 @@
     "source": "wiktionary"
   },
   "นพกะ": {
-    "ipa": "/nop̚˦˥.pa˨˩.kaʔ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/nop̚˦˥.pʰa˦˥.kaʔ˨˩/",
+    "source": "manual"
   },
   "นพค.": {
     "ipa": "/nɔː˧.pʰɔː˧.kʰɔː˧/",
@@ -75640,9 +75627,8 @@
     "source": "wiktionary"
   },
   "นาวิกโยธิน": {
-    "ipa": "/naː˧.wik̚˦˥.joː˧.tʰin˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/naː˧.wik̚˦˥.ka˨˩.joː˧.tʰin˧/",
+    "source": "manual"
   },
   "นาวิน": {
     "ipa": "/naː˧.win˧/",
@@ -76244,9 +76230,8 @@
     "model": "claude-opus-4.6"
   },
   "นิยยานะ": {
-    "ipa": "/nij˦˥.jaː˧.naʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ni˦˥.ja˦˥.jaː˧.na˦˥/",
+    "source": "manual"
   },
   "นิยยานิก": {
     "ipa": "/ni˦˥.ja˦˥.jaː˧.ni˦˥.ka˨˩/",
@@ -78622,9 +78607,8 @@
     "model": "claude-opus-4.6"
   },
   "บทบงกช": {
-    "ipa": "/bot̚˨˩.boŋ˧.kot̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/bot̚˨˩.tʰa˦˥.boŋ˧.kot̚˨˩/",
+    "source": "manual"
   },
   "บทบงสุ์": {
     "ipa": "/bot̚˨˩.boŋ˧/",
@@ -82501,9 +82485,8 @@
     "model": "claude-opus-4.6"
   },
   "บุญนิธิ": {
-    "ipa": "/bun˧.ni˦˥.tʰi˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/bun˧.ja˦˥.ni˦˥.tʰi˦˥/",
+    "source": "manual"
   },
   "บุญบาป": {
     "ipa": "/bun˧.baːp̚˨˩/",
@@ -82807,9 +82790,8 @@
     "model": "claude-opus-4.6"
   },
   "บุราณทุติยิกา": {
-    "ipa": "/bu˨˩.raːn˧.tʰu˦˥.ti˨˩.ji˦˥.kaː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/bu˨˩.raː˧.na˦˥.tʰu˦˥.ti˨˩.ji˦˥.kaː˧/",
+    "source": "manual"
   },
   "บุรินทร์": {
     "ipa": "/bu˨˩.rin˧/",
@@ -84347,9 +84329,8 @@
     "model": "claude-opus-4.6"
   },
   "ปฏิภาณปฏิสัมภิทา": {
-    "ipa": "/pa˨˩.ti˨˩.pʰaːn˧.pa˨˩.ti˨˩.sam˩˩˦.pʰi˦˥.tʰaː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pa˨˩.ti˨˩.pʰaː˧.na˦˥.pa˨˩.ti˨˩.sam˩˩˦.pʰi˦˥.tʰaː˧/",
+    "source": "manual"
   },
   "ปฏิภาณโวหาร": {
     "ipa": "/pa˨˩.ti˨˩.pʰaːn˧.woː˧.haːn˩˩˦/",
@@ -85671,9 +85652,8 @@
     "model": "claude-opus-4.6"
   },
   "ประถมจินดา": {
-    "ipa": "/pra˨˩.tʰom˩˩˦.t͡ɕin˧.daː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pra˨˩.tʰom˩˩˦.ma˦˥.t͡ɕin˧.daː˧/",
+    "source": "manual"
   },
   "ประทบ": {
     "ipa": "/pra˨˩.tʰop̚˦˥/",
@@ -87089,14 +87069,12 @@
     "model": "claude-opus-4.6"
   },
   "ปรัตยนต์": {
-    "ipa": "/prat̚˨˩.ja˧.jon˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/prat̚˨˩.ta˨˩.jon˧/",
+    "source": "manual"
   },
   "ปรัตยักษ์": {
-    "ipa": "/prat̚˨˩.ja˧.jak̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/prat̚˨˩.ta˨˩.jak̚˨˩/",
+    "source": "manual"
   },
   "ปรัตยันต์": {
     "ipa": "/prat̚˨˩.jan˧/",
@@ -87625,18 +87603,16 @@
     "source": "manual"
   },
   "ปริยรณ": {
-    "ipa": "/pa˨˩.ri˨˩.ja˦˥.ron˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pri˨˩.ja˦˥.ron˧/",
+    "source": "manual"
   },
   "ปริยวาท": {
     "ipa": "/pa˨˩.ri˨˩.ja˦˥.waːt̚˥˩/",
     "source": "manual"
   },
   "ปริยวาที": {
-    "ipa": "/pa˨˩.ri˨˩.ja˦˥.waː˧.tʰiː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pri˨˩.ja˦˥.waː˧.tʰiː˧/",
+    "source": "manual"
   },
   "ปริยัติ": {
     "ipa": "/pa˨˩.ri˦˥.jat̚˦˥/",
@@ -89745,9 +89721,8 @@
     "source": "manual"
   },
   "ปัจฉิมวาจา": {
-    "ipa": "/pat̚˨˩.t͡ɕʰim˩˩˦.waː˧.t͡ɕaː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pat̚˨˩.t͡ɕʰim˩˩˦.ma˦˥.waː˧.t͡ɕaː˧/",
+    "source": "manual"
   },
   "ปัจถรณ์": {
     "ipa": "/pat̚˨˩.t͡ɕa˨˩.tʰɔːn˩˩˦/",
@@ -89769,14 +89744,12 @@
     "model": "claude-opus-4.6"
   },
   "ปัจเจกบุคคล": {
-    "ipa": "/pat̚˨˩.t͡ɕeːk̚˨˩.buk̚˨˩.kʰon˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pat̚˨˩.t͡ɕeːk̚˨˩.ka˨˩.buk̚˨˩.kʰon˧/",
+    "source": "manual"
   },
   "ปัจเจกพุทธะ": {
-    "ipa": "/pat̚˨˩.t͡ɕeːk̚˨˩.pʰut̚˦˥.tʰaʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pat̚˨˩.t͡ɕeːk̚˨˩.ka˨˩.pʰut̚˦˥.tʰaʔ˦˥/",
+    "source": "manual"
   },
   "ปัจเจกภาพ": {
     "ipa": "/pat̚˨˩.t͡ɕeːk̚˨˩.pʰaːp̚˥˩/",
@@ -93597,9 +93570,8 @@
     "model": "claude-opus-4.6"
   },
   "ผมแกละ": {
-    "ipa": "/pʰom˩˩˦.kɛː˨˩.laʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰom˩˩˦.klɛ˨˩/",
+    "source": "manual"
   },
   "ผมโป่ง": {
     "ipa": "/pʰom˩˩˦.poːŋ˨˩/",
@@ -103984,9 +103956,8 @@
     "model": "claude-opus-4.6"
   },
   "พัฒกี": {
-    "ipa": "/pʰat̚˦˥.ta˨˩.kiː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰat̚˦˥.tʰa˦˥.kiː˧/",
+    "source": "manual"
   },
   "พัฒนะ": {
     "ipa": "/pʰat̚˦˥.tʰa˦˥.naʔ˦˥/",
@@ -105340,9 +105311,8 @@
     "model": "claude-opus-4.6"
   },
   "พินอบพิเทา": {
-    "ipa": "/pʰin˧.ʔɔp̚˨˩.pʰiʔ˨˩.tʰaw˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰi˦˥.nɔːp̚˥˩.pʰi˦˥.tʰaw˧/",
+    "source": "manual"
   },
   "พินัยหลวง": {
     "ipa": "/pʰi˦˥.naj˧.lua̯ŋ˩˩˦/",
@@ -108643,9 +108613,8 @@
     "model": "claude-opus-4.6"
   },
   "ภรตศาสตร์": {
-    "ipa": "/pʰa˦˥.rot̚˦˥.sa˨˩.saːt̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰa˦˥.rot̚˦˥.ta˨˩.saːt̚˨˩/",
+    "source": "manual"
   },
   "ภรรดร": {
     "ipa": "/pʰan˧.dɔːn˧/",
@@ -110800,9 +110769,8 @@
     "model": "claude-opus-4.6"
   },
   "มธุกรี": {
-    "ipa": "/ma˦˥.tʰu˦˥.kriː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ma˦˥.tʰu˦˥.ka˨˩.riː˧/",
+    "source": "manual"
   },
   "มธุการี": {
     "ipa": "/ma˦˥.tʰu˦˥.kaː˧.riː˧/",
@@ -110835,9 +110803,8 @@
     "source": "manual"
   },
   "มธุมิศร": {
-    "ipa": "/ma˦˥.tʰu˦˥.mi˦˥.sɔːn˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ma˦˥.tʰu˦˥.mit̚˦˥/",
+    "source": "manual"
   },
   "มธุร": {
     "ipa": "/ma˦˥.tʰu˦˥.ra˦˥/",
@@ -116394,9 +116361,8 @@
     "source": "manual"
   },
   "มุขปาฐะ": {
-    "ipa": "/muk̚˦˥.paː˧.tʰaʔ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/muk̚˦˥.kʰa˨˩.paː˧.tʰaʔ˨˩/",
+    "source": "manual"
   },
   "มุขย": {
     "ipa": "/muk̚˦˥.kʰa˨˩.jaʔ˦˥/",
@@ -116552,9 +116518,8 @@
     "source": "manual"
   },
   "มุทริกา": {
-    "ipa": "/mut̚˦˥.ri˦˥.kaː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/mut̚˦˥.tʰri˦˥.kaː˧/",
+    "source": "manual"
   },
   "มุทะลุ": {
     "ipa": "/mu˦˥.tʰa˦˥.luʔ˦˥/",
@@ -118055,9 +118020,8 @@
     "model": "claude-opus-4.6"
   },
   "ยอดสร้อย": {
-    "ipa": "/jɔːt̚˥˩.sɔːj˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/jɔːt̚˥˩.sɔj˥˩/",
+    "source": "manual"
   },
   "ยอดอก": {
     "ipa": "/jɔːt̚˥˩.ʔok̚˨˩/",
@@ -119198,9 +119162,8 @@
     "model": "claude-opus-4.6"
   },
   "ยาวชีวิก": {
-    "ipa": "/jaːw˧.t͡ɕʰiː˧.wik̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/jaː˧.wa˦˥.t͡ɕʰiː˧.wik̚˦˥/",
+    "source": "manual"
   },
   "ยาวบั่น สั้นต่อ": {
     "ipa": "/jaːw˧.ban˥˩.san˥˩.tɔː˨˩/",
@@ -121692,14 +121655,12 @@
     "model": "claude-opus-4.6"
   },
   "รถปุงคพ": {
-    "ipa": "/rot̚˦˥.puŋ˧.kʰop̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ra˦˥.tʰa˨˩.puŋ˧.kʰop̚˦˥/",
+    "source": "manual"
   },
   "รถปุงควะ": {
-    "ipa": "/rot̚˦˥.puŋ˧.kʰa˦˥.waʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ra˦˥.tʰa˨˩.puŋ˧.kʰa˦˥.waʔ˦˥/",
+    "source": "manual"
   },
   "รถพระที่นั่ง": {
     "ipa": "/rot̚˦˥.pʰra˦˥.tʰiː˥˩.naŋ˥˩/",
@@ -124244,9 +124205,8 @@
     "model": "claude-opus-4.6"
   },
   "รังสรัง": {
-    "ipa": "/raŋ˧.sa˨˩.raŋ˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/raŋ˧.saŋ˩˩˦/",
+    "source": "manual"
   },
   "รังสฤษฏ์": {
     "ipa": "/raŋ˧.sa˨˩.rit̚˨˩/",
@@ -131189,9 +131149,8 @@
     "model": "claude-opus-4.6"
   },
   "ลักสร้อย": {
-    "ipa": "/lak̚˦˥.sɔːj˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/lak̚˦˥.sɔj˥˩/",
+    "source": "manual"
   },
   "ลักสี": {
     "ipa": "/lak̚˦˥.siː˩˩˦/",
@@ -138232,9 +138191,8 @@
     "model": "claude-opus-4.6"
   },
   "วาณิชกะ": {
-    "ipa": "/waː˧.nit̚˦˥.t͡ɕa˨˩.kaʔ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/waː˧.nit̚˦˥.t͡ɕʰa˦˥.kaʔ˨˩/",
+    "source": "manual"
   },
   "วาณิชธนกิจ": {
     "ipa": "/waː˧.nit̚˦˥.tʰa˦˥.na˦˥.kit̚˨˩/",
@@ -138541,9 +138499,8 @@
     "source": "wiktionary"
   },
   "วาลกัมพล": {
-    "ipa": "/waːn˧.kam˧.pʰon˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/waː˧.la˦˥.kam˧.pʰon˧/",
+    "source": "manual"
   },
   "วาลธิ": {
     "ipa": "/waːn˧.tʰiʔ˦˥/",
@@ -145583,9 +145540,8 @@
     "model": "claude-opus-4.6"
   },
   "สมจารี": {
-    "ipa": "/som˩˩˦.t͡ɕaː˧.riː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.ma˦˥.t͡ɕaː˧.riː˧/",
+    "source": "manual"
   },
   "สมช.": {
     "ipa": "/sɔː˩˩˦.mɔː˧.t͡ɕʰɔː˧/",
@@ -146786,19 +146742,16 @@
     "model": "claude-opus-4.6"
   },
   "สรดัก": {
-    "ipa": "/sa˨˩.ra˦˥.dak̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sra˨˩.dak̚˨˩/",
+    "source": "manual"
   },
   "สรดึ่น": {
-    "ipa": "/sa˨˩.ra˦˥.dɯn˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sra˨˩.dɯn˨˩/",
+    "source": "manual"
   },
   "สรดื่น": {
-    "ipa": "/sa˨˩.ra˦˥.dɯːn˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sra˨˩.dɯːn˥˩/",
+    "source": "manual"
   },
   "สรตะ": {
     "ipa": "/sa˨˩.ra˦˥.taʔ˨˩/",
@@ -146806,14 +146759,12 @@
     "model": "claude-opus-4.6"
   },
   "สรตัก": {
-    "ipa": "/sa˨˩.ra˦˥.tak̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sra˨˩.tak̚˨˩/",
+    "source": "manual"
   },
   "สรทึง": {
-    "ipa": "/sa˨˩.ra˦˥.tʰɯŋ˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sra˨˩.tʰɯŋ˧/",
+    "source": "manual"
   },
   "สรนุก": {
     "ipa": "/sa˨˩.ra˦˥.nuk̚˦˥/",
@@ -146831,9 +146782,8 @@
     "model": "claude-opus-4.6"
   },
   "สรบับ": {
-    "ipa": "/sa˨˩.ra˦˥.bap̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sra˨˩.bap̚˨˩/",
+    "source": "manual"
   },
   "สรพะ": {
     "ipa": "/sa˨˩.ra˦˥.pʰaʔ˦˥/",
@@ -147023,9 +146973,8 @@
     "model": "claude-opus-4.6"
   },
   "สระคราญ": {
-    "ipa": "/sa˨˩.kʰraːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sra˨˩.kʰraːn˧/",
+    "source": "manual"
   },
   "สระดะ": {
     "ipa": "/sa˨˩.raʔ˦˥.daʔ˨˩/",
@@ -147033,9 +146982,8 @@
     "model": "claude-opus-4.6"
   },
   "สระท้อน": {
-    "ipa": "/sa˨˩.tʰɔːn˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sra˨˩.tʰɔːn˦˥/",
+    "source": "manual"
   },
   "สระประสม": {
     "ipa": "/sa˨˩.ra˨˩.pra˨˩.som˩˩˦/",
@@ -147048,9 +146996,8 @@
     "model": "claude-opus-4.6"
   },
   "สระพรั่ง": {
-    "ipa": "/sa˨˩.pʰraŋ˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sra˨˩.pʰraŋ˥˩/",
+    "source": "manual"
   },
   "สระยายโสม": {
     "ipa": "/sa˨˩.jaːj˧.soːm˩˩˦/",
@@ -147063,19 +147010,16 @@
     "model": "claude-opus-4.6"
   },
   "สระสม": {
-    "ipa": "/sa˨˩.som˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sra˨˩.som˩˩˦/",
+    "source": "manual"
   },
   "สระอาด": {
-    "ipa": "/sa˨˩.ʔaːt̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sra˨˩.ʔaːt̚˨˩/",
+    "source": "manual"
   },
   "สระอื้น": {
-    "ipa": "/sa˨˩.ʔɯːn˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sra˨˩.ʔɯːn˥˩/",
+    "source": "manual"
   },
   "สระเดี่ยว": {
     "ipa": "/sa˨˩.ra˨˩.dia̯w˨˩/",
@@ -147196,14 +147140,12 @@
     "model": "claude-opus-4.6"
   },
   "สรแทบ": {
-    "ipa": "/sɔː˧.ra˦˥.tʰɛːp̚˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sra˨˩.tʰɛːp̚˥˩/",
+    "source": "manual"
   },
   "สรไน": {
-    "ipa": "/sɔ˧.ra˦˥.naj˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sra˨˩.naj˧/",
+    "source": "manual"
   },
   "สร่ง": {
     "ipa": "/sa˨˩.roŋ˨˩/",
@@ -147215,63 +147157,52 @@
     "model": "claude-opus-4.6"
   },
   "สร้อยทอง": {
-    "ipa": "/sɔːj˥˩.tʰɔːŋ˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sɔj˥˩.tʰɔːŋ˧/",
+    "source": "manual"
   },
   "สร้อยทะแย": {
-    "ipa": "/sɔːj˥˩.tʰa˦˥.jɛː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sɔj˥˩.tʰa˦˥.jɛː˧/",
+    "source": "manual"
   },
   "สร้อยนกเขา": {
-    "ipa": "/sɔːj˥˩.nok̚˦˥.kʰaw˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sɔj˥˩.nok̚˦˥.kʰaw˩˩˦/",
+    "source": "manual"
   },
   "สร้อยน้ำผึ้ง": {
-    "ipa": "/sɔːj˥˩.naːm˦˥.pʰɯŋ˥˩/",
+    "ipa": "/sɔj˥˩.naːm˦˥.pʰɯŋ˥˩/",
     "source": "manual"
   },
   "สร้อยปากหมู": {
-    "ipa": "/sɔːj˥˩.paːk̚˨˩.muː˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sɔj˥˩.paːk̚˨˩.muː˩˩˦/",
+    "source": "manual"
   },
   "สร้อยระย้า": {
-    "ipa": "/sɔːj˥˩.ra˦˥.jaː˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sɔj˥˩.ra˦˥.jaː˦˥/",
+    "source": "manual"
   },
   "สร้อยสน": {
-    "ipa": "/sɔːj˥˩.son˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sɔj˥˩.son˩˩˦/",
+    "source": "manual"
   },
   "สร้อยสนตัด": {
-    "ipa": "/sɔːj˥˩.son˩˩˦.tat̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sɔj˥˩.son˩˩˦.tat̚˨˩/",
+    "source": "manual"
   },
   "สร้อยอินทนิล": {
-    "ipa": "/sɔːj˥˩.ʔin˧.tʰa˦˥.nin˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sɔj˥˩.ʔin˧.tʰa˦˥.nin˧/",
+    "source": "manual"
   },
   "สร้อยอีร้า": {
-    "ipa": "/sɔːj˥˩.ʔiː˧.raː˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sɔj˥˩.ʔiː˧.raː˦˥/",
+    "source": "manual"
   },
   "สร้อยอ่อน": {
-    "ipa": "/sɔːj˥˩.ʔɔːn˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sɔj˥˩.ʔɔːn˨˩/",
+    "source": "manual"
   },
   "สร้อยเศร้า": {
-    "ipa": "/sɔːj˥˩.saw˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sɔj˥˩.saw˥˩/",
+    "source": "manual"
   },
   "สร้างกรรม": {
     "ipa": "/saːŋ˥˩.kam˧/",
@@ -152253,9 +152184,8 @@
     "source": "manual"
   },
   "สายสร้อย": {
-    "ipa": "/saːj˩˩˦.sɔːj˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/saːj˩˩˦.sɔj˥˩/",
+    "source": "manual"
   },
   "สายสลิง": {
     "ipa": "/saːj˩˩˦.sa˨˩.liŋ˩˩˦/",
@@ -165179,9 +165109,8 @@
     "model": "claude-opus-4.6"
   },
   "หางกวัก": {
-    "ipa": "/haːŋ˩˩˦.kwa˨˩.ʔek̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/haːŋ˩˩˦.kwak̚˨˩/",
+    "source": "manual"
   },
   "หางกะลวย": {
     "ipa": "/haːŋ˩˩˦.ka˨˩.lua̯j˧/",
@@ -175079,19 +175008,16 @@
     "model": "claude-opus-4.6"
   },
   "อินทรวงศ์": {
-    "ipa": "/ʔin˧.tʰɔːn˧.ra˦˥.woŋ˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔin˧.tʰra˦˥.woŋ˧/",
+    "source": "manual"
   },
   "อินทรวิเชียร": {
-    "ipa": "/ʔin˧.tʰɔːn˧.wi˦˥.t͡ɕʰia̯n˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔin˧.tʰra˦˥.wi˦˥.t͡ɕʰia̯n˧/",
+    "source": "manual"
   },
   "อินทรศักดิ์": {
-    "ipa": "/ʔin˧.tʰɔːn˧.ra˦˥.sak̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔin˧.tʰra˦˥.sak̚˨˩/",
+    "source": "manual"
   },
   "อินทรา": {
     "ipa": "/ʔin˧.tʰraː˧/",
@@ -178061,9 +177987,8 @@
     "source": "manual"
   },
   "อเสขบุคคล": {
-    "ipa": "/ʔa˨˩.seːk̚˨˩.buk̚˨˩.kʰon˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔa˨˩.seː˩˩˦.kʰa˨˩.buk̚˨˩.kʰon˧/",
+    "source": "manual"
   },
   "อเสขะ": {
     "ipa": "/ʔa˨˩.seːk̚˨˩.kʰaʔ˨˩/",
@@ -184346,9 +184271,8 @@
     "model": "claude-opus-4.6"
   },
   "เจตพังคี": {
-    "ipa": "/t͡ɕeːt̚˨˩.pʰaŋ˧.kʰiː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/t͡ɕeːt̚˨˩.ta˨˩.pʰaŋ˧.kʰiː˧/",
+    "source": "manual"
   },
   "เจตภูต": {
     "ipa": "/t͡ɕeːt̚˨˩.ta˨˩.pʰuːt̚˥˩/",
@@ -191933,14 +191857,12 @@
     "source": "manual"
   },
   "เปรตวิษัย": {
-    "ipa": "/preːt̚˨˩.wi˦˥.saj˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/preːt̚˨˩.ta˨˩.wi˦˥.saj˩˩˦/",
+    "source": "manual"
   },
   "เปรตวิสัย": {
-    "ipa": "/preːt̚˨˩.wi˦˥.saj˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/preːt̚˨˩.ta˨˩.wi˦˥.saj˩˩˦/",
+    "source": "manual"
   },
   "เปรม": {
     "ipa": "/preːm˧/",
@@ -206072,9 +205994,8 @@
     "model": "claude-opus-4.6"
   },
   "เอกัคตา": {
-    "ipa": "/ʔeː˧.kat̚˨˩.ta˨˩.taː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔeː˧.kak̚˨˩.kʰa˦˥.taː˧/",
+    "source": "manual"
   },
   "เอกังสพยากรณ์": {
     "ipa": "/ʔeː˧.kaŋ˧.sa˨˩.pʰa˦˥.jaː˧.kɔːn˧/",
@@ -220826,9 +220747,8 @@
     "model": "claude-opus-4.6"
   },
   "โภคยทรัพย์": {
-    "ipa": "/pʰoːk̚˥˩.ka˨˩.ja˦˥.sap̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰoːk̚˥˩.kʰa˦˥.ja˦˥.sap̚˦˥/",
+    "source": "manual"
   },
   "โภคะ": {
     "ipa": "/pʰoː˧.kʰaʔ˦˥/",
@@ -221574,9 +221494,8 @@
     "model": "claude-opus-4.6"
   },
   "โรคนิทาน": {
-    "ipa": "/roːk̚˥˩.ni˦˥.tʰaːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/roː˧.kʰa˦˥.ni˦˥.tʰaːn˧/",
+    "source": "manual"
   },
   "โรคประจำตัว": {
     "ipa": "/roːk̚˥˩.pra˨˩.t͡ɕam˧.tua̯˧/",
@@ -222269,9 +222188,8 @@
     "model": "claude-opus-4.6"
   },
   "โลกสถิติ": {
-    "ipa": "/loːk̚˥˩.sa˨˩.tʰi˨˩.tiʔ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/loː˧.ka˨˩.sa˨˩.tʰi˨˩.tiʔ˨˩/",
+    "source": "manual"
   },
   "โลกหน้า": {
     "ipa": "/loːk̚˥˩.naː˥˩/",
@@ -222769,19 +222687,16 @@
     "source": "manual"
   },
   "โศรณิ": {
-    "ipa": "/soː˧.ra˦˥.niʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sroː˩˩˦.ni˦˥/",
+    "source": "manual"
   },
   "โศรณี": {
-    "ipa": "/soː˧.ra˦˥.niː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sroː˩˩˦.niː˧/",
+    "source": "manual"
   },
   "โศรดา": {
-    "ipa": "/soː˧.ra˦˥.daː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sroː˩˩˦.daː˧/",
+    "source": "manual"
   },
   "โศรตร": {
     "ipa": "/sroːt̚˨˩/",
@@ -223525,9 +223440,8 @@
     "model": "claude-opus-4.6"
   },
   "โอปปาติกะ": {
-    "ipa": "/ʔoːp̚˨˩.paː˧.ti˨˩.kaʔ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔoː˧.pa˨˩.paː˧.ti˨˩.ka˨˩/",
+    "source": "manual"
   },
   "โอพีดี": {
     "ipa": "/ʔoː˧.pʰiː˧.diː˧/",
@@ -226986,9 +226900,8 @@
     "model": "claude-opus-4.6"
   },
   "ไตรภูมิ": {
-    "ipa": "/traj˧.pʰuː˧.miʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/traj˧.pʰuːm˧/",
+    "source": "manual"
   },
   "ไตรย": {
     "ipa": "/traj˧/",
@@ -309664,10 +309577,6 @@
   },
   "นาบอน": {
     "ipa": "/naː˧.bɔːn˧/",
-    "source": "wiktionary"
-  },
-  "นิคมคำสร้อย": {
-    "ipa": "/ni˦˥.kʰom˧.kʰam˧.sɔj˥˩/",
     "source": "wiktionary"
   },
   "นิคมน้ำอูน": {
