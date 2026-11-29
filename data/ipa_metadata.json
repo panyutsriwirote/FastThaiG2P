@@ -138005,7 +138005,7 @@
   },
   "วาทย": {
     "ipa": "/waː˧.tʰa˦˥.ja˦˥/",
-    "source": "manual"
+    "source": "wiktionary"
   },
   "วาทย์": {
     "ipa": "/waːt̚˥˩/",
@@ -145898,11 +145898,12 @@
   },
   "สมีปะ": {
     "ipa": "/sa˨˩.miː˧.paʔ˨˩/",
-    "source": "manual"
+    "source": "generated",
+    "model": "claude-opus-4.6"
   },
   "สมีระ": {
     "ipa": "/sa˨˩.miː˧.raʔ˦˥/",
-    "source": "manual"
+    "source": "wiktionary"
   },
   "สมุก": {
     "ipa": "/sa˨˩.muk̚˨˩/",
@@ -147693,7 +147694,8 @@
   },
   "สวาตี": {
     "ipa": "/sa˨˩.waː˧.tiː˧/",
-    "source": "manual"
+    "source": "generated",
+    "model": "claude-opus-4.6"
   },
   "สวาบ": {
     "ipa": "/sa˨˩.waːp̚˨˩/",
@@ -167871,7 +167873,8 @@
   },
   "อนุศาสนาจารย์": {
     "ipa": "/ʔa˨˩.nu˦˥.saːt̚˨˩.sa˨˩.naː˧.t͡ɕaːn˧/",
-    "source": "manual"
+    "source": "generated",
+    "model": "claude-opus-4.6"
   },
   "อนุศาสน์": {
     "ipa": "/ʔa˨˩.nu˦˥.saːt̚˨˩/",
@@ -176165,7 +176168,7 @@
   },
   "อุคห": {
     "ipa": "/ʔuk̚˨˩.kʰa˦˥.ha˨˩/",
-    "source": "manual"
+    "source": "wiktionary"
   },
   "อุคหนิมิต": {
     "ipa": "/ʔuk̚˨˩.kʰa˦˥.ha˨˩.ni˦˥.mit̚˦˥/",
@@ -185318,7 +185321,7 @@
   },
   "เชษฐ": {
     "ipa": "/t͡ɕʰeːt̚˥˩.tʰa˨˩/",
-    "source": "manual"
+    "source": "wiktionary"
   },
   "เชษฐมาส": {
     "ipa": "/t͡ɕʰeːt̚˥˩.tʰa˨˩.maːt̚˥˩/",
@@ -273512,7 +273515,9 @@
   },
   "อาขยาน": {
     "ipa": "/ʔaː˧.kʰa˨˩.jaːn˩˩˦/",
-    "source": "manual"
+    "source": "wiktionary",
+    "pos": "noun",
+    "origin": "pali-sanskrit"
   },
   "ลูกอ๊อด": {
     "ipa": "/luːk̚˥˩.ʔɔːt̚˦˥/",
@@ -285385,7 +285390,8 @@
   },
   "คลุมเครือ": {
     "ipa": "/kʰlum˧.kʰrɯa̯˧/",
-    "source": "manual"
+    "source": "wiktionary",
+    "pos": "adj"
   },
   "กำกวม": {
     "ipa": "/kam˧.kua̯m˧/",
@@ -291716,7 +291722,8 @@
   },
   "เกษตรศาสตร์": {
     "ipa": "/ka˨˩.seːt̚˨˩.tra˨˩.saːt̚˨˩/",
-    "source": "manual"
+    "source": "wiktionary",
+    "pos": "noun"
   },
   "ปมด้อย": {
     "ipa": "/pom˧.dɔj˥˩/",
