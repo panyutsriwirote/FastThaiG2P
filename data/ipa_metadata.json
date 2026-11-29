@@ -3341,7 +3341,7 @@
     "model": "claude-opus-4.6"
   },
   "กระบวนฝรั่ง": {
-    "ipa": "/kra˨˩.bua̯n˧.fa˨˩.raŋ˨˩/",
+    "ipa": "/kra˨˩.bua̯n˧.fa˦˥.raŋ˨˩/",
     "source": "manual"
   },
   "กระบวนเพลง": {
@@ -6869,9 +6869,8 @@
     "model": "claude-opus-4.6"
   },
   "กลอเรีย": {
-    "ipa": "/klɔː˧.riː˧.jaː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/klɔː˧.ria̯˧/",
+    "source": "manual"
   },
   "กลัก": {
     "ipa": "/klak̚˨˩/",
@@ -18824,9 +18823,8 @@
     "model": "claude-opus-4.6"
   },
   "ขนมปังฝรั่งเศส": {
-    "ipa": "/kʰa˨˩.nom˩˩˦.paŋ˧.fa˨˩.raŋ˨˩.seːt̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰa˨˩.nom˩˩˦.paŋ˧.fa˦˥.raŋ˨˩.seːt̚˨˩/",
+    "source": "manual"
   },
   "ขนมปังหน้าหมู": {
     "ipa": "/kʰa˨˩.nom˩˩˦.paŋ˧.naː˥˩.muː˩˩˦/",
@@ -26806,9 +26804,8 @@
     "model": "claude-opus-4.6"
   },
   "คริสตินา": {
-    "ipa": "/kʰrit̚˦˥.sa˨˩.tiː˧.naː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰris˦˥.tiː˧.naː˥˩/",
+    "source": "manual"
   },
   "คริสต์ศตวรรษ": {
     "ipa": "/kʰrit̚˦˥.sa˨˩.ta˨˩.wat̚˦˥/",
@@ -31125,9 +31122,8 @@
     "source": "wiktionary"
   },
   "คองคอร์ด": {
-    "ipa": "/kʰɔːŋ˧.kʰɔːt̚˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰɔŋ˧.kʰɔːt̚˨˩/",
+    "source": "manual"
   },
   "คองเกรส": {
     "ipa": "/kʰɔːŋ˧.kreːs˨˩/",
@@ -31287,9 +31283,8 @@
     "model": "claude-opus-4.6"
   },
   "คอนเวิร์ส": {
-    "ipa": "/kʰɔːn˧.wɤːs˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰɔn˧.wɤːt̚˨˩/",
+    "source": "manual"
   },
   "คอนเสิร์ท": {
     "ipa": "/kʰɔːn˧.sɤːt̚˨˩/",
@@ -31336,9 +31331,8 @@
     "model": "claude-opus-4.6"
   },
   "คอนโดมิเนียม": {
-    "ipa": "/kʰɔn˧.doː˧.mi˦˥.nia̯m˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰɔn˧.doː˧.mi˧.nia̯m˥˩/",
+    "source": "manual"
   },
   "คอนโทรล": {
     "ipa": "/kʰɔn˧.tʰroːw˧/",
@@ -31418,14 +31412,12 @@
     "model": "claude-opus-4.6"
   },
   "คอมฟอร์ต": {
-    "ipa": "/kʰɔm˧.fɔːt̚˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰɔm˧.fɔːt̚˨˩/",
+    "source": "manual"
   },
   "คอมฟอร์ท": {
-    "ipa": "/kʰɔm˧.fɔːt̚˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰɔm˧.fɔːt̚˨˩/",
+    "source": "manual"
   },
   "คอมมอนส์": {
     "ipa": "/kʰɔm˧.mɔːn˧/",
@@ -31669,9 +31661,8 @@
     "model": "claude-opus-4.6"
   },
   "คอลัมนิสต์": {
-    "ipa": "/kʰɔː˧.lam˧.nit̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰɔː˧.lam˥˩.nis˦˥/",
+    "source": "manual"
   },
   "คอลเกต": {
     "ipa": "/kʰɔw˧.keːt̚˨˩/",
@@ -45860,9 +45851,8 @@
     "model": "claude-opus-4.6"
   },
   "ชิลลิงออสเตรีย": {
-    "ipa": "/t͡ɕʰin˧.liŋ˧.ʔɔːs˨˩.treː˧.jaː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/t͡ɕʰin˧.liŋ˥˩.ʔɔːs˦˥.tria̯˧/",
+    "source": "manual"
   },
   "ชิลลิงเคนยา": {
     "ipa": "/t͡ɕʰin˧.liŋ˧.kʰeːn˧.ja˥˩/",
@@ -45985,7 +45975,7 @@
     "model": "claude-opus-4.6"
   },
   "ชีฝรั่ง": {
-    "ipa": "/t͡ɕʰiː˧.fa˨˩.raŋ˨˩/",
+    "ipa": "/t͡ɕʰiː˧.fa˦˥.raŋ˨˩/",
     "source": "manual"
   },
   "ชีพจรลงเท้า": {
@@ -48272,9 +48262,8 @@
     "model": "claude-opus-4.6"
   },
   "ซัลฟิวริก": {
-    "ipa": "/san˧.fiw˧.rik̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/san˧.fiw˧.rik̚˨˩/",
+    "source": "manual"
   },
   "ซัลมอน": {
     "ipa": "/san˧.mɔːn˧/",
@@ -48629,9 +48618,8 @@
     "model": "claude-opus-4.6"
   },
   "ซินนามิก": {
-    "ipa": "/sin˧.naː˧.mik̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sin˧.naː˧.mik̚˨˩/",
+    "source": "manual"
   },
   "ซินนาม่อน": {
     "ipa": "/sin˧.naː˧.mɔn˥˩/",
@@ -48659,9 +48647,8 @@
     "model": "claude-opus-4.6"
   },
   "ซินเน็ค": {
-    "ipa": "/sin˧.nek̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sin˧.nek̚˨˩/",
+    "source": "manual"
   },
   "ซินแซ": {
     "ipa": "/sin˧.sɛː˧/",
@@ -48734,9 +48721,8 @@
     "model": "claude-opus-4.6"
   },
   "ซิริอุส": {
-    "ipa": "/si˦˥.ri˦˥.ʔut̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/si˧.ri˧.ʔus˦˥/",
+    "source": "manual"
   },
   "ซิลก์ทูล": {
     "ipa": "/siw˦˥.tʰuːw˧/",
@@ -49445,9 +49431,8 @@
     "model": "claude-opus-4.6"
   },
   "ซูริก": {
-    "ipa": "/suː˧.rik̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/suː˧.rik̚˨˩/",
+    "source": "manual"
   },
   "ซูริค": {
     "ipa": "/suː˧.rik̚˨˩/",
@@ -50059,9 +50044,8 @@
     "source": "wiktionary"
   },
   "ณัฐวุฒิ": {
-    "ipa": "/nat̚˦˥.tʰa˦˥.wut̚˦˥.tʰiʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/nat̚˦˥.tʰa˨˩.wut̚˦˥/",
+    "source": "manual"
   },
   "ด.ช.": {
     "ipa": "/dɔː˧.t͡ɕʰɔː˧/",
@@ -51317,9 +51301,8 @@
     "model": "claude-opus-4.6"
   },
   "ดาร์ทเมาท์": {
-    "ipa": "/daːt̚˥˩.maw˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/daːt̚˦˥.maw˦˥/",
+    "source": "manual"
   },
   "ดาร์ฟูร์": {
     "ipa": "/daː˧.fuː˧/",
@@ -52321,9 +52304,8 @@
     "model": "claude-opus-4.6"
   },
   "ดีเกลือฝรั่ง": {
-    "ipa": "/diː˧.klɯa̯˧.fa˨˩.raŋ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/diː˧.klɯa̯˧.fa˦˥.raŋ˨˩/",
+    "source": "manual"
   },
   "ดีเซล": {
     "ipa": "/diː˧.sew˧/",
@@ -55713,7 +55695,7 @@
     "source": "wiktionary"
   },
   "ตะขบฝรั่ง": {
-    "ipa": "/ta˨˩.kʰop̚˨˩.fa˨˩.raŋ˨˩/",
+    "ipa": "/ta˨˩.kʰop̚˨˩.fa˦˥.raŋ˨˩/",
     "source": "manual"
   },
   "ตะขิดตะขวง": {
@@ -61341,9 +61323,8 @@
     "model": "claude-opus-4.6"
   },
   "ต่อมธัยรอยด์": {
-    "ipa": "/tɔː˨˩.ma˦˥.tʰaj˧.rɔːj˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/tɔm˨˩.tʰaj˧.rɔːj˧/",
+    "source": "manual"
   },
   "ต่อมน้ำ": {
     "ipa": "/tɔː˨˩.ma˦˥.naːm˦˥/",
@@ -68911,9 +68892,8 @@
     "model": "claude-opus-4.6"
   },
   "ทิโอโบรมีน": {
-    "ipa": "/tʰi˦˥.ʔoː˧.boː˧.roː˧.miːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/tʰi˦˥.ʔoː˧.broː˧.miːn˧/",
+    "source": "manual"
   },
   "ทิ่มตำ": {
     "ipa": "/tʰim˥˩.tam˧/",
@@ -72106,9 +72086,8 @@
     "model": "claude-opus-4.6"
   },
   "ธาลัสซีเมีย": {
-    "ipa": "/tʰaː˧.lat̚˦˥.siː˧.miː˧.jaː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/tʰaː˧.lat̚˦˥.siː˧.mia̯˧/",
+    "source": "manual"
   },
   "ธาษตรี": {
     "ipa": "/tʰaːt̚˥˩.triː˧/",
@@ -72667,11 +72646,6 @@
   },
   "นงโพธ": {
     "ipa": "/noŋ˧.pʰoːt̚˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
-  },
-  "นด์เนม": {
-    "ipa": "/neːm˧/",
     "source": "generated",
     "model": "claude-opus-4.6"
   },
@@ -76112,9 +76086,8 @@
     "source": "manual"
   },
   "นิมโบสเตรตัส": {
-    "ipa": "/nim˦˥.boːs˨˩.treː˨˩.tat̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/nim˧.boː˧.sa˨˩.treː˧.tas˦˥/",
+    "source": "manual"
   },
   "นิยต": {
     "ipa": "/ni˦˥.jot̚˦˥/",
@@ -78234,7 +78207,7 @@
     "source": "manual"
   },
   "น้ำอบฝรั่ง": {
-    "ipa": "/naːm˦˥.ʔop̚˨˩.fa˨˩.raŋ˨˩/",
+    "ipa": "/naːm˦˥.ʔop̚˨˩.fa˦˥.raŋ˨˩/",
     "source": "manual"
   },
   "น้ำอบไทย": {
@@ -79256,14 +79229,12 @@
     "model": "claude-opus-4.6"
   },
   "บริติชเวอร์จินส์": {
-    "ipa": "/brit̚˨˩.tit̚˨˩.t͡ɕʰɤː˧.win˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/bri˦˥.tit͡ɕʰ˦˥.wɤː˧.t͡ɕin˥˩/",
+    "source": "manual"
   },
   "บริทาเนีย": {
-    "ipa": "/brit̚˨˩.tʰaː˧.niː˧.jaː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/bri˨˩.tʰaː˧.nia̯˧/",
+    "source": "manual"
   },
   "บริน": {
     "ipa": "/brin˧/",
@@ -82922,9 +82893,8 @@
     "model": "claude-opus-4.6"
   },
   "บุ้งฝรั่ง": {
-    "ipa": "/buŋ˥˩.fa˨˩.raŋ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/buŋ˥˩.fa˦˥.raŋ˨˩/",
+    "source": "manual"
   },
   "บุ้งร้วม": {
     "ipa": "/buŋ˥˩.rua̯m˦˥/",
@@ -84445,9 +84415,8 @@
     "source": "manual"
   },
   "ปทท.94.0": {
-    "ipa": "/pɔː˧.tʰɔː˧.tʰɔː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pɔː˧.tʰɔː˧.tʰɔː˧.kaw˥˩.sip̚˨˩.siː˨˩.t͡ɕut̚˨˩.suːn˩˩˦/",
+    "source": "manual"
   },
   "ปทัฏฐาน": {
     "ipa": "/pa˨˩.tʰat̚˦˥.tʰaːn˩˩˦/",
@@ -85586,9 +85555,8 @@
     "model": "claude-opus-4.6"
   },
   "ประทัดฝรั่ง": {
-    "ipa": "/pra˨˩.tʰat̚˦˥.fa˨˩.raŋ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pra˨˩.tʰat̚˦˥.fa˦˥.raŋ˨˩/",
+    "source": "manual"
   },
   "ประทัดลม": {
     "ipa": "/pra˨˩.tʰat̚˦˥.lom˧/",
@@ -94166,9 +94134,8 @@
     "model": "claude-opus-4.6"
   },
   "ผักบุ้งฝรั่ง": {
-    "ipa": "/pʰak̚˨˩.buŋ˥˩.fa˨˩.raŋ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰak̚˨˩.buŋ˥˩.fa˦˥.raŋ˨˩/",
+    "source": "manual"
   },
   "ผักบุ้งรั้ว": {
     "ipa": "/pʰak̚˨˩.buŋ˥˩.rua̯˦˥/",
@@ -97893,7 +97860,7 @@
     "source": "wiktionary"
   },
   "ฝรั่งกังไส": {
-    "ipa": "/fa˨˩.raŋ˨˩.kaŋ˧.saj˩˩˦/",
+    "ipa": "/fa˦˥.raŋ˨˩.kaŋ˧.saj˩˩˦/",
     "source": "manual"
   },
   "ฝักถั่ว": {
@@ -102711,9 +102678,8 @@
     "model": "claude-opus-4.6"
   },
   "พลาสโมลิซิส": {
-    "ipa": "/pʰlaːt̚˥˩.moː˧.li˦˥.sit̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰlaːs˦˥.moː˧.li˧.sis˨˩/",
+    "source": "manual"
   },
   "พลาสโมเดียม": {
     "ipa": "/pʰlaːt̚˥˩.moː˧.dia̯m˧/",
@@ -104666,9 +104632,8 @@
     "model": "claude-opus-4.6"
   },
   "พาร์ทไทม์": {
-    "ipa": "/pʰaːt̚˥˩.tʰaj˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰaːt̚˦˥.tʰaːm˧/",
+    "source": "manual"
   },
   "พาร์มา": {
     "ipa": "/pʰaː˧.maː˥˩/",
@@ -107213,9 +107178,8 @@
     "model": "claude-opus-4.6"
   },
   "ฟรังก์ฝรั่งเศส": {
-    "ipa": "/fraŋ˧.fa˨˩.raŋ˥˩.seːt̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/fraŋ˧.fa˦˥.raŋ˨˩.seːt̚˨˩/",
+    "source": "manual"
   },
   "ฟรังก์สวิส": {
     "ipa": "/fraŋ˧.sa˨˩.wis˦˥/",
@@ -107422,9 +107386,8 @@
     "source": "manual"
   },
   "ฟอมาลดีไฮด์": {
-    "ipa": "/fɔː˧.maː˧.la˦˥.diː˧.haj˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/fɔː˧.maːn˧.diː˧.haːj˧/",
+    "source": "manual"
   },
   "ฟอยล์": {
     "ipa": "/fɔːj˧/",
@@ -107943,9 +107906,8 @@
     "model": "claude-opus-4.6"
   },
   "ฟีนิกซ์": {
-    "ipa": "/fiː˧.nik̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/fiː˧.nik̚˨˩/",
+    "source": "manual"
   },
   "ฟีนิลเอธิลลามีน": {
     "ipa": "/fiː˧.niw˥˩.ʔeː˧.tʰin˧.laː˧.miːn˧/",
@@ -108050,9 +108012,8 @@
     "model": "claude-opus-4.6"
   },
   "ฟุกุชิมา": {
-    "ipa": "/fuʔ˦˥.kuʔ˨˩.t͡ɕʰiʔ˦˥.maː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/fuʔ˦˥.kuʔ˧.t͡ɕʰiʔ˧.maː˥˩/",
+    "source": "manual"
   },
   "ฟุกุโอกะ": {
     "ipa": "/fuʔ˦˥.kuʔ˨˩.ʔoː˧.kaʔ˨˩/",
@@ -112188,7 +112149,7 @@
     "model": "claude-opus-4.6"
   },
   "มะกอกฝรั่ง": {
-    "ipa": "/ma˦˥.kɔːk̚˨˩.fa˨˩.raŋ˨˩/",
+    "ipa": "/ma˦˥.kɔːk̚˨˩.fa˦˥.raŋ˨˩/",
     "source": "manual"
   },
   "มะกอกพราน": {
@@ -112492,9 +112453,8 @@
     "model": "claude-opus-4.6"
   },
   "มะละกอฝรั่ง": {
-    "ipa": "/ma˦˥.la˦˥.kɔː˧.fa˨˩.raŋ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ma˦˥.la˦˥.kɔː˧.fa˦˥.raŋ˨˩/",
+    "source": "manual"
   },
   "มะละแหม่ง": {
     "ipa": "/ma˦˥.la˦˥.mɛŋ˨˩/",
@@ -114387,9 +114347,8 @@
     "source": "manual"
   },
   "มิคสิร": {
-    "ipa": "/mik̚˦˥.kʰa˦˥.sin˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/mik̚˦˥.kʰa˦˥.si˨˩.ra˦˥/",
+    "source": "manual"
   },
   "มิคสิระ": {
     "ipa": "/mik̚˦˥.kʰa˦˥.si˨˩.raʔ˦˥/",
@@ -117774,9 +117733,8 @@
     "model": "claude-opus-4.6"
   },
   "ยศฐาบรรดาศักดิ์": {
-    "ipa": "/jot̚˦˥.sa˨˩.tʰaː˩˩˦.ban˧.daː˧.sak̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/jot̚˦˥.tʰaː˩˩˦.ban˧.daː˧.sak̚˨˩/",
+    "source": "manual"
   },
   "ยศศักดิ์": {
     "ipa": "/jot̚˦˥.sa˨˩.sak̚˨˩/",
@@ -119646,7 +119604,7 @@
     "model": "claude-opus-4.6"
   },
   "ยี่โถฝรั่ง": {
-    "ipa": "/jiː˥˩.tʰoː˩˩˦.fa˨˩.raŋ˨˩/",
+    "ipa": "/jiː˥˩.tʰoː˩˩˦.fa˦˥.raŋ˨˩/",
     "source": "manual"
   },
   "ยี่โป้": {
@@ -120370,9 +120328,8 @@
     "model": "claude-opus-4.6"
   },
   "ยูงอินเดีย": {
-    "ipa": "/juːŋ˧.ʔin˧.diː˧.jaː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/juːŋ˧.ʔin˧.dia̯˧/",
+    "source": "manual"
   },
   "ยูงไทย": {
     "ipa": "/juːŋ˧.tʰaj˧/",
@@ -120400,14 +120357,12 @@
     "model": "claude-opus-4.6"
   },
   "ยูนิกซ์": {
-    "ipa": "/juː˧.nik̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/juː˧.nik̚˨˩/",
+    "source": "manual"
   },
   "ยูนิต": {
-    "ipa": "/juː˧.nit̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/juː˧.nit̚˨˩/",
+    "source": "manual"
   },
   "ยูนิเซฟ": {
     "ipa": "/juː˧.ni˦˥.sep̚˦˥/",
@@ -120415,9 +120370,8 @@
     "model": "claude-opus-4.6"
   },
   "ยูนิเวอร์ซิตี้": {
-    "ipa": "/juː˧.ni˦˥.wɤː˧.si˦˥.tiː˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/juː˧.ni˧.wɤː˧.si˦˥.tiː˥˩/",
+    "source": "manual"
   },
   "ยูนิเวอร์แซล": {
     "ipa": "/juː˧.ni˦˥.wɤː˧.sɛːn˧/",
@@ -120532,19 +120486,16 @@
     "source": "manual"
   },
   "ยูเรีย": {
-    "ipa": "/juː˧.riː˧.jaː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/juː˧.ria̯˧/",
+    "source": "manual"
   },
   "ยูเรเซีย": {
-    "ipa": "/juː˧.reː˧.siː˧.jaː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/juː˧.reː˧.sia̯˧/",
+    "source": "manual"
   },
   "ยูเรเซี่ยน": {
-    "ipa": "/juː˧.reː˧.siː˥˩.jan˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/juː˧.reː˧.sia̯n˥˩/",
+    "source": "manual"
   },
   "ยูเสด": {
     "ipa": "/juː˧.set̚˨˩/",
@@ -120597,9 +120548,8 @@
     "model": "claude-opus-4.6"
   },
   "ยูโรเปียน": {
-    "ipa": "/juː˧.roː˧.piː˧.jan˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/juː˧.roː˧.pia̯n˥˩/",
+    "source": "manual"
   },
   "ยูโอบี": {
     "ipa": "/juː˧.ʔoː˧.biː˧/",
@@ -126392,9 +126342,8 @@
     "source": "manual"
   },
   "ริชาร์ดสัน": {
-    "ipa": "/ri˦˥.t͡ɕʰaːt̚˥˩.san˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ri˦˥.t͡ɕʰaːt̚˦˥.san˩˩˦/",
+    "source": "manual"
   },
   "ริดสีดวง": {
     "ipa": "/rit̚˦˥.siː˩˩˦.dua̯ŋ˧/",
@@ -127438,9 +127387,8 @@
     "model": "claude-opus-4.6"
   },
   "รูปีอินเดีย": {
-    "ipa": "/ruː˧.piː˧.ʔin˧.diː˧.jaː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ruː˧.piː˧.ʔin˧.dia̯˧/",
+    "source": "manual"
   },
   "รูปเขียน": {
     "ipa": "/ruːp̚˥˩.kʰia̯n˩˩˦/",
@@ -127538,14 +127486,12 @@
     "model": "claude-opus-4.6"
   },
   "รูเบิลรัสเซีย": {
-    "ipa": "/ruː˧.bɤːn˧.rat̚˦˥.siː˧.jaː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ruː˧.bɤn˥˩.rat̚˦˥.sia̯˧/",
+    "source": "manual"
   },
   "รูเปีย": {
-    "ipa": "/ruː˧.piː˧.jaː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ruː˧.pia̯˧/",
+    "source": "manual"
   },
   "รูเลตต์": {
     "ipa": "/ruː˧.let̚˨˩/",
@@ -130070,9 +130016,8 @@
     "model": "claude-opus-4.6"
   },
   "ลอจิสติกส์": {
-    "ipa": "/lɔː˧.t͡ɕit̚˨˩.sa˨˩.tik̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/lɔː˧.t͡ɕis˦˥.tik̚˨˩/",
+    "source": "manual"
   },
   "ลอดผ่าน": {
     "ipa": "/lɔːt̚˥˩.pʰaːn˨˩/",
@@ -132594,9 +132539,8 @@
     "model": "claude-opus-4.6"
   },
   "ลิวโคไทรอีน": {
-    "ipa": "/liw˧.kʰoː˧.tʰaj˧.ra˦˥.ʔiːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/liw˧.kʰoː˧.tʰraj˧.ʔiːn˧/",
+    "source": "manual"
   },
   "ลิสต์": {
     "ipa": "/lis˦˥/",
@@ -143063,9 +143007,8 @@
     "source": "manual"
   },
   "ศูนย์วิทยุนนทรี": {
-    "ipa": "/suːn˩˩˦.wit̚˦˥.tʰa˧.ju˦˥.non˧.tʰa˧.riː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/suːn˩˩˦.wit̚˦˥.tʰa˧.ju˦˥.non˧.siː˧/",
+    "source": "manual"
   },
   "ศูนย์สัมบูรณ์": {
     "ipa": "/suːn˩˩˦.som˩˩˦.buːn˧/",
@@ -143318,9 +143261,8 @@
     "model": "claude-opus-4.6"
   },
   "สกอตวิสกี้": {
-    "ipa": "/sa˨˩.kɔt̚˨˩.wit̚˦˥.sa˨˩.kiː˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.kɔt̚˦˥.wis˦˥.kiː˥˩/",
+    "source": "manual"
   },
   "สกอตเทป": {
     "ipa": "/sa˨˩.kɔt̚˨˩.tʰeːp̚˥˩/",
@@ -144070,9 +144012,8 @@
     "source": "wiktionary"
   },
   "สตูดิโอ": {
-    "ipa": "/sa˨˩.tuː˧.di˨˩.ʔoː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.tuː˧.di˧.ʔoː˧/",
+    "source": "manual"
   },
   "สตูป": {
     "ipa": "/sa˨˩.tuːp̚˨˩/",
@@ -144444,9 +144385,8 @@
     "model": "claude-opus-4.6"
   },
   "สถาบันอุดมศึกษาเอกชน": {
-    "ipa": "/sa˨˩.tʰaː˩˩˦.ban˧.ʔu˨˩.dom˧.sɯk̚˨˩.saː˩˩˦.ʔeːk̚˨˩.t͡ɕʰon˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.tʰaː˩˩˦.ban˧.ʔu˨˩.dom˧.sɯk̚˨˩.saː˩˩˦.ʔeːk̚˨˩.ka˨˩.t͡ɕʰon˧/",
+    "source": "manual"
   },
   "สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหาร ลาดกระบัง": {
     "ipa": "/sa˨˩.tʰaː˩˩˦.ban˧.tʰek̚˦˥.noː˧.loː˧.jiː˧.pʰra˦˥.t͡ɕɔːm˧.klaw˥˩.t͡ɕaːw˥˩.kʰun˧.tʰa˨˩.haːn˩˩˦.laːt̚˥˩.kra˨˩.baŋ˧/",
@@ -146295,9 +146235,8 @@
     "model": "claude-opus-4.6"
   },
   "สมเด็จพระศรีนครินทราบรมราชชนนี": {
-    "ipa": "/som˩˩˦.det̚˨˩.pʰra˦˥.siː˩˩˦.na˦˥.kʰrin˧.tʰraː˧.bɔː˧.rom˧.maː˧.raːt̚˥˩.t͡ɕʰon˧.na˧.niː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/som˩˩˦.det̚˨˩.pʰra˦˥.siː˩˩˦.na˦˥.kʰa˦˥.rin˧.tʰraː˧.bɔː˧.rom˧.ma˦˥.raːt̚˥˩.t͡ɕʰa˦˥.t͡ɕʰon˧.na˦˥.niː˧/",
+    "source": "manual"
   },
   "สมเด็จพระศรีพัชรินทราบรมราชินีนาถ": {
     "ipa": "/som˩˩˦.det̚˨˩.pʰra˦˥.siː˩˩˦.pʰat̚˦˥.t͡ɕʰa˦˥.rin˧.tʰraː˧.bɔː˧.rom˧.ma˦˥.raː˧.t͡ɕʰi˦˥.niː˧.naːt̚˥˩/",
@@ -146471,7 +146410,7 @@
     "model": "claude-opus-4.6"
   },
   "สยามดิสคัฟเวอรี่": {
-    "ipa": "/sa˨˩.jaːm˩˩˦.dit̚˨˩.kʰaw˦˥.wɤː˧.riː˥˩/",
+    "ipa": "/sa˨˩.jaːm˩˩˦.dis˦˥.kʰaf˦˥.wɤː˧.riː˥˩/",
     "source": "manual"
   },
   "สยามพารากอน": {
@@ -153745,9 +153684,8 @@
     "source": "wiktionary"
   },
   "สินเอเซีย": {
-    "ipa": "/sin˩˩˦.ʔeː˧.siː˧.jaː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sin˩˩˦.ʔeː˧.sia̯˧/",
+    "source": "manual"
   },
   "สินใช้": {
     "ipa": "/sin˩˩˦.t͡ɕʰaj˦˥/",
@@ -156869,14 +156807,12 @@
     "model": "claude-opus-4.6"
   },
   "สเตริโอ": {
-    "ipa": "/sa˨˩.teː˧.ri˦˥.ʔoː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.teː˧.ri˧.ʔoː˧/",
+    "source": "manual"
   },
   "สเตรียริก": {
-    "ipa": "/sa˨˩.tia̯˧.rik̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.tria̯˧.rik̚˨˩/",
+    "source": "manual"
   },
   "สเตรโตคิวมูลัส": {
     "ipa": "/sa˨˩.treː˧.toː˧.kʰiw˧.muː˧.lat̚˦˥/",
@@ -156899,9 +156835,8 @@
     "model": "claude-opus-4.6"
   },
   "สเตอริโอ": {
-    "ipa": "/sa˨˩.tɤː˧.ri˦˥.ʔoː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.tɤː˧.ri˧.ʔoː˧/",
+    "source": "manual"
   },
   "สเตอร์ลิง": {
     "ipa": "/sa˨˩.tɤː˧.liŋ˧/",
@@ -157123,9 +157058,8 @@
     "model": "claude-opus-4.6"
   },
   "สโลวะเกีย": {
-    "ipa": "/sa˨˩.loː˧.waʔ˦˥.kiː˧.ʔa˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.loː˧.wa˦˥.kia̯˧/",
+    "source": "manual"
   },
   "สโลวัก": {
     "ipa": "/sa˨˩.loː˧.wak̚˦˥/",
@@ -157138,9 +157072,8 @@
     "model": "claude-opus-4.6"
   },
   "สไกป์": {
-    "ipa": "/sa˨˩.kaj˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.kaj˦˥/",
+    "source": "manual"
   },
   "สไตรค์": {
     "ipa": "/sa˨˩.traj˧/",
@@ -157208,9 +157141,8 @@
     "source": "manual"
   },
   "สไลด์": {
-    "ipa": "/sa˨˩.laj˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˧.laj˦˥/",
+    "source": "manual"
   },
   "สไลเดอร์": {
     "ipa": "/sa˨˩.laj˧.dɤː˥˩/",
@@ -161317,9 +161249,8 @@
     "source": "wiktionary"
   },
   "หมูสไลซ์": {
-    "ipa": "/muː˩˩˦.sa˨˩.laj˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/muː˩˩˦.sa˧.laj˦˥/",
+    "source": "manual"
   },
   "หมูหยอง": {
     "ipa": "/muː˩˩˦.jɔːŋ˩˩˦/",
@@ -164986,9 +164917,8 @@
     "source": "wiktionary"
   },
   "หางนกยูงฝรั่ง": {
-    "ipa": "/haːŋ˩˩˦.nok̚˦˥.juːŋ˧.fa˨˩.raŋ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/haːŋ˩˩˦.nok̚˦˥.juːŋ˧.fa˦˥.raŋ˨˩/",
+    "source": "manual"
   },
   "หางนกยูงไทย": {
     "ipa": "/haːŋ˩˩˦.nok̚˦˥.juːŋ˧.tʰaj˧/",
@@ -166854,7 +166784,7 @@
     "model": "claude-opus-4.6"
   },
   "อคเนสัน": {
-    "ipa": "/ʔa˨˩.kʰa˦˥.neːt̚˦˥.san˧/",
+    "ipa": "/ʔa˨˩.kʰa˦˥.neː˧.san˩˩˦/",
     "source": "manual"
   },
   "อฆะ": {
@@ -170340,9 +170270,8 @@
     "model": "claude-opus-4.6"
   },
   "ออดิโอ": {
-    "ipa": "/ʔɔː˧.di˨˩.ʔoː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔɔː˧.di˧.ʔoː˧/",
+    "source": "manual"
   },
   "ออดแอด": {
     "ipa": "/ʔɔːt̚˨˩.ʔɛːt̚˨˩/",
@@ -170355,9 +170284,8 @@
     "model": "claude-opus-4.6"
   },
   "ออทิสติก": {
-    "ipa": "/ʔɔː˧.tʰit̚˦˥.sa˨˩.tik̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔɔː˧.tʰis˦˥.tik̚˨˩/",
+    "source": "manual"
   },
   "ออน": {
     "ipa": "/ʔɔːn˧/",
@@ -170528,9 +170456,8 @@
     "model": "claude-opus-4.6"
   },
   "ออวุล": {
-    "ipa": "/ʔɔː˧.wun˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔɔː˧.wun˦˥/",
+    "source": "manual"
   },
   "ออสการ์": {
     "ipa": "/ʔɔːs˦˥.kaː˧/",
@@ -170602,9 +170529,8 @@
     "model": "claude-opus-4.6"
   },
   "อะคริลิก": {
-    "ipa": "/ʔa˨˩.kʰri˧.lik̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔa˨˩.kʰri˧.lik̚˨˩/",
+    "source": "manual"
   },
   "อะครีลิก": {
     "ipa": "/ʔa˨˩.kʰriː˧.lik̚˦˥/",
@@ -170858,9 +170784,8 @@
     "model": "claude-opus-4.6"
   },
   "อะเดรียติก": {
-    "ipa": "/ʔa˨˩.driː˧.ʔa˨˩.tik̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔa˨˩.dria̯˧.tik̚˨˩/",
+    "source": "manual"
   },
   "อะเมซอน": {
     "ipa": "/ʔa˨˩.meː˧.sɔːn˧/",
@@ -170888,9 +170813,8 @@
     "model": "claude-opus-4.6"
   },
   "อะแวนเดีย": {
-    "ipa": "/ʔa˨˩.wɛːn˧.diː˧.ʔa˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔa˨˩.wɛːn˧.dia̯˧/",
+    "source": "manual"
   },
   "อะโกโก้": {
     "ipa": "/ʔa˨˩.koː˧.koː˥˩/",
@@ -171107,7 +171031,7 @@
     "model": "claude-opus-4.6"
   },
   "อังกาบฝรั่ง": {
-    "ipa": "/ʔaŋ˧.kaːp̚˨˩.fa˨˩.raŋ˨˩/",
+    "ipa": "/ʔaŋ˧.kaːp̚˨˩.fa˦˥.raŋ˨˩/",
     "source": "manual"
   },
   "อังกาบหนู": {
@@ -172385,9 +172309,8 @@
     "model": "claude-opus-4.6"
   },
   "อัลตราโซนิก": {
-    "ipa": "/ʔan˧.traː˧.soː˧.nik̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔaw˧.traː˥˩.soː˧.nik̚˨˩/",
+    "source": "manual"
   },
   "อัลตราไลต์": {
     "ipa": "/ʔan˧.traː˧.laj˧/",
@@ -172414,9 +172337,8 @@
     "model": "claude-opus-4.6"
   },
   "อัลบัม": {
-    "ipa": "/ʔan˧.bam˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔaː˧.la˦˥.bam˥˩/",
+    "source": "manual"
   },
   "อัลบานี": {
     "ipa": "/ʔan˧.baː˧.niː˧/",
@@ -173662,9 +173584,8 @@
     "model": "claude-opus-4.6"
   },
   "อาระเบีย": {
-    "ipa": "/ʔaː˧.ra˦˥.biː˧.jaː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔaː˧.ra˦˥.bia̯˧/",
+    "source": "manual"
   },
   "อารักขา": {
     "ipa": "/ʔaː˧.rak̚˦˥.kʰaː˩˩˦/",
@@ -173812,9 +173733,8 @@
     "model": "claude-opus-4.6"
   },
   "อาร์ทีเมีย": {
-    "ipa": "/ʔaː˧.tʰiː˧.miː˧.jaː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔaː˧.tʰiː˧.mia̯˧/",
+    "source": "manual"
   },
   "อาร์พีจี": {
     "ipa": "/ʔaː˧.pʰiː˧.t͡ɕiː˧/",
@@ -173851,9 +173771,8 @@
     "source": "manual"
   },
   "อาร์เมเนีย": {
-    "ipa": "/ʔaː˧.meː˧.niː˧.jaː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔaː˧.meː˧.nia̯˧/",
+    "source": "manual"
   },
   "อาร์เอ็มเอฟ": {
     "ipa": "/ʔaː˧.ʔem˧.ʔeːf˧/",
@@ -174743,9 +174662,8 @@
     "source": "manual"
   },
   "อินดิสทรี": {
-    "ipa": "/ʔin˧.dit̚˨˩.sa˨˩.triː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔin˧.dis˦˥.tʰriː˥˩/",
+    "source": "manual"
   },
   "อินดี้": {
     "ipa": "/ʔin˧.diː˥˩/",
@@ -174911,9 +174829,8 @@
     "model": "claude-opus-4.6"
   },
   "อินฟินิตี้": {
-    "ipa": "/ʔin˧.fi˦˥.ni˦˥.tiː˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔin˧.fi˧.ni˧.tiː˥˩/",
+    "source": "manual"
   },
   "อินวอยซ์": {
     "ipa": "/ʔin˧.wɔj˧/",
@@ -175286,9 +175203,8 @@
     "source": "wiktionary"
   },
   "อิสตันบุล": {
-    "ipa": "/ʔit̚˨˩.sa˨˩.tan˧.bun˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔis˦˥.tan˥˩.buːn˧/",
+    "source": "manual"
   },
   "อิสรชน": {
     "ipa": "/ʔit̚˨˩.sa˨˩.ra˨˩.t͡ɕʰon˧/",
@@ -176618,7 +176534,7 @@
     "source": "manual"
   },
   "อุตสาหกรรมศาสตรดุษฎีบัณฑิต": {
-    "ipa": "/ʔut̚˨˩.saː˩˩˦.ha˨˩.kam˧.saːt̚˨˩.dut̚˨˩.sa˨˩.diː˧.ban˧.dit̚˨˩/",
+    "ipa": "/ʔut̚˨˩.saː˩˩˦.ha˨˩.kam˧.ma˦˥.saːt̚˨˩.dut̚˨˩.sa˨˩.diː˧.ban˧.dit̚˨˩/",
     "source": "manual"
   },
   "อุตสาหกรรมศาสตรบัณฑิต": {
@@ -177342,7 +177258,7 @@
     "source": "wiktionary"
   },
   "อุษณรัศมี": {
-    "ipa": "/ʔut̚˨˩.sa˨˩.na˦˥.rat̚˦˥.sa˨˩.miː˧/",
+    "ipa": "/ʔut̚˨˩.sa˨˩.na˦˥.rat̚˦˥.sa˨˩.miː˩˩˦/",
     "source": "manual"
   },
   "อุษณรุจี": {
@@ -178681,18 +178597,16 @@
     "source": "manual"
   },
   "ฮาร์ดดิสก์": {
-    "ipa": "/haːt̚˥˩.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/haːt̚˦˥.dis˦˥/",
+    "source": "manual"
   },
   "ฮาร์ตแวร์": {
     "ipa": "/haːt̚˦˥.wɛː˧/",
     "source": "manual"
   },
   "ฮาร์วาร์ด": {
-    "ipa": "/haː˧.waːt̚˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/haː˧.waːt̚˨˩/",
+    "source": "manual"
   },
   "ฮาร์เลย์": {
     "ipa": "/haː˧.leː˥˩/",
@@ -178789,9 +178703,8 @@
     "model": "claude-opus-4.6"
   },
   "ฮิปโปโปเตมัสแคระ": {
-    "ipa": "/hip̚˦˥.poː˧.poː˧.teː˧.mat̚˦˥.kʰɛ˦˥.raʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/hip̚˦˥.poː˧.poː˧.teː˧.mat̚˦˥.kʰrɛʔ˦˥/",
+    "source": "manual"
   },
   "ฮิพฮอพ": {
     "ipa": "/hip̚˦˥.hɔp̚˨˩/",
@@ -178821,19 +178734,16 @@
     "source": "manual"
   },
   "ฮิวแมนแพปพิลโลมา": {
-    "ipa": "/hiw˧.mɛːn˧.pʰɛːp̚˦˥.pʰin˧.loː˧.maː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/hiw˧.mɛn˥˩.pʰɛp̚˦˥.pʰin˧.loː˧.maː˥˩/",
+    "source": "manual"
   },
   "ฮิวแมนไรต์วอตซ์": {
-    "ipa": "/hiw˧.mɛːn˧.raj˧.wɔt̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/hiw˧.mɛn˥˩.raj˦˥.wɔt͡ɕʰ˦˥/",
+    "source": "manual"
   },
   "ฮิสตามีน": {
-    "ipa": "/hit̚˦˥.sa˨˩.taː˧.miːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/his˦˥.taː˧.miːn˧/",
+    "source": "manual"
   },
   "ฮิสบอลลาห์": {
     "ipa": "/hit̚˦˥.bɔn˧.laː˧/",
@@ -178870,9 +178780,8 @@
     "model": "claude-opus-4.6"
   },
   "ฮีสตามีน": {
-    "ipa": "/hiːt̚˦˥.sa˨˩.taː˧.miːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/hiːs˦˥.taː˧.miːn˧/",
+    "source": "manual"
   },
   "ฮีอฮา": {
     "ipa": "/hiː˧.ʔɔː˧.haː˧/",
@@ -179651,7 +179560,7 @@
     "source": "wiktionary"
   },
   "เกษมโปลีเทคนิค": {
-    "ipa": "/ka˨˩.seːm˩˩˦.poː˧.liː˧.tʰek̚˦˥.nik̚˦˥/",
+    "ipa": "/ka˨˩.seːm˩˩˦.poː˧.liː˥˩.tʰek̚˦˥.nik̚˨˩/",
     "source": "manual"
   },
   "เกษียณอายุ": {
@@ -184034,7 +183943,7 @@
     "model": "claude-opus-4.6"
   },
   "เจตมูลเพลิงฝรั่ง": {
-    "ipa": "/t͡ɕeːt̚˨˩.ta˨˩.muːn˧.pʰlɤːŋ˧.fa˨˩.raŋ˨˩/",
+    "ipa": "/t͡ɕeːt̚˨˩.ta˨˩.muːn˧.pʰlɤːŋ˧.fa˦˥.raŋ˨˩/",
     "source": "manual"
   },
   "เจตสิก": {
@@ -185452,9 +185361,8 @@
     "source": "manual"
   },
   "เชลยศักดิ์": {
-    "ipa": "/t͡ɕʰa˧.lɤːj˧.sa˨˩.diː˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/t͡ɕʰa˦˥.lɤːj˧.sak̚˨˩/",
+    "source": "manual"
   },
   "เชลล์": {
     "ipa": "/t͡ɕʰen˧/",
@@ -186368,9 +186276,8 @@
     "model": "claude-opus-4.6"
   },
   "เซสนา": {
-    "ipa": "/set̚˦˥.sa˨˩.naː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ses˦˥.naː˥˩/",
+    "source": "manual"
   },
   "เซอร์กิต": {
     "ipa": "/sɤː˧.kit̚˨˩/",
@@ -186433,9 +186340,8 @@
     "model": "claude-opus-4.6"
   },
   "เซาเทิร์น": {
-    "ipa": "/saw˧.tʰɤːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/saw˦˥.tʰɤn˥˩/",
+    "source": "manual"
   },
   "เซิง": {
     "ipa": "/sɤːŋ˧/",
@@ -186753,9 +186659,8 @@
     "source": "wiktionary"
   },
   "เดกซ์โทรส": {
-    "ipa": "/dek̚˨˩.sot̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/dek̚˦˥.tʰroːs˦˥/",
+    "source": "manual"
   },
   "เดคากรัม": {
     "ipa": "/deː˧.kaː˧.kram˧/",
@@ -189474,9 +189379,8 @@
     "source": "wiktionary"
   },
   "เทียนฮวาเฝิ่น": {
-    "ipa": "/tʰia̯n˧.hua̯˧.faː˩˩˦.fɤːn˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/tʰia̯n˧.hwaː˧.fɤn˨˩/",
+    "source": "manual"
   },
   "เทียนเกล็ดหอย": {
     "ipa": "/tʰia̯n˧.klet̚˨˩.hɔj˩˩˦/",
@@ -189768,9 +189672,8 @@
     "model": "claude-opus-4.6"
   },
   "เท็กซ์": {
-    "ipa": "/tʰek̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/tʰek̚˨˩/",
+    "source": "manual"
   },
   "เท็จเทียม": {
     "ipa": "/tʰet̚˦˥.tʰia̯m˧/",
@@ -189994,9 +189897,8 @@
     "model": "claude-opus-4.6"
   },
   "เนคเทค": {
-    "ipa": "/nek̚˦˥.tʰek̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/nek̚˦˥.tʰek̚˨˩/",
+    "source": "manual"
   },
   "เนชันแนล": {
     "ipa": "/neː˧.t͡ɕʰan˧.nɛːn˧/",
@@ -190904,9 +190806,8 @@
     "model": "claude-opus-4.6"
   },
   "เบราซ": {
-    "ipa": "/braw˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/beː˧.raːs˦˥/",
+    "source": "manual"
   },
   "เบรียน": {
     "ipa": "/ba˨˩.ria̯n˧/",
@@ -192035,9 +191936,8 @@
     "source": "wiktionary"
   },
   "เปศลมัธย์": {
-    "ipa": "/peːt̚˨˩.son˧.mat̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/peː˧.sa˨˩.la˦˥.mat̚˦˥/",
+    "source": "manual"
   },
   "เปศละ": {
     "ipa": "/peːt̚˨˩.sa˨˩.laʔ˦˥/",
@@ -194355,9 +194255,8 @@
     "model": "claude-opus-4.6"
   },
   "เพนซิลวาเนีย": {
-    "ipa": "/pʰen˧.sin˧.waː˧.niː˧.jaː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰen˧.siw˧.waː˧.nia̯˧/",
+    "source": "manual"
   },
   "เพนตะไฮดรอกซิโน": {
     "ipa": "/pʰen˧.taʔ˨˩.haj˧.drɔk̚˦˥.si˧.noː˧/",
@@ -195824,9 +195723,8 @@
     "model": "claude-opus-4.6"
   },
   "เมทริกซ์": {
-    "ipa": "/meːt̚˦˥.rik̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/met̚˦˥.tʰrik̚˨˩/",
+    "source": "manual"
   },
   "เมทัล": {
     "ipa": "/meː˧.tʰan˧/",
@@ -205969,9 +205867,8 @@
     "source": "manual"
   },
   "เอฟเฟกต์": {
-    "ipa": "/ʔeːf˧.fek̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔef˦˥.fek̚˨˩/",
+    "source": "manual"
   },
   "เอฟเฟ็ก": {
     "ipa": "/ʔef˦˥.fek̚˨˩/",
@@ -206912,9 +206809,8 @@
     "source": "wiktionary"
   },
   "เอเดรียติก": {
-    "ipa": "/ʔeː˧.driː˧.jaʔ˦˥.tik̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔeː˧.dria̯˧.tik̚˨˩/",
+    "source": "manual"
   },
   "เอเน็ต": {
     "ipa": "/ʔeː˧.net̚˨˩/",
@@ -207076,9 +206972,8 @@
     "source": "manual"
   },
   "เอ็กซ์โพเนนเชียล": {
-    "ipa": "/ʔek̚˨˩.pʰoː˧.neːn˧.t͡ɕʰia̯n˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔek̚s˦˥.pʰoː˧.nen˧.t͡ɕʰia̯w˥˩/",
+    "source": "manual"
   },
   "เอ็กเซอร์ไซส์": {
     "ipa": "/ʔek̚˨˩.sɤː˧.saj˧/",
@@ -208661,7 +208556,7 @@
     "model": "claude-opus-4.6"
   },
   "แคฝรั่ง": {
-    "ipa": "/kʰɛː˧.fa˨˩.raŋ˨˩/",
+    "ipa": "/kʰɛː˧.fa˦˥.raŋ˨˩/",
     "source": "manual"
   },
   "แคฝอย": {
@@ -209681,9 +209576,8 @@
     "model": "claude-opus-4.6"
   },
   "แดร็ก": {
-    "ipa": "/dɛ˧.rek̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/drɛk̚˦˥/",
+    "source": "manual"
   },
   "แดร็คคิวล่า": {
     "ipa": "/dɛ˧.rek̚˦˥.kʰiw˧.laː˥˩/",
@@ -209915,7 +209809,7 @@
     "model": "claude-opus-4.6"
   },
   "แตรฝรั่ง": {
-    "ipa": "/trɛː˧.fa˨˩.raŋ˨˩/",
+    "ipa": "/trɛː˧.fa˦˥.raŋ˨˩/",
     "source": "manual"
   },
   "แตรฟันฟาร์": {
@@ -211094,9 +210988,8 @@
     "source": "manual"
   },
   "แบล็กลิสต์": {
-    "ipa": "/blɛk̚˨˩.lit̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/blɛk̚˦˥.lis˦˥/",
+    "source": "manual"
   },
   "แบล็กเคอร์เรนต์": {
     "ipa": "/blɛk̚˨˩.kʰɤː˧.ren˧/",
@@ -212264,9 +212157,8 @@
     "model": "claude-opus-4.6"
   },
   "แพงพวยฝรั่ง": {
-    "ipa": "/pʰɛːŋ˧.pʰua̯j˧.fa˨˩.raŋ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰɛːŋ˧.pʰua̯j˧.fa˦˥.raŋ˨˩/",
+    "source": "manual"
   },
   "แพตช์": {
     "ipa": "/pʰɛːt̚˦˥/",
@@ -213193,9 +213085,8 @@
     "source": "wiktionary"
   },
   "แมลลิค": {
-    "ipa": "/mɛːn˧.lik̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/mɛn˧.lik̚˨˩/",
+    "source": "manual"
   },
   "แมวขโมย": {
     "ipa": "/mɛːw˧.kʰa˨˩.moːj˧/",
@@ -215387,9 +215278,8 @@
     "source": "manual"
   },
   "แอซิด": {
-    "ipa": "/ʔɛː˧.sit̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔɛː˧.sit̚˨˩/",
+    "source": "manual"
   },
   "แอด": {
     "ipa": "/ʔɛːt̚˨˩/",
@@ -215419,14 +215309,12 @@
     "model": "claude-opus-4.6"
   },
   "แอดเดรส": {
-    "ipa": "/ʔɛːt̚˨˩.dreːs˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔɛt̚˦˥.dreːs˦˥/",
+    "source": "manual"
   },
   "แอตแลนตา": {
-    "ipa": "/ʔɛːt̚˨˩.lɛːn˧.taː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔɛt̚˦˥.lɛn˧.taː˥˩/",
+    "source": "manual"
   },
   "แอตแลนติกเหนือ": {
     "ipa": "/ʔɛːt̚˦˥.lɛːn˧.tik̚˨˩.nɯa̯˩˩˦/",
@@ -215438,9 +215326,8 @@
     "model": "claude-opus-4.6"
   },
   "แอตแลนติส": {
-    "ipa": "/ʔɛːt̚˨˩.lɛːn˧.tis˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔɛt̚˦˥.lɛn˧.tis˦˥/",
+    "source": "manual"
   },
   "แอตแลนต้าเกมส์": {
     "ipa": "/ʔɛt̚˦˥.lɛn˧.taː˥˩.keːm˧/",
@@ -215469,9 +215356,8 @@
     "source": "manual"
   },
   "แอนตาร์กติก": {
-    "ipa": "/ʔɛːn˧.taːk̚˨˩.tik̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔɛn˧.taːk̚˦˥.tik̚˨˩/",
+    "source": "manual"
   },
   "แอนติ": {
     "ipa": "/ʔɛn˧.tiʔ˨˩/",
@@ -215496,9 +215382,8 @@
     "model": "claude-opus-4.6"
   },
   "แอนติฮิสตามีน": {
-    "ipa": "/ʔɛːn˧.tiʔ˨˩.his˨˩.taː˧.miːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔɛn˧.tiː˥˩.his˦˥.taː˧.miːn˧/",
+    "source": "manual"
   },
   "แอนตี้": {
     "ipa": "/ʔɛn˧.tiː˥˩/",
@@ -215864,9 +215749,8 @@
     "source": "manual"
   },
   "แอสเบสทอล": {
-    "ipa": "/ʔɛːs˨˩.beːs˨˩.tʰɔːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔɛːs˦˥.beːs˦˥.tʰɔw˥˩/",
+    "source": "manual"
   },
   "แอสเปอจิลลัส": {
     "ipa": "/ʔɛːs˦˥.pɤː˧.t͡ɕin˧.lat̚˦˥/",
@@ -215899,9 +215783,8 @@
     "source": "wiktionary"
   },
   "แอโนด": {
-    "ipa": "/ʔɛː˧.noːt̚˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔɛː˧.noːt̚˨˩/",
+    "source": "manual"
   },
   "แอโรบิก": {
     "ipa": "/ʔɛː˧.roː˧.bik̚˨˩/",
@@ -217076,9 +216959,8 @@
     "model": "claude-opus-4.6"
   },
   "โครูนาเช็ก": {
-    "ipa": "/kʰroː˧.naː˧.t͡ɕʰek̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰoː˧.ruː˧.naː˧.t͡ɕʰek̚˦˥/",
+    "source": "manual"
   },
   "โครเชต์": {
     "ipa": "/kʰroː˧.t͡ɕʰeː˥˩/",
@@ -218926,9 +218808,8 @@
     "source": "manual"
   },
   "โทรโฟซอยต์": {
-    "ipa": "/tʰoː˧.ra˦˥.foː˧.sɔːj˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/tʰroː˧.foː˧.sɔj˦˥/",
+    "source": "manual"
   },
   "โทลคีน": {
     "ipa": "/tʰow˧.kʰiːn˧/",
@@ -219061,9 +218942,8 @@
     "model": "claude-opus-4.6"
   },
   "โนตารีปับลิก": {
-    "ipa": "/noː˧.taː˧.riː˧.pap̚˨˩.lik̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/noː˧.taː˧.riː˥˩.pap̚˦˥.blik̚˨˩/",
+    "source": "manual"
   },
   "โนติส": {
     "ipa": "/noː˧.tit̚˨˩/",
@@ -221114,9 +220994,8 @@
     "model": "claude-opus-4.6"
   },
   "โรคภูมิแพ้": {
-    "ipa": "/roːk̚˥˩.pʰuː˧.mi˦˥.pʰɛː˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/roːk̚˥˩.pʰuːm˧.pʰɛː˦˥/",
+    "source": "manual"
   },
   "โรคมะเร็ง": {
     "ipa": "/roːk̚˥˩.ma˦˥.reŋ˧/",
@@ -221897,9 +221776,8 @@
     "model": "claude-opus-4.6"
   },
   "โลกเทคโนโลยีสารสนเทศ": {
-    "ipa": "/loːk̚˨˩.tʰeːk̚˦˥.noː˧.loː˧.jiː˧.saːn˩˩˦.son˩˩˦.tʰeːt̚˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/loːk̚˥˩.tʰek̚˦˥.noː˧.loː˧.jiː˧.saː˩˩˦.ra˦˥.son˩˩˦.tʰeːt̚˥˩/",
+    "source": "manual"
   },
   "โลจนะ": {
     "ipa": "/loː˧.t͡ɕa˨˩.naʔ˨˩/",
@@ -225908,9 +225786,8 @@
     "model": "claude-opus-4.6"
   },
   "ไซรัป": {
-    "ipa": "/saj˧.rap̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/saj˧.rap̚˨˩/",
+    "source": "manual"
   },
   "ไซลินเดอร์": {
     "ipa": "/saj˧.lin˧.dɤː˥˩/",
@@ -225993,9 +225870,8 @@
     "source": "manual"
   },
   "ไดนามิค": {
-    "ipa": "/daj˧.naː˧.mik̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/daj˧.naː˧.mik̚˨˩/",
+    "source": "manual"
   },
   "ไดนามิคส์": {
     "ipa": "/daj˧.naː˧.mik̚˨˩/",
@@ -226057,9 +225933,8 @@
     "model": "claude-opus-4.6"
   },
   "ไดอิธิลกลูคอล": {
-    "ipa": "/daj˧.ʔi˨˩.tʰin˧.kluː˧.kʰɔːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/daj˧.ʔi˧.tʰiw˥˩.kluː˧.kʰɔw˥˩/",
+    "source": "manual"
   },
   "ไดอ็อกซิน": {
     "ipa": "/daj˧.ʔɔk̚˨˩.sin˧/",
@@ -226128,9 +226003,8 @@
     "model": "claude-opus-4.6"
   },
   "ไดโอสปีโรล": {
-    "ipa": "/daj˧.ʔoːt̚˨˩.spiː˧.roːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/daj˧.ʔoː˧.sa˨˩.piː˧.roːn˧/",
+    "source": "manual"
   },
   "ไดไทโอลไทออนส์": {
     "ipa": "/daj˧.tʰaj˧.ʔoːn˧.tʰaj˧.ʔɔːn˧/",
@@ -227934,9 +227808,8 @@
     "source": "manual"
   },
   "ไมโตคอนเดรีย": {
-    "ipa": "/maj˧.toː˧.kʰɔːn˧.driː˧.jaː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/maj˧.toː˧.kʰɔn˧.dria̯˨˩/",
+    "source": "manual"
   },
   "ไมโล": {
     "ipa": "/maj˧.loː˧/",
@@ -229064,9 +228937,8 @@
     "model": "claude-opus-4.6"
   },
   "ไร้ศีลธรรม": {
-    "ipa": "/raj˦˥.siːn˩˩˦.tʰam˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/raj˦˥.siːn˩˩˦.la˦˥.tʰam˧/",
+    "source": "manual"
   },
   "ไร้สติ": {
     "ipa": "/raj˦˥.sa˨˩.tiʔ˨˩/",
@@ -230168,9 +230040,8 @@
     "source": "wiktionary"
   },
   "ไฮดรอลิก": {
-    "ipa": "/haj˧.drɔː˧.lik̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/haj˧.drɔː˧.lik̚˨˩/",
+    "source": "manual"
   },
   "ไฮดราลาซีน": {
     "ipa": "/haj˧.draː˧.laː˧.siːn˧/",
@@ -230224,9 +230095,8 @@
     "source": "manual"
   },
   "ไฮเทค": {
-    "ipa": "/haj˧.tʰek̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/haːj˧.tʰek̚˨˩/",
+    "source": "manual"
   },
   "ไฮเนเก้น": {
     "ipa": "/haj˧.neː˧.ken˥˩/",
@@ -230395,10 +230265,8 @@
     "pos": "particle"
   },
   "ฝรั่ง": {
-    "ipa": "/fa˨˩.raŋ˨˩/",
-    "source": "wiktionary",
-    "pos": "noun",
-    "origin": "khmer"
+    "ipa": "/fa˦˥.raŋ˨˩/",
+    "source": "manual"
   },
   "ภาษา": {
     "ipa": "/pʰaː˧.saː˩˩˦/",
@@ -231992,9 +231860,8 @@
     "origin": "pali-sanskrit"
   },
   "ฝรั่งเศส": {
-    "ipa": "/fa˨˩.raŋ˨˩.seːt̚˨˩/",
-    "source": "wiktionary",
-    "pos": "name"
+    "ipa": "/fa˦˥.raŋ˨˩.seːt̚˨˩/",
+    "source": "manual"
   },
   "โค": {
     "ipa": "/kʰoː˧/",
@@ -237251,9 +237118,8 @@
     "pos": "noun"
   },
   "มันฝรั่ง": {
-    "ipa": "/man˧.fa˨˩.raŋ˨˩/",
-    "source": "wiktionary",
-    "pos": "noun"
+    "ipa": "/man˧.fa˦˥.raŋ˨˩/",
+    "source": "manual"
   },
   "กระจับปี่": {
     "ipa": "/kra˨˩.t͡ɕap̚˨˩.piː˨˩/",
@@ -257319,9 +257185,8 @@
     "pos": "name"
   },
   "หมากฝรั่ง": {
-    "ipa": "/maːk̚˨˩.fa˨˩.raŋ˨˩/",
-    "source": "wiktionary",
-    "pos": "noun"
+    "ipa": "/maːk̚˨˩.fa˦˥.raŋ˨˩/",
+    "source": "manual"
   },
   "ทอร์นาโด": {
     "ipa": "/tʰɔː˧.naː˧.doː˧/",
@@ -275489,9 +275354,8 @@
     "pos": "noun"
   },
   "หน่อไม้ฝรั่ง": {
-    "ipa": "/nɔː˨˩.maːj˦˥.fa˨˩.raŋ˨˩/",
-    "source": "wiktionary",
-    "pos": "noun"
+    "ipa": "/nɔː˨˩.maːj˦˥.fa˦˥.raŋ˨˩/",
+    "source": "manual"
   },
   "มะปราง": {
     "ipa": "/ma˦˥.praːŋ˧/",
@@ -278337,9 +278201,8 @@
     "origin": "pali-sanskrit"
   },
   "ฝรั่งขี้นก": {
-    "ipa": "/fa˨˩.raŋ˨˩.kʰiː˥˩.nok̚˦˥/",
-    "source": "wiktionary",
-    "pos": "noun"
+    "ipa": "/fa˦˥.raŋ˨˩.kʰiː˥˩.nok̚˦˥/",
+    "source": "manual"
   },
   "บาทหลวง": {
     "ipa": "/baːt̚˨˩.lua̯ŋ˩˩˦/",
@@ -291108,9 +290971,8 @@
     "origin": "malay"
   },
   "ฝรั่งมังค่า": {
-    "ipa": "/fa˨˩.raŋ˨˩.maŋ˧.kʰaː˥˩/",
-    "source": "wiktionary",
-    "pos": "noun"
+    "ipa": "/fa˦˥.raŋ˨˩.maŋ˧.kʰaː˥˩/",
+    "source": "manual"
   },
   "ลายสือ": {
     "ipa": "/laːj˧.sɯː˩˩˦/",
@@ -299103,9 +298965,8 @@
     "origin": "pali-sanskrit"
   },
   "มันฝรั่งทอด": {
-    "ipa": "/man˧.fa˨˩.raŋ˨˩.tʰɔːt̚˥˩/",
-    "source": "wiktionary",
-    "pos": "noun"
+    "ipa": "/man˧.fa˦˥.raŋ˨˩.tʰɔːt̚˥˩/",
+    "source": "manual"
   },
   "วันทำงาน": {
     "ipa": "/wan˧.tʰam˧.ŋaːn˧/",
@@ -299372,9 +299233,8 @@
     "pos": "noun"
   },
   "ผักชีฝรั่ง": {
-    "ipa": "/pʰak̚˨˩.t͡ɕʰiː˧.fa˨˩.raŋ˨˩/",
-    "source": "wiktionary",
-    "pos": "noun"
+    "ipa": "/pʰak̚˨˩.t͡ɕʰiː˧.fa˦˥.raŋ˨˩/",
+    "source": "manual"
   },
   "โองโขดง": {
     "ipa": "/ʔoːŋ˧.kʰa˨˩.doːŋ˧/",
@@ -303017,11 +302877,6 @@
     "source": "wiktionary",
     "pos": "name",
     "origin": "english"
-  },
-  "เช็กโกสโลวะเกีย": {
-    "ipa": "/t͡ɕʰek̚˦˥.koː˧.sa˨˩.loː˧.wa˦˥.kia̯˧/",
-    "source": "wiktionary",
-    "pos": "name"
   },
   "มงกุฏ": {
     "ipa": "/moŋ˧.kut̚˨˩/",
