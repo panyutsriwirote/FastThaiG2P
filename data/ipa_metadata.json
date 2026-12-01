@@ -4492,9 +4492,8 @@
     "model": "claude-opus-4.6"
   },
   "กระเกริก": {
-    "ipa": "/kra˨˩.kriːk̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kra˨˩.krɤːk̚˨˩/",
+    "source": "manual"
   },
   "กระเกริ่น": {
     "ipa": "/kra˨˩.krɤːn˨˩/",
@@ -8687,9 +8686,8 @@
     "source": "wiktionary"
   },
   "กะตังกะติ้ว": {
-    "ipa": "/ka˨˩.taŋ˧.ka˨˩.tia̯w˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ka˨˩.taŋ˧.ka˨˩.tiw˥˩/",
+    "source": "manual"
   },
   "กะตังใบ": {
     "ipa": "/ka˨˩.taŋ˧.baj˧/",
@@ -15061,9 +15059,8 @@
     "source": "wiktionary"
   },
   "การโหยหา": {
-    "ipa": "/kaːn˧.hɔːj˩˩˦.haː˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kaːn˧.hoːj˩˩˦.haː˩˩˦/",
+    "source": "manual"
   },
   "การโอบอุ้ม": {
     "ipa": "/kaːn˧.ʔoːp̚˨˩.ʔum˥˩/",
@@ -29389,9 +29386,8 @@
     "source": "wiktionary"
   },
   "ความล้มเหลว": {
-    "ipa": "/kʰwaːm˧.lom˦˥.lɛːw˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰwaːm˧.lom˦˥.leːw˩˩˦/",
+    "source": "manual"
   },
   "ความล้าสมัย": {
     "ipa": "/kʰwaːm˧.laː˦˥.sa˨˩.maj˩˩˦/",
@@ -30697,9 +30693,8 @@
     "source": "wiktionary"
   },
   "ความโหยหิว": {
-    "ipa": "/kʰwaːm˧.hɔːj˩˩˦.hiw˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰwaːm˧.hoːj˩˩˦.hiw˩˩˦/",
+    "source": "manual"
   },
   "ความโอบอ้อมอารี": {
     "ipa": "/kʰwaːm˧.ʔoːp̚˨˩.ʔɔːm˥˩.ʔaː˧.riː˧/",
@@ -40961,9 +40956,8 @@
     "model": "claude-opus-4.6"
   },
   "จุดหลอมเหลว": {
-    "ipa": "/t͡ɕut̚˨˩.lɔːm˩˩˦.lɛːw˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/t͡ɕut̚˨˩.lɔːm˩˩˦.leːw˩˩˦/",
+    "source": "manual"
   },
   "จุดหลัก": {
     "ipa": "/t͡ɕut̚˨˩.lak̚˨˩/",
@@ -48686,9 +48680,8 @@
     "source": "manual"
   },
   "ซิ่": {
-    "ipa": "/siː˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/si˥˩/",
+    "source": "manual"
   },
   "ซิ่ก": {
     "ipa": "/sik̚˥˩/",
@@ -60508,9 +60501,8 @@
     "source": "manual"
   },
   "ตึ๊ดตื๋อ": {
-    "ipa": "/tɯːt̚˦˥.tɯː˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/tɯt̚˦˥.tɯː˩˩˦/",
+    "source": "manual"
   },
   "ตึ๋งหนืด": {
     "ipa": "/tɯŋ˩˩˦.nɯːt̚˥˩/",
@@ -69441,7 +69433,7 @@
     "source": "wiktionary"
   },
   "ทึดทือ": {
-    "ipa": "/tʰɯːt̚˦˥.tʰɯː˧/",
+    "ipa": "/tʰɯt̚˦˥.tʰɯː˧/",
     "source": "manual"
   },
   "ทึม": {
@@ -81958,9 +81950,8 @@
     "model": "claude-opus-4.6"
   },
   "บึม": {
-    "ipa": "/bɯːm˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/bɯm˧/",
+    "source": "manual"
   },
   "บึ่ง": {
     "ipa": "/bɯŋ˨˩/",
@@ -104803,7 +104794,7 @@
     "source": "manual"
   },
   "พิธีอุมเราะห์": {
-    "ipa": "/pʰi˦˥.tʰiː˧.ʔum˧.raʔ˦˥/",
+    "ipa": "/pʰi˦˥.tʰiː˧.ʔum˧.rɔʔ˦˥/",
     "source": "manual"
   },
   "พิธีฮัจญ์": {
@@ -113294,9 +113285,8 @@
     "model": "claude-opus-4.6"
   },
   "มาฆ": {
-    "ipa": "/maːk̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/maːk̚˥˩/",
+    "source": "manual"
   },
   "มาฆบูชา": {
     "ipa": "/maː˧.kʰa˦˥.buː˧.t͡ɕʰaː˧/",
@@ -123346,14 +123336,12 @@
     "model": "claude-opus-4.6"
   },
   "ระโหย": {
-    "ipa": "/ra˦˥.hɔːj˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ra˦˥.hoːj˩˩˦/",
+    "source": "manual"
   },
   "ระโหยโรยแรง": {
-    "ipa": "/ra˦˥.hɔːj˩˩˦.roːj˧.rɛːŋ˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ra˦˥.hoːj˩˩˦.roːj˧.rɛːŋ˧/",
+    "source": "manual"
   },
   "ระใบ": {
     "ipa": "/ra˦˥.baj˧/",
@@ -142612,9 +142600,8 @@
     "source": "manual"
   },
   "ศูนย์สัมบูรณ์": {
-    "ipa": "/suːn˩˩˦.som˩˩˦.buːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/suːn˩˩˦.sam˩˩˦.buːn˧/",
+    "source": "manual"
   },
   "ศูนย์หน้า": {
     "ipa": "/suːn˩˩˦.naː˥˩/",
@@ -148170,9 +148157,8 @@
     "model": "claude-opus-4.6"
   },
   "สะทึ่น": {
-    "ipa": "/sa˨˩.tʰɯːn˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.tʰɯn˥˩/",
+    "source": "manual"
   },
   "สะท้อนใจ": {
     "ipa": "/sa˨˩.tʰɔːn˦˥.t͡ɕaj˧/",
@@ -148269,14 +148255,12 @@
     "model": "claude-opus-4.6"
   },
   "สะบึม": {
-    "ipa": "/sa˨˩.bɯːm˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.bɯm˧/",
+    "source": "manual"
   },
   "สะบึมส์": {
-    "ipa": "/sa˨˩.bɯːm˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.bɯm˧/",
+    "source": "manual"
   },
   "สะบู": {
     "ipa": "/sa˨˩.buː˧/",
@@ -148445,9 +148429,8 @@
     "model": "claude-opus-4.6"
   },
   "สะลึมสะลือ": {
-    "ipa": "/sa˨˩.lɯːm˧.sa˨˩.lɯː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.lɯm˧.sa˨˩.lɯː˧/",
+    "source": "manual"
   },
   "สะวันนา": {
     "ipa": "/sa˨˩.wan˧.naː˧/",
@@ -176642,9 +176625,8 @@
     "model": "claude-opus-4.6"
   },
   "อุมเราะห์": {
-    "ipa": "/ʔum˧.raʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔum˧.rɔʔ˦˥/",
+    "source": "manual"
   },
   "อุย": {
     "ipa": "/ʔuj˧/",
@@ -178728,9 +178710,8 @@
     "source": "wiktionary"
   },
   "เกริกก้อง": {
-    "ipa": "/krik̚˨˩.kɔːŋ˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/krɤːk̚˨˩.kɔːŋ˥˩/",
+    "source": "manual"
   },
   "เกริน": {
     "ipa": "/krɤːn˧/",
@@ -180260,9 +180241,8 @@
     "source": "wiktionary"
   },
   "เขิง": {
-    "ipa": "/kʰiŋ˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰɤːŋ˩˩˦/",
+    "source": "manual"
   },
   "เขิน ๆ": {
     "ipa": "/kʰin˩˩˦.kʰin˩˩˦/",
@@ -180270,14 +180250,12 @@
     "model": "claude-opus-4.6"
   },
   "เขินอาย": {
-    "ipa": "/kʰin˩˩˦.ʔaːj˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰɤːn˩˩˦.ʔaːj˧/",
+    "source": "manual"
   },
   "เขิบ": {
-    "ipa": "/kʰip̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰɤːp̚˨˩/",
+    "source": "manual"
   },
   "เขียงพระนางอี่": {
     "ipa": "/kʰia̯ŋ˩˩˦.pʰra˦˥.naːŋ˧.ʔiː˨˩/",
@@ -191022,9 +191000,8 @@
     "model": "claude-opus-4.6"
   },
   "เปรอะเปื้อน": {
-    "ipa": "/prɔʔ˨˩.pɯa̯n˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/prɤʔ˨˩.pɯa̯n˥˩/",
+    "source": "manual"
   },
   "เปรัก": {
     "ipa": "/pra˨˩.rak̚˦˥/",
@@ -194313,9 +194290,8 @@
     "model": "claude-opus-4.6"
   },
   "เพิงหมาแหงน": {
-    "ipa": "/pʰɤːŋ˧.maː˩˩˦.ŋɤːn˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰɤːŋ˧.maː˩˩˦.ŋɛːn˩˩˦/",
+    "source": "manual"
   },
   "เพิดเพ้ย": {
     "ipa": "/pʰɤːt̚˥˩.pʰɤːj˦˥/",
@@ -197865,9 +197841,8 @@
     "model": "claude-opus-4.6"
   },
   "เรื่องเหลวไหล": {
-    "ipa": "/rɯa̯ŋ˥˩.lɛːw˩˩˦.laj˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/rɯa̯ŋ˥˩.leːw˩˩˦.laj˩˩˦/",
+    "source": "manual"
   },
   "เรื่องไม่เป็นเรื่อง": {
     "ipa": "/rɯa̯ŋ˥˩.maj˥˩.pen˧.rɯa̯ŋ˥˩/",
@@ -203498,9 +203473,8 @@
     "model": "claude-opus-4.6"
   },
   "เหนอะ": {
-    "ipa": "/nɔʔ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/nɤʔ˨˩/",
+    "source": "manual"
   },
   "เหนอะหนะ": {
     "ipa": "/nɤ˨˩.naʔ˨˩/",
@@ -203929,9 +203903,8 @@
     "source": "wiktionary"
   },
   "เหยิบ": {
-    "ipa": "/jip̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/jɤːp̚˨˩/",
+    "source": "manual"
   },
   "เหยิบ ๆ": {
     "ipa": "/jip̚˨˩.jip̚˨˩/",
@@ -206781,9 +206754,8 @@
     "model": "claude-opus-4.6"
   },
   "เอ๊ว": {
-    "ipa": "/ʔia̯w˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔeːw˦˥/",
+    "source": "manual"
   },
   "เอ๊ะ": {
     "ipa": "/ʔeʔ˦˥/",
@@ -213387,9 +213359,8 @@
     "model": "claude-opus-4.6"
   },
   "แระ": {
-    "ipa": "/raʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/rɛʔ˦˥/",
+    "source": "manual"
   },
   "แรเส้น": {
     "ipa": "/rɛː˧.sen˥˩/",
@@ -218621,9 +218592,8 @@
     "source": "wiktionary"
   },
   "โบ๊ะ": {
-    "ipa": "/bɔʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/boʔ˦˥/",
+    "source": "manual"
   },
   "โบ๊เบ๊": {
     "ipa": "/boː˦˥.beː˦˥/",
@@ -222065,9 +222035,8 @@
     "model": "claude-opus-4.6"
   },
   "โหลยโถ้ย": {
-    "ipa": "/loːj˩˩˦.tʰɔːj˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/loːj˩˩˦.tʰoːj˥˩/",
+    "source": "manual"
   },
   "โหลเหล": {
     "ipa": "/loː˩˩˦.leː˩˩˦/",
@@ -222361,9 +222330,8 @@
     "source": "wiktionary"
   },
   "โอร": {
-    "ipa": "/ʔɔːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔoːn˧/",
+    "source": "manual"
   },
   "โอรสาธิราช": {
     "ipa": "/ʔoː˧.ra˦˥.saː˧.tʰi˦˥.raːt̚˥˩/",
@@ -250640,9 +250608,8 @@
     "pos": "verb"
   },
   "นักต้มตุ๋น": {
-    "ipa": "/nak̚˦˥.tum˥˩.tun˩˩˦/",
-    "source": "wiktionary",
-    "pos": "noun"
+    "ipa": "/nak̚˦˥.tom˥˩.tun˩˩˦/",
+    "source": "manual"
   },
   "องก์": {
     "ipa": "/ʔoŋ˧/",
@@ -304705,11 +304672,6 @@
     "source": "wiktionary",
     "pos": "noun"
   },
-  "โรคนอนไม่หลับ": {
-    "ipa": "/roːk̚˥˩.nɔːn˧.maj˥˩.lop̚˨˩/",
-    "source": "wiktionary",
-    "pos": "noun"
-  },
   "อิคิดนา": {
     "ipa": "/ʔi˨˩.kʰit̚˦˥.naː˥˩/",
     "source": "wiktionary",
@@ -310330,10 +310292,6 @@
   },
   "เอิ๊ก ๆ": {
     "ipa": "/ʔɤːk̚˦˥.ʔɤːk̚˦˥/",
-    "source": "wiktionary"
-  },
-  "โอโบ๊ะจามะ": {
-    "ipa": "/ʔoː˧.boʔ˦˥.t͡ɕaː˧.maʔ˦˥/",
     "source": "wiktionary"
   },
   "โนว์ฮาว": {
