@@ -1140,9 +1140,8 @@
     "model": "claude-opus-4.6"
   },
   "กรมส่งเสริมการเกษตร": {
-    "ipa": "/krom˧.soŋ˨˩.sɤːm˩˩˦.kaːn˧.ka˨˩.sɛːt̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/krom˧.soŋ˨˩.sɤːm˩˩˦.kaːn˧.ka˨˩.seːt̚˨˩/",
+    "source": "manual"
   },
   "กรมส่งเสริมคุณภาพสิ่งแวดล้อม": {
     "ipa": "/krom˧.soŋ˨˩.sɤːm˩˩˦.kʰun˧.na˦˥.pʰaːp̚˥˩.siŋ˨˩.wɛːt̚˥˩.lɔːm˦˥/",
@@ -12515,9 +12514,8 @@
     "model": "claude-opus-4.6"
   },
   "การปฏิรูปที่ดินเพื่อเกษตรกรรม": {
-    "ipa": "/kaːn˧.pa˨˩.ti˨˩.ruːp̚˨˩.tʰiː˥˩.din˧.pʰɯa̯˥˩.ka˨˩.seːt̚˨˩.ta˨˩.kam˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kaːn˧.pa˨˩.ti˨˩.ruːp̚˥˩.tʰiː˥˩.din˧.pʰɯa̯˥˩.ka˨˩.seːt̚˨˩.tra˨˩.kam˧/",
+    "source": "manual"
   },
   "การปฏิวัติสังคม": {
     "ipa": "/kaːn˧.pa˨˩.ti˨˩.wat̚˦˥.saŋ˩˩˦.kʰom˧/",
@@ -13992,9 +13990,8 @@
     "model": "claude-opus-4.6"
   },
   "การส่งเสริมการเกษตร": {
-    "ipa": "/kaːn˧.soŋ˨˩.sɤːm˩˩˦.kaːn˧.ka˨˩.sɛːt̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kaːn˧.soŋ˨˩.sɤːm˩˩˦.kaːn˧.ka˨˩.seːt̚˨˩/",
+    "source": "manual"
   },
   "การส่งเสียง": {
     "ipa": "/kaːn˧.soŋ˨˩.sia̯ŋ˩˩˦/",
@@ -24668,8 +24665,8 @@
     "source": "wiktionary"
   },
   "คณะกรมการจังหวัด": {
-    "ipa": "/kʰa˦˥.na˦˥.krom˧.ma˦˥.kaːn˧.t͡ɕaŋ˧.wat̚˨˩/",
-    "source": "wiktionary"
+    "ipa": "/kʰa˦˥.na˦˥.krom˧.kaːn˧.t͡ɕaŋ˧.wat̚˨˩/",
+    "source": "manual"
   },
   "คณะกรรมการชั่วคราว": {
     "ipa": "/kʰa˦˥.na˦˥.kam˧.ma˦˥.kaːn˧.t͡ɕʰua̯˥˩.kʰraːw˧/",
@@ -53070,9 +53067,8 @@
     "source": "manual"
   },
   "ด้วงโสน": {
-    "ipa": "/dua̯ŋ˥˩.soːn˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/dua̯ŋ˥˩.sa˨˩.noː˩˩˦/",
+    "source": "manual"
   },
   "ด้วงไฟ": {
     "ipa": "/dua̯ŋ˥˩.faj˧/",
@@ -54490,14 +54486,12 @@
     "model": "claude-opus-4.6"
   },
   "ตราภูมิ": {
-    "ipa": "/traː˧.pʰuː˧.miʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/traː˧.pʰuːm˧/",
+    "source": "manual"
   },
   "ตราภูมิคุ้มห้าม": {
-    "ipa": "/traː˧.pʰuː˧.miʔ˦˥.kʰum˦˥.haːm˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/traː˧.pʰuːm˧.kʰum˦˥.haːm˥˩/",
+    "source": "manual"
   },
   "ตราสารจัดตั้ง": {
     "ipa": "/traː˧.saːn˩˩˦.t͡ɕat̚˨˩.taŋ˥˩/",
@@ -54684,9 +54678,8 @@
     "source": "manual"
   },
   "ตรีภูมิ": {
-    "ipa": "/triː˧.pʰuː˧.miʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/triː˧.pʰuːm˧/",
+    "source": "manual"
   },
   "ตรีภูวะ": {
     "ipa": "/triː˧.pʰuː˧.waʔ˦˥/",
@@ -54699,9 +54692,8 @@
     "model": "claude-opus-4.6"
   },
   "ตรีมูรติ": {
-    "ipa": "/triː˧.muːn˧.tiʔ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/triː˧.muː˧.ra˦˥.ti˨˩/",
+    "source": "manual"
   },
   "ตรียมก": {
     "ipa": "/triː˧.ja˦˥.mok̚˦˥/",
@@ -57496,9 +57488,8 @@
     "model": "claude-opus-4.6"
   },
   "ตั้งภูมิลำเนา": {
-    "ipa": "/taŋ˥˩.pʰuː˧.mi˦˥.lam˧.naw˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/taŋ˥˩.pʰuːm˧.lam˧.naw˧/",
+    "source": "manual"
   },
   "ตั้งมั่น": {
     "ipa": "/taŋ˥˩.man˥˩/",
@@ -78421,9 +78412,8 @@
     "source": "manual"
   },
   "บทเจรจา": {
-    "ipa": "/bot̚˨˩.t͡ɕeːn˧.t͡ɕaː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/bot̚˨˩.t͡ɕeː˧.ra˦˥.t͡ɕaː˧/",
+    "source": "manual"
   },
   "บทเฉพาะกาล": {
     "ipa": "/bot̚˨˩.t͡ɕʰa˨˩.pʰɔʔ˦˥.kaːn˧/",
@@ -80247,9 +80237,8 @@
     "model": "claude-opus-4.6"
   },
   "บัตรพระภูมิ": {
-    "ipa": "/bat̚˨˩.pʰra˦˥.pʰuː˧.miʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/bat̚˨˩.pʰra˦˥.pʰuːm˧/",
+    "source": "manual"
   },
   "บัตรพระเกตุ": {
     "ipa": "/bat̚˨˩.pʰra˦˥.keːt̚˨˩/",
@@ -86391,9 +86380,8 @@
     "source": "manual"
   },
   "ประเทศเกษตรกรรม": {
-    "ipa": "/pra˨˩.tʰeːt̚˥˩.ka˨˩.set̚˨˩.ta˨˩.kam˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pra˨˩.tʰeːt̚˥˩.ka˨˩.seːt̚˨˩.tra˨˩.kam˧/",
+    "source": "manual"
   },
   "ประเทศเอกราช": {
     "ipa": "/pra˨˩.tʰeːt̚˥˩.ʔeːk̚˨˩.ka˨˩.raːt̚˥˩/",
@@ -99621,14 +99609,12 @@
     "model": "claude-opus-4.6"
   },
   "พรรคภูมิพลังเกษตรกรไทย": {
-    "ipa": "/pʰak̚˦˥.pʰuː˧.mi˦˥.pʰa˦˥.laŋ˧.ka˨˩.set̚˨˩.ta˨˩.kɔːn˧.tʰaj˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰak̚˦˥.pʰuːm˧.pʰa˦˥.laŋ˧.ka˨˩.seːt̚˨˩.tra˨˩.kɔːn˧.tʰaj˧/",
+    "source": "manual"
   },
   "พรรคภูมิใจไทย": {
-    "ipa": "/pʰak̚˦˥.pʰuː˧.mi˦˥.t͡ɕaj˧.tʰaj˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰak̚˦˥.pʰuːm˧.t͡ɕaj˧.tʰaj˧/",
+    "source": "manual"
   },
   "พรรคมติประชา": {
     "ipa": "/pʰak̚˦˥.ma˦˥.ti˨˩.pra˨˩.t͡ɕʰaː˧/",
@@ -106001,9 +105987,8 @@
     "model": "claude-opus-4.6"
   },
   "พุทธภูมิ": {
-    "ipa": "/pʰut̚˦˥.tʰa˦˥.pʰuː˧.miʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰut̚˦˥.tʰa˦˥.pʰuːm˧/",
+    "source": "manual"
   },
   "พุทธมณฑล": {
     "ipa": "/pʰut̚˦˥.tʰa˦˥.mon˧.tʰon˧/",
@@ -108139,9 +108124,8 @@
     "model": "claude-opus-4.6"
   },
   "ภรณีภู": {
-    "ipa": "/pʰɔːn˧.niː˧.pʰuː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰa˦˥.ra˦˥.niː˧.pʰuː˧/",
+    "source": "manual"
   },
   "ภรต": {
     "ipa": "/pʰa˦˥.rot̚˦˥/",
@@ -112594,9 +112578,8 @@
     "model": "claude-opus-4.6"
   },
   "มัชฌิมภูมิ": {
-    "ipa": "/mat̚˦˥.t͡ɕʰi˦˥.ma˦˥.pʰuː˧.miʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/mat̚˦˥.t͡ɕʰi˦˥.ma˦˥.pʰuːm˧/",
+    "source": "manual"
   },
   "มัชฌิมยาม": {
     "ipa": "/mat̚˦˥.t͡ɕʰi˦˥.ma˦˥.jaːm˧/",
@@ -119704,9 +119687,8 @@
     "source": "wiktionary"
   },
   "ยุทธภูมิ": {
-    "ipa": "/jut̚˦˥.tʰa˦˥.pʰuː˧.miʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/jut̚˦˥.tʰa˦˥.pʰuːm˧/",
+    "source": "manual"
   },
   "ยุทธวินัย": {
     "ipa": "/jut̚˦˥.tʰa˦˥.wi˦˥.naj˧/",
@@ -119871,9 +119853,8 @@
     "model": "claude-opus-4.6"
   },
   "ยุวเกษตรกร": {
-    "ipa": "/ju˦˥.wa˦˥.ka˨˩.set̚˨˩.ta˨˩.kɔːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ju˦˥.wa˦˥.ka˨˩.seːt̚˨˩.tra˨˩.kɔːn˧/",
+    "source": "manual"
   },
   "ยุส่ง": {
     "ipa": "/juʔ˦˥.soŋ˨˩/",
@@ -120672,9 +120653,8 @@
     "pos": "verb"
   },
   "ย้ายภูมิลำเนา": {
-    "ipa": "/jaːj˦˥.pʰuː˧.mi˦˥.lam˧.naw˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/jaːj˦˥.pʰuːm˧.lam˧.naw˧/",
+    "source": "manual"
   },
   "ย้ายสำมะโนครัว": {
     "ipa": "/jaːj˦˥.sam˩˩˦.ma˦˥.noː˧.kʰrua̯˧/",
@@ -128918,9 +128898,8 @@
     "model": "claude-opus-4.6"
   },
   "ลงอุโบสถ": {
-    "ipa": "/loŋ˧.ʔu˨˩.boːt̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/loŋ˧.ʔu˨˩.boː˧.sot̚˨˩/",
+    "source": "manual"
   },
   "ลงเข็ม": {
     "ipa": "/loŋ˧.kʰem˩˩˦/",
@@ -133027,9 +133006,8 @@
     "model": "claude-opus-4.6"
   },
   "ลูกกวิน": {
-    "ipa": "/luːk̚˥˩.kwin˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/luːk̚˥˩.ka˨˩.win˧/",
+    "source": "manual"
   },
   "ลูกกะจ๊อก": {
     "ipa": "/luːk̚˥˩.ka˨˩.t͡ɕɔːk̚˦˥/",
@@ -135459,9 +135437,8 @@
     "model": "claude-opus-4.6"
   },
   "วนภูมิ": {
-    "ipa": "/wa˦˥.na˦˥.pʰuː˧.miʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/wa˦˥.na˦˥.pʰuːm˧/",
+    "source": "manual"
   },
   "วนรอบ": {
     "ipa": "/won˧.rɔːp̚˥˩/",
@@ -136893,9 +136870,8 @@
     "model": "claude-opus-4.6"
   },
   "วันอุโบสถ": {
-    "ipa": "/wan˧.ʔu˨˩.boːt̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/wan˧.ʔu˨˩.boː˧.sot̚˨˩/",
+    "source": "manual"
   },
   "วันเกิดเหตุ": {
     "ipa": "/wan˧.kɤːt̚˨˩.heːt̚˨˩/",
@@ -138547,9 +138523,8 @@
     "model": "claude-opus-4.6"
   },
   "วิทยาภูมิคุ้มกัน": {
-    "ipa": "/wit̚˦˥.tʰa˦˥.jaː˧.pʰuː˧.mi˦˥.kʰum˦˥.kan˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/wit̚˦˥.tʰa˦˥.jaː˧.pʰuːm˧.kʰum˦˥.kan˧/",
+    "source": "manual"
   },
   "วิทยายน": {
     "ipa": "/wit̚˦˥.tʰa˦˥.jaː˧.jon˧/",
@@ -152379,7 +152354,7 @@
     "source": "manual"
   },
   "สำนักงานการปฏิรูปที่ดินเพื่อเกษตรกรรม": {
-    "ipa": "/sam˩˩˦.nak̚˦˥.ŋaːn˧.kaːn˧.pa˨˩.ti˨˩.ruːp̚˥˩.tʰiː˥˩.din˧.pʰɯa̯˥˩.ka˨˩.set̚˨˩.ta˨˩.kam˧/",
+    "ipa": "/sam˩˩˦.nak̚˦˥.ŋaːn˧.kaːn˧.pa˨˩.ti˨˩.ruːp̚˥˩.tʰiː˥˩.din˧.pʰɯa̯˥˩.ka˨˩.seːt̚˨˩.tra˨˩.kam˧/",
     "source": "manual"
   },
   "สำนักงานคณะกรรมการกฤษฎีกา": {
@@ -152637,9 +152612,8 @@
     "model": "claude-opus-4.6"
   },
   "สำนักงานเศรษฐกิจการเกษตร": {
-    "ipa": "/sam˩˩˦.nak̚˦˥.ŋaːn˧.seːt̚˨˩.tʰa˨˩.kit̚˨˩.kaːn˧.ka˨˩.set̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sam˩˩˦.nak̚˦˥.ŋaːn˧.seːt̚˨˩.tʰa˨˩.kit̚˨˩.kaːn˧.ka˨˩.seːt̚˨˩/",
+    "source": "manual"
   },
   "สำนักงานเศรษฐกิจอุตสาหกรรม": {
     "ipa": "/sam˩˩˦.nak̚˦˥.ŋaːn˧.seːt̚˨˩.tʰa˨˩.kit̚˨˩.ʔut̚˨˩.saː˩˩˦.ha˨˩.kam˧/",
@@ -166472,9 +166446,8 @@
     "model": "claude-opus-4.6"
   },
   "องค์การตลาดเพื่อเกษตรกร": {
-    "ipa": "/ʔoŋ˧.kaːn˧.ta˨˩.laːt̚˨˩.pʰɯa̯˥˩.ka˨˩.set̚˨˩.ta˨˩.kɔːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔoŋ˧.kaːn˧.ta˨˩.laːt̚˨˩.pʰɯa̯˥˩.ka˨˩.seːt̚˨˩.tra˨˩.kɔːn˧/",
+    "source": "manual"
   },
   "องค์การทอผ้า": {
     "ipa": "/ʔoŋ˧.kaːn˧.tʰɔː˧.pʰaː˥˩/",
@@ -168977,9 +168950,8 @@
     "source": "wiktionary"
   },
   "อวดภูมิ": {
-    "ipa": "/ʔua̯t̚˨˩.pʰuː˧.miʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔua̯t̚˨˩.pʰuːm˧/",
+    "source": "manual"
   },
   "อวดรวย": {
     "ipa": "/ʔua̯t̚˨˩.rua̯j˧/",
@@ -170870,9 +170842,8 @@
     "source": "manual"
   },
   "อัญประกาศเดี่ยว": {
-    "ipa": "/ʔan˧.pra˨˩.kaːt̚˨˩.dia̯w˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔan˧.ja˦˥.pra˨˩.kaːt̚˨˩.dia̯w˨˩/",
+    "source": "manual"
   },
   "อัญมัญ": {
     "ipa": "/ʔan˧.ja˦˥.man˧.ja˦˥/",
@@ -172839,9 +172810,8 @@
     "model": "claude-opus-4.6"
   },
   "อาปานภูมิ": {
-    "ipa": "/ʔaː˧.paːn˧.na˦˥.pʰuː˧.miʔ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔaː˧.paːn˧.na˦˥.pʰuːm˧/",
+    "source": "manual"
   },
   "อาปานศาลา": {
     "ipa": "/ʔaː˧.paːn˧.na˦˥.saː˩˩˦.laː˧/",
@@ -176317,7 +176287,7 @@
     "source": "manual"
   },
   "อุปกรณ์การเกษตร": {
-    "ipa": "/ʔu˨˩.pa˨˩.kɔːn˧.kaːn˧.ka˨˩.sɛːt̚˨˩/",
+    "ipa": "/ʔu˨˩.pa˨˩.kɔːn˧.kaːn˧.ka˨˩.seːt̚˨˩/",
     "source": "manual"
   },
   "อุปกรณ์การเขียน": {
@@ -179056,9 +179026,8 @@
     "source": "wiktionary"
   },
   "เกษตร-นวมินทร์": {
-    "ipa": "/ka˨˩.set̚˨˩.na˦˥.wa˦˥.min˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ka˨˩.seːt̚˨˩.na˦˥.wa˦˥.min˧/",
+    "source": "manual"
   },
   "เกษตรศาสตรดุษฎีบัณฑิต": {
     "ipa": "/ka˨˩.seːt̚˨˩.tra˨˩.saːt̚˨˩.dut̚˨˩.sa˨˩.diː˧.ban˧.dit̚˨˩/",
@@ -179073,9 +179042,8 @@
     "source": "manual"
   },
   "เกษตราธิการ": {
-    "ipa": "/ka˨˩.set̚˨˩.traː˧.tʰi˦˥.kaːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ka˨˩.seːt̚˨˩.traː˧.tʰi˦˥.kaːn˧/",
+    "source": "manual"
   },
   "เกษตรและสหกรณ์": {
     "ipa": "/ka˨˩.seːt̚˨˩.lɛʔ˦˥.sa˨˩.ha˨˩.kɔːn˧/",
@@ -185570,9 +185538,8 @@
     "model": "claude-opus-4.6"
   },
   "เช่าที่ดินเพื่อเกษตรกรรม": {
-    "ipa": "/t͡ɕʰaw˥˩.tʰiː˥˩.din˧.pʰɯa̯˥˩.ka˨˩.set̚˨˩.ta˨˩.kam˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/t͡ɕʰaw˥˩.tʰiː˥˩.din˧.pʰɯa̯˥˩.ka˨˩.seːt̚˨˩.tra˨˩.kam˧/",
+    "source": "manual"
   },
   "เช่าบ้าน": {
     "ipa": "/t͡ɕʰaw˥˩.baːn˥˩/",
@@ -185776,11 +185743,11 @@
     "model": "claude-opus-4.6"
   },
   "เซลล์ทุติยภูมิ": {
-    "ipa": "/sew˧.tʰut̚˦˥.ti˨˩.ja˨˩.pʰuː˧.miʔ˦˥/",
+    "ipa": "/sew˧.tʰu˦˥.ti˨˩.ja˦˥.pʰuːm˧/",
     "source": "manual"
   },
   "เซลล์ปฐมภูมิ": {
-    "ipa": "/sew˧.pa˨˩.tʰom˩˩˦.pʰuː˧.miʔ˦˥/",
+    "ipa": "/sew˧.pa˨˩.tʰom˩˩˦.ma˦˥.pʰuːm˧/",
     "source": "manual"
   },
   "เซลล์แมน": {
@@ -190721,9 +190688,8 @@
     "source": "wiktionary"
   },
   "เบี้ยจักจั่น": {
-    "ipa": "/bia̯˥˩.t͡ɕak̚˨˩.t͡ɕan˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/bia̯˥˩.t͡ɕak̚˨˩.ka˨˩.t͡ɕan˨˩/",
+    "source": "manual"
   },
   "เบี้ยต่อไส้": {
     "ipa": "/bia̯˥˩.tɔː˨˩.saj˥˩/",
@@ -199632,9 +199598,8 @@
     "source": "manual"
   },
   "เล่นอุตริ": {
-    "ipa": "/len˥˩.ʔut̚˨˩.triʔ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/len˥˩.ʔut̚˨˩.ta˨˩.riʔ˨˩/",
+    "source": "manual"
   },
   "เล่นอุบาทว์": {
     "ipa": "/len˥˩.ʔu˨˩.baːt̚˨˩/",
@@ -202427,9 +202392,8 @@
     "model": "claude-opus-4.6"
   },
   "เสียภูมิ": {
-    "ipa": "/sia̯˩˩˦.pʰuː˧.miʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sia̯˩˩˦.pʰuːm˧/",
+    "source": "manual"
   },
   "เสียมราฐ": {
     "ipa": "/sia̯m˩˩˦.raːt̚˨˩/",
@@ -210730,9 +210694,8 @@
     "source": "manual"
   },
   "แปรกขวางทาง": {
-    "ipa": "/prɛːk̚˨˩.kʰwaːŋ˩˩˦.tʰaːŋ˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pa˨˩.rɛːk̚˨˩.kʰwaːŋ˩˩˦.tʰaːŋ˧/",
+    "source": "manual"
   },
   "แปรกบัง": {
     "ipa": "/pa˨˩.rɛːk̚˨˩.baŋ˧/",
@@ -221228,9 +221191,8 @@
     "model": "claude-opus-4.6"
   },
   "โลกุตรภูมิ": {
-    "ipa": "/loː˧.kut̚˨˩.ta˨˩.ra˦˥.pʰuː˧.miʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/loː˧.kut̚˨˩.ta˨˩.ra˦˥.pʰuːm˧/",
+    "source": "manual"
   },
   "โลกุตระ": {
     "ipa": "/loː˧.kut̚˨˩.ta˨˩.raʔ˨˩/",
@@ -221795,24 +221757,20 @@
     "model": "claude-opus-4.6"
   },
   "โสนกินดอก": {
-    "ipa": "/soːn˩˩˦.kin˧.dɔːk̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.noː˩˩˦.kin˧.dɔːk̚˨˩/",
+    "source": "manual"
   },
   "โสนคางคก": {
-    "ipa": "/soːn˩˩˦.kʰaːŋ˧.kʰok̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.noː˩˩˦.kʰaːŋ˧.kʰok̚˦˥/",
+    "source": "manual"
   },
   "โสนหางไก่": {
-    "ipa": "/soːn˩˩˦.haːŋ˩˩˦.kaj˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.noː˩˩˦.haːŋ˩˩˦.kaj˨˩/",
+    "source": "manual"
   },
   "โสนหิน": {
-    "ipa": "/soːn˩˩˦.hin˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.noː˩˩˦.hin˩˩˦/",
+    "source": "manual"
   },
   "โสภ": {
     "ipa": "/soː˩˩˦.pʰa˦˥/",
@@ -228617,9 +228575,8 @@
     "model": "claude-opus-4.6"
   },
   "ไล่ภูมิ": {
-    "ipa": "/laj˥˩.pʰuː˧.miʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/laj˥˩.pʰuːm˧/",
+    "source": "manual"
   },
   "ไล่มาติด ๆ": {
     "ipa": "/laj˥˩.maː˧.tit̚˨˩.tit̚˨˩/",
@@ -229672,14 +229629,12 @@
     "model": "claude-opus-4.6"
   },
   "ครัวเชลย": {
-    "ipa": "/kʰrua̯˧.t͡ɕʰɤːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰrua̯˧.t͡ɕʰa˦˥.lɤːj˧/",
+    "source": "manual"
   },
   "ดาบเชลย": {
-    "ipa": "/daːp̚˨˩.t͡ɕʰɤːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/daːp̚˨˩.t͡ɕʰa˦˥.lɤːj˧/",
+    "source": "manual"
   },
   "ปล่อยปละละเลย": {
     "ipa": "/plɔːj˨˩.pla˨˩.la˦˥.lɤːj˧/",
@@ -289938,9 +289893,8 @@
     "pos": "noun"
   },
   "รู้คุณ": {
-    "ipa": "/ruː˦˥.kʰun˧.naʔ˦˥/",
-    "source": "wiktionary",
-    "pos": "adj"
+    "ipa": "/ruː˦˥.kʰun˧/",
+    "source": "manual"
   },
   "กตัญญุตา": {
     "ipa": "/ka˨˩.tan˧.ju˦˥.taː˧/",
@@ -296919,10 +296873,8 @@
     "pos": "noun"
   },
   "กรมการ": {
-    "ipa": "/krom˧.ma˦˥.kaːn˧/",
-    "source": "wiktionary",
-    "pos": "noun",
-    "origin": "pali-sanskrit"
+    "ipa": "/krom˧.kaːn˧/",
+    "source": "manual"
   },
   "พุ่มพวง": {
     "ipa": "/pʰum˥˩.pʰua̯ŋ˧/",
@@ -307801,14 +307753,6 @@
   },
   "หลกก": {
     "ipa": "/lak̚˨˩/",
-    "source": "wiktionary"
-  },
-  "การรู้คุณ": {
-    "ipa": "/kaːn˧.ruː˦˥.kʰun˧/",
-    "source": "wiktionary"
-  },
-  "ความรู้คุณ": {
-    "ipa": "/kʰwaːm˧.ruː˦˥.kʰun˧/",
     "source": "wiktionary"
   },
   "เอเชนต์": {
