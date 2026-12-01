@@ -193230,14 +193230,12 @@
     "source": "manual"
   },
   "เผยิบ": {
-    "ipa": "/pʰa˨˩.jip̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰa˨˩.jɤːp̚˨˩/",
+    "source": "manual"
   },
   "เผยิบ ๆ": {
-    "ipa": "/pʰa˨˩.jip̚˦˥.pʰa˨˩.jip̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰa˨˩.jɤːp̚˨˩.pʰa˨˩.jɤːp̚˨˩/",
+    "source": "manual"
   },
   "เผยิบผยาบ": {
     "ipa": "/pʰa˨˩.jɤːp̚˨˩.pʰa˨˩.jaːp̚˨˩/",
@@ -207698,14 +207696,12 @@
     "source": "manual"
   },
   "แขม็บ": {
-    "ipa": "/kʰa˨˩.mep̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰa˨˩.mɛp̚˨˩/",
+    "source": "manual"
   },
   "แขม็บ ๆ": {
-    "ipa": "/kʰa˨˩.mep̚˦˥.kʰa˨˩.mep̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰa˨˩.mɛp̚˨˩.kʰa˨˩.mɛp̚˨˩/",
+    "source": "manual"
   },
   "แขม่วท้อง": {
     "ipa": "/kʰa˨˩.mua̯j˥˩.tʰɔːŋ˦˥/",
@@ -214375,14 +214371,12 @@
     "model": "claude-opus-4.6"
   },
   "แหมะ": {
-    "ipa": "/maʔ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/mɛ˨˩/",
+    "source": "manual"
   },
   "แหมะ ๆ": {
-    "ipa": "/maʔ˨˩.maʔ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/mɛ˨˩.mɛ˨˩/",
+    "source": "manual"
   },
   "แหม็บ": {
     "ipa": "/mɛp̚˨˩/",
@@ -214408,14 +214402,12 @@
     "model": "claude-opus-4.6"
   },
   "แหยะ": {
-    "ipa": "/jaʔ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/jɛ˨˩/",
+    "source": "manual"
   },
   "แหยะ ๆ": {
-    "ipa": "/jaʔ˨˩.jaʔ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/jɛ˨˩.jɛ˨˩/",
+    "source": "manual"
   },
   "แหย็ม": {
     "ipa": "/jɛm˩˩˦/",
@@ -221159,9 +221151,8 @@
     "source": "manual"
   },
   "โลกุตระ": {
-    "ipa": "/loː˧.kut̚˨˩.ta˨˩.raʔ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/loː˧.kut̚˨˩.ta˨˩.ra˦˥/",
+    "source": "manual"
   },
   "โลกเชษฐ์": {
     "ipa": "/loːk̚˥˩.ka˨˩.t͡ɕʰeːt̚˥˩/",
