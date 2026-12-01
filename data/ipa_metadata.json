@@ -8225,9 +8225,8 @@
     "source": "manual"
   },
   "กษีรรส": {
-    "ipa": "/ka˨˩.siː˧.ra˦˥.rot̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ka˨˩.siː˩˩˦.ra˦˥.rot̚˦˥/",
+    "source": "manual"
   },
   "กส.บ.": {
     "ipa": "/kɔː˧.sɔː˩˩˦.bɔː˧/",
@@ -9979,9 +9978,8 @@
     "model": "claude-opus-4.6"
   },
   "กัตรทัณฑ์": {
-    "ipa": "/kat̚˨˩.tra˧.tʰan˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kat̚˨˩.tra˨˩.tʰan˧/",
+    "source": "manual"
   },
   "กัตรา": {
     "ipa": "/kat̚˨˩.traː˧/",
@@ -10263,9 +10261,8 @@
     "model": "claude-opus-4.6"
   },
   "กัมพุชพากย์": {
-    "ipa": "/kam˧.pʰut̚˦˥.t͡ɕʰa˨˩.pʰaːk̚˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kam˧.pʰut̚˦˥.t͡ɕʰa˦˥.pʰaːk̚˥˩/",
+    "source": "manual"
   },
   "กัมพู": {
     "ipa": "/kam˧.pʰuː˧/",
@@ -13774,8 +13771,8 @@
     "source": "wiktionary"
   },
   "การสมมติ": {
-    "ipa": "/kaːn˧.som˩˩˦.mot̚˦˥/",
-    "source": "wiktionary"
+    "ipa": "/kaːn˧.som˩˩˦.mut̚˦˥/",
+    "source": "manual"
   },
   "การสมสู่": {
     "ipa": "/kaːn˧.som˩˩˦.suː˨˩/",
@@ -17204,9 +17201,8 @@
     "source": "wiktionary"
   },
   "กุนที": {
-    "ipa": "/kun˧.tʰiː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kun˧.na˦˥.tʰiː˧/",
+    "source": "manual"
   },
   "กุบ": {
     "ipa": "/kup̚˨˩/",
@@ -20682,9 +20678,8 @@
     "model": "claude-opus-4.6"
   },
   "ขัชกะ": {
-    "ipa": "/kʰat̚˨˩.t͡ɕaʔ˨˩.kaʔ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰat̚˨˩.t͡ɕʰa˦˥.ka˨˩/",
+    "source": "manual"
   },
   "ขัณฑสีมา": {
     "ipa": "/kʰan˩˩˦.tʰa˦˥.siː˩˩˦.maː˧/",
@@ -23600,9 +23595,8 @@
     "model": "claude-opus-4.6"
   },
   "ข้อสมมติ": {
-    "ipa": "/kʰɔː˥˩.som˩˩˦.mot̚˨˩.ti˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰɔː˥˩.som˩˩˦.mut̚˦˥/",
+    "source": "manual"
   },
   "ข้อสรุป": {
     "ipa": "/kʰɔː˥˩.sa˨˩.rup̚˨˩/",
@@ -24982,9 +24976,8 @@
     "source": "wiktionary"
   },
   "คดีอุกฉกรรจ์": {
-    "ipa": "/kʰa˦˥.diː˧.ʔuk̚˨˩.ka˨˩.t͡ɕʰan˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰa˦˥.diː˧.ʔuk̚˨˩.t͡ɕʰa˨˩.kan˧/",
+    "source": "manual"
   },
   "คดีอุทลุม": {
     "ipa": "/kʰa˦˥.diː˧.ʔut̚˨˩.tʰa˦˥.lum˧/",
@@ -27001,9 +26994,8 @@
     "source": "manual"
   },
   "ครุคระ": {
-    "ipa": "/kʰruk̚˦˥.kʰraʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰru˦˥.kʰra˦˥/",
+    "source": "manual"
   },
   "ครุฑกระทง": {
     "ipa": "/kʰrut̚˦˥.kra˨˩.tʰoŋ˧/",
@@ -32157,9 +32149,8 @@
     "model": "claude-opus-4.6"
   },
   "คันถรจนาจารย์": {
-    "ipa": "/kʰan˧.tʰa˦˥.ra˦˥.t͡ɕa˨˩.naː˧.t͡ɕaːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰan˧.tʰa˨˩.rot̚˦˥.t͡ɕa˨˩.naː˧.t͡ɕaːn˧/",
+    "source": "manual"
   },
   "คันทรง": {
     "ipa": "/kʰan˧.tʰroŋ˧/",
@@ -57588,9 +57579,8 @@
     "model": "claude-opus-4.6"
   },
   "ตั้งสมมติฐาน": {
-    "ipa": "/taŋ˥˩.som˩˩˦.mot̚˦˥.ti˨˩.tʰaːn˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/taŋ˥˩.som˩˩˦.mut̚˦˥.ti˨˩.tʰaːn˩˩˦/",
+    "source": "manual"
   },
   "ตั้งสมาธิ": {
     "ipa": "/taŋ˥˩.sa˨˩.maː˧.tʰiʔ˦˥/",
@@ -64157,9 +64147,8 @@
     "model": "claude-opus-4.6"
   },
   "ทนทุกข์ทรมาณ": {
-    "ipa": "/tʰon˧.tʰuk̚˦˥.tʰɔː˧.ra˧.maːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/tʰon˧.tʰuk̚˦˥.tʰɔː˧.ra˦˥.maːn˧/",
+    "source": "manual"
   },
   "ทนทุกข์ทรมาน": {
     "ipa": "/tʰon˧.tʰuk̚˦˥.tʰɔː˧.ra˦˥.maːn˧/",
@@ -64468,9 +64457,8 @@
     "source": "manual"
   },
   "ทรภิกษ์": {
-    "ipa": "/tʰɔː˧.ra˧.pʰik̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/tʰɔː˧.ra˦˥.pʰik̚˦˥/",
+    "source": "manual"
   },
   "ทรมาณ": {
     "ipa": "/tʰɔː˧.ra˦˥.maːn˧/",
@@ -70084,9 +70072,8 @@
     "model": "claude-opus-4.6"
   },
   "ทุ่งเสลี่ยมชนูปถัมภ์": {
-    "ipa": "/tʰuŋ˥˩.sa˨˩.lia̯m˥˩.t͡ɕʰa˦˥.nuːp̚˨˩.tʰam˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/tʰuŋ˥˩.sa˨˩.lia̯m˨˩.t͡ɕʰa˦˥.nuː˧.pa˨˩.tʰam˩˩˦/",
+    "source": "manual"
   },
   "ทุ่งโพธิ์": {
     "ipa": "/tʰuŋ˥˩.pʰoː˧/",
@@ -75119,9 +75106,8 @@
     "source": "wiktionary"
   },
   "นามสมมุติ": {
-    "ipa": "/naːm˧.som˩˩˦.mut̚˨˩.tiʔ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/naːm˧.som˩˩˦.mut̚˦˥/",
+    "source": "manual"
   },
   "นามานุกรม": {
     "ipa": "/naː˧.maː˧.nu˦˥.krom˧/",
@@ -75810,9 +75796,8 @@
     "model": "claude-opus-4.6"
   },
   "นิติสมมติ": {
-    "ipa": "/ni˦˥.ti˨˩.som˩˩˦.mot̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ni˦˥.ti˨˩.som˩˩˦.mut̚˦˥/",
+    "source": "manual"
   },
   "นิติสัมพันธ์": {
     "ipa": "/ni˦˥.ti˨˩.sam˩˩˦.pʰan˧/",
@@ -76193,9 +76178,8 @@
     "model": "claude-opus-4.6"
   },
   "นิลปัทม์": {
-    "ipa": "/nin˧.la˦˥.pat̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/nin˧.la˦˥.pat̚˨˩/",
+    "source": "manual"
   },
   "นิลรัตน์": {
     "ipa": "/nin˧.la˦˥.rat̚˦˥/",
@@ -78432,9 +78416,8 @@
     "source": "manual"
   },
   "บทวาร": {
-    "ipa": "/bot̚˨˩.waːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/bot̚˨˩.tʰa˦˥.waːn˧/",
+    "source": "manual"
   },
   "บทวิจารณ์": {
     "ipa": "/bot̚˨˩.wi˦˥.t͡ɕaːn˧/",
@@ -78447,9 +78430,8 @@
     "model": "claude-opus-4.6"
   },
   "บทวเรศ": {
-    "ipa": "/bot̚˨˩.wa˦˥.reːt̚˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/bot̚˨˩.tʰa˦˥.wa˦˥.reːt̚˥˩/",
+    "source": "manual"
   },
   "บทศรี": {
     "ipa": "/bot̚˨˩.tʰa˦˥.siː˩˩˦/",
@@ -87336,9 +87318,8 @@
     "model": "claude-opus-4.6"
   },
   "ปริวรรตกรรม": {
-    "ipa": "/pa˨˩.ri˨˩.wat̚˦˥.ta˨˩.kam˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pa˨˩.ri˦˥.wat̚˦˥.ta˨˩.kam˧/",
+    "source": "manual"
   },
   "ปริวรรตทัศน์": {
     "ipa": "/pa˨˩.ri˦˥.wat̚˦˥.tʰat̚˦˥/",
@@ -87349,9 +87330,8 @@
     "source": "manual"
   },
   "ปริวัตร": {
-    "ipa": "/pa˨˩.ri˨˩.wat̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pa˨˩.ri˦˥.wat̚˦˥/",
+    "source": "manual"
   },
   "ปริวาร": {
     "ipa": "/pa˨˩.ri˦˥.waːn˧/",
@@ -100434,7 +100414,7 @@
     "source": "manual"
   },
   "พระบรมสาทิสลักษณ์": {
-    "ipa": "/pʰra˦˥.bɔː˧.rom˧.ma˧.saː˩˩˦.tʰit̚˦˥.sa˨˩.lak̚˦˥/",
+    "ipa": "/pʰra˦˥.bɔː˧.rom˧.ma˦˥.saː˩˩˦.tʰit̚˦˥.sa˨˩.lak̚˦˥/",
     "source": "manual"
   },
   "พระบาทสมเด็จพระจุลจอมเกล้าฯ": {
@@ -100470,7 +100450,7 @@
     "source": "manual"
   },
   "พระบาทสมเด็จพระมหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร": {
-    "ipa": "/pʰra˦˥.baːt̚˨˩.som˩˩˦.det̚˨˩.pʰra˦˥.ma˦˥.haː˩˩˦.pʰuː˧.mi˦˥.pʰon˧.ʔa˨˩.dun˧.ja˦˥.deːt̚˨˩.ma˦˥.haː˩˩˦.raːt̚˥˩.bɔː˧.rom˧.ma˧.naːt̚˨˩.bɔ˧.pʰit̚˦˥/",
+    "ipa": "/pʰra˦˥.baːt̚˨˩.som˩˩˦.det̚˨˩.pʰra˦˥.ma˦˥.haː˩˩˦.pʰuː˧.mi˦˥.pʰon˧.ʔa˨˩.dun˧.ja˦˥.deːt̚˨˩.ma˦˥.haː˩˩˦.raːt̚˥˩.bɔː˧.rom˧.ma˦˥.naːt̚˥˩.bɔː˧.pʰit̚˦˥/",
     "source": "manual"
   },
   "พระบาทสมเด็จพระวชิรเกล้าเจ้าอยู่หัว": {
@@ -103311,9 +103291,8 @@
     "model": "claude-opus-4.6"
   },
   "พะยุพยุง": {
-    "ipa": "/pʰa˦˥.jup̚˦˥.pʰa˦˥.juŋ˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰa˦˥.ju˦˥.pʰa˦˥.juŋ˧/",
+    "source": "manual"
   },
   "พะรุงพะรัง": {
     "ipa": "/pʰa˦˥.ruŋ˧.pʰa˦˥.raŋ˧/",
@@ -103618,9 +103597,8 @@
     "source": "manual"
   },
   "พัญจน์": {
-    "ipa": "/pʰan˦˥.t͡ɕon˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰan˧/",
+    "source": "manual"
   },
   "พัฒกี": {
     "ipa": "/pʰat̚˦˥.tʰa˦˥.kiː˧/",
@@ -109836,9 +109814,8 @@
     "source": "wiktionary"
   },
   "ภูมิซรอล": {
-    "ipa": "/pʰuː˧.mi˧.sɔːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰuːm˧.sa˦˥.rɔːn˧/",
+    "source": "manual"
   },
   "ภูมิฐาน": {
     "ipa": "/pʰuːm˧.tʰaːn˩˩˦/",
@@ -109850,9 +109827,8 @@
     "model": "claude-opus-4.6"
   },
   "ภูมิธร": {
-    "ipa": "/pʰuː˧.mi˧.tʰɔːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰuː˧.mi˦˥.tʰɔːn˧/",
+    "source": "manual"
   },
   "ภูมิธรรม": {
     "ipa": "/pʰuːm˧.tʰam˧/",
@@ -109864,18 +109840,16 @@
     "model": "claude-opus-4.6"
   },
   "ภูมินาถ": {
-    "ipa": "/pʰuː˧.mi˧.naːt̚˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰuː˧.mi˦˥.naːt̚˥˩/",
+    "source": "manual"
   },
   "ภูมินิเวศน์": {
     "ipa": "/pʰuː˧.mi˦˥.ni˦˥.weːt̚˥˩/",
     "source": "manual"
   },
   "ภูมิบดี": {
-    "ipa": "/pʰuː˧.mi˧.bɔː˧.diː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰuː˧.mi˦˥.bɔː˧.diː˧/",
+    "source": "manual"
   },
   "ภูมิบริมาณ": {
     "ipa": "/pʰuː˧.mi˦˥.bɔː˧.ri˧.maːn˧/",
@@ -109890,24 +109864,20 @@
     "source": "wiktionary"
   },
   "ภูมิปัญญาชาวบ้าน": {
-    "ipa": "/pʰuː˧.mi˧.pan˧.jaː˧.t͡ɕʰaːw˧.baːn˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰuːm˧.pan˧.jaː˧.t͡ɕʰaːw˧.baːn˥˩/",
+    "source": "manual"
   },
   "ภูมิปัญญาท้องถิ่น": {
-    "ipa": "/pʰuː˧.mi˧.pan˧.jaː˧.tʰɔːŋ˦˥.tʰin˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰuːm˧.pan˧.jaː˧.tʰɔːŋ˦˥.tʰin˨˩/",
+    "source": "manual"
   },
   "ภูมิพล": {
-    "ipa": "/pʰuː˧.mi˧.pʰon˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰuː˧.mi˦˥.pʰon˧/",
+    "source": "manual"
   },
   "ภูมิภาพ": {
-    "ipa": "/pʰuː˧.mi˧.pʰaːp̚˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰuː˧.mi˦˥.pʰaːp̚˥˩/",
+    "source": "manual"
   },
   "ภูมิภุช": {
     "ipa": "/pʰuː˧.mi˦˥.pʰut̚˦˥/",
@@ -109922,14 +109892,12 @@
     "source": "wiktionary"
   },
   "ภูมิลำเนาเฉพาะการ": {
-    "ipa": "/pʰuː˧.mi˧.lam˧.naw˧.t͡ɕʰa˨˩.pʰɔʔ˨˩.kaːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰuːm˧.lam˧.naw˧.t͡ɕʰa˨˩.pʰɔʔ˦˥.kaːn˧/",
+    "source": "manual"
   },
   "ภูมิลำเนาเดิม": {
-    "ipa": "/pʰuː˧.mi˧.lam˧.naw˧.dɤːm˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰuːm˧.lam˧.naw˧.dɤːm˧/",
+    "source": "manual"
   },
   "ภูมิวิทยา": {
     "ipa": "/pʰuː˧.mi˦˥.wit̚˦˥.tʰa˦˥.jaː˧/",
@@ -109952,14 +109920,12 @@
     "source": "manual"
   },
   "ภูมิสถาปัตยกรรม": {
-    "ipa": "/pʰuː˧.mi˧.sa˨˩.tʰaː˩˩˦.pat̚˨˩.ta˨˩.ja˨˩.kam˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰuː˧.mi˦˥.sa˨˩.tʰaː˩˩˦.pat̚˨˩.ta˨˩.ja˦˥.kam˧/",
+    "source": "manual"
   },
   "ภูมิหลัง": {
-    "ipa": "/pʰuː˧.mi˧.laŋ˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰuːm˧.laŋ˩˩˦/",
+    "source": "manual"
   },
   "ภูมี": {
     "ipa": "/pʰuː˧.miː˧/",
@@ -116578,7 +116544,7 @@
     "source": "manual"
   },
   "มูลนิธิช่วยคนตาบอดแห่งประเทศไทย ในพระบรมราชินูปถัมภ์": {
-    "ipa": "/muːn˧.la˦˥.ni˦˥.tʰi˦˥.t͡ɕʰua̯j˥˩.kʰon˧.taː˧.bɔːt̚˨˩.hɛŋ˨˩.pra˨˩.tʰeːt̚˥˩.tʰaj˧.naj˧.pʰra˦˥.bɔː˧.rom˧.maː˧.t͡ɕʰi˦˥.nuː˧.pa˨˩.tʰam˧/",
+    "ipa": "/muːn˧.la˦˥.ni˦˥.tʰi˦˥.t͡ɕʰua̯j˥˩.kʰon˧.taː˧.bɔːt̚˨˩.hɛŋ˨˩.pra˨˩.tʰeːt̚˥˩.tʰaj˧.naj˧.pʰra˦˥.bɔː˧.rom˧.ma˦˥.raː˧.t͡ɕʰi˦˥.nuː˧.pa˨˩.tʰam˩˩˦/",
     "source": "manual"
   },
   "มูลนิธิถันยรักษ์": {
@@ -117412,9 +117378,8 @@
     "source": "manual"
   },
   "ยมขันธ์": {
-    "ipa": "/jom˧.ma˦˥.kʰan˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/jom˧.ma˦˥.kʰan˩˩˦/",
+    "source": "manual"
   },
   "ยมทัณฑ์": {
     "ipa": "/jom˧.ma˦˥.tʰan˧/",
@@ -144170,9 +144135,8 @@
     "model": "claude-opus-4.6"
   },
   "สถาปนียพยากรณ์": {
-    "ipa": "/sa˨˩.tʰaː˩˩˦.pa˨˩.niː˧.ja˦˥.pʰa˨˩.jaː˧.kɔːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.tʰaː˩˩˦.pa˨˩.niː˧.ja˦˥.pʰa˦˥.jaː˧.kɔːn˧/",
+    "source": "manual"
   },
   "สถาปนียวาที": {
     "ipa": "/sa˨˩.tʰaː˩˩˦.pa˨˩.niː˧.ja˦˥.waː˧.tʰiː˧/",
@@ -157147,9 +157111,8 @@
     "model": "claude-opus-4.6"
   },
   "ส่วนบุญโญปถัมภ์ลำพูน": {
-    "ipa": "/sua̯n˨˩.bun˧.joː˧.pa˨˩.tʰam˧.lam˧.pʰuːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sua̯n˨˩.bun˧.joː˧.pa˨˩.tʰam˩˩˦.lam˧.pʰuːn˧/",
+    "source": "manual"
   },
   "ส่วนพระองค์": {
     "ipa": "/sua̯n˨˩.pʰra˦˥.ʔoŋ˧/",
@@ -166716,9 +166679,8 @@
     "source": "manual"
   },
   "องค์การเภสัชกรรม": {
-    "ipa": "/ʔoŋ˧.kaːn˧.pʰeː˧.sat̚˦˥.t͡ɕa˨˩.kam˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔoŋ˧.kaːn˧.pʰeː˧.sat̚˨˩.t͡ɕʰa˦˥.kam˧/",
+    "source": "manual"
   },
   "องค์การเอกชน": {
     "ipa": "/ʔoŋ˧.kaːn˧.ʔeːk̚˨˩.ka˨˩.t͡ɕʰon˧/",
@@ -169424,9 +169386,8 @@
     "source": "manual"
   },
   "อสัญญีสัตว์": {
-    "ipa": "/ʔa˨˩.san˧.jiː˧.sat̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔa˨˩.san˩˩˦.jiː˧.sat̚˨˩/",
+    "source": "manual"
   },
   "อสัญแดหวา": {
     "ipa": "/ʔa˨˩.san˩˩˦.ja˦˥.dɛː˧.waː˩˩˦/",
@@ -170446,9 +170407,8 @@
     "model": "claude-opus-4.6"
   },
   "อะมีรุ้ลฮัจย์": {
-    "ipa": "/ʔa˨˩.miː˧.run˦˥.hat̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔa˨˩.miː˧.run˦˥.hat̚˦˥/",
+    "source": "manual"
   },
   "อะม็อกซีซิลลิน": {
     "ipa": "/ʔa˨˩.mɔk̚˦˥.siː˥˩.sin˧.lin˧/",
@@ -176155,9 +176115,8 @@
     "model": "claude-opus-4.6"
   },
   "อุตตานภาพ": {
-    "ipa": "/ʔut̚˨˩.ta˨˩.naː˧.naʔ˦˥.pʰaːp̚˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔut̚˨˩.taː˧.na˦˥.pʰaːp̚˥˩/",
+    "source": "manual"
   },
   "อุตบล": {
     "ipa": "/ʔut̚˨˩.bon˧/",
@@ -189704,14 +189663,12 @@
     "source": "wiktionary"
   },
   "เนรนาด": {
-    "ipa": "/neːn˧.ra˦˥.naːt̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/neː˧.ra˦˥.naːt̚˥˩/",
+    "source": "manual"
   },
   "เนรนาถ": {
-    "ipa": "/neːn˧.ra˦˥.naːt̚˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/neː˧.ra˦˥.naːt̚˥˩/",
+    "source": "manual"
   },
   "เนระพูสี": {
     "ipa": "/neː˧.ra˦˥.pʰuː˧.siː˩˩˦/",
@@ -189872,9 +189829,8 @@
     "source": "manual"
   },
   "เนียรนาท": {
-    "ipa": "/nia̯n˧.naːt̚˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/nia̯˧.ra˦˥.naːt̚˥˩/",
+    "source": "manual"
   },
   "เนียรเทศ": {
     "ipa": "/nia̯˧.ra˦˥.tʰeːt̚˥˩/",
@@ -201662,8 +201618,8 @@
     "model": "claude-opus-4.6"
   },
   "สมมติเทพ": {
-    "ipa": "/som˩˩˦.mot̚˦˥.ti˨˩.tʰeːp̚˥˩/",
-    "source": "wiktionary"
+    "ipa": "/som˩˩˦.mut̚˦˥.ti˨˩.tʰeːp̚˥˩/",
+    "source": "manual"
   },
   "สมเด็จพระเจ้าพี่นางเธอ เจ้าฟ้ากัลยาณิวัฒนา กรมหลวงนราธิวาสราชครินทร์": {
     "ipa": "/som˩˩˦.det̚˨˩.pʰra˦˥.t͡ɕaːw˥˩.pʰiː˥˩.naːŋ˧.tʰɤː˧.t͡ɕaːw˥˩.faː˦˥.kan˧.la˦˥.jaː˧.ni˦˥.wat̚˦˥.tʰa˦˥.naː˧.krom˧.lua̯ŋ˩˩˦.na˦˥.raː˧.tʰi˦˥.waːt̚˥˩.raːt̚˥˩.kʰa˦˥.rin˧/",
@@ -242206,9 +242162,8 @@
     "origin": "english"
   },
   "บุคคลนิติสมมติ": {
-    "ipa": "/buk̚˨˩.kʰon˧.ni˦˥.ti˨˩.som˩˩˦.mot̚˦˥/",
-    "source": "wiktionary",
-    "pos": "noun"
+    "ipa": "/buk̚˨˩.kʰon˧.ni˦˥.ti˨˩.som˩˩˦.mut̚˦˥/",
+    "source": "manual"
   },
   "ทารกในครรภ์": {
     "ipa": "/tʰaː˧.rok̚˦˥.naj˧.kʰan˧/",
@@ -281218,10 +281173,8 @@
     "pos": "noun"
   },
   "สมมติ": {
-    "ipa": "/som˩˩˦.mot̚˦˥/",
-    "source": "wiktionary",
-    "pos": "verb",
-    "origin": "pali-sanskrit"
+    "ipa": "/som˩˩˦.mut̚˦˥/",
+    "source": "manual"
   },
   "สมมติฐาน": {
     "ipa": "/som˩˩˦.mut̚˦˥.ti˨˩.tʰaːn˩˩˦/",
