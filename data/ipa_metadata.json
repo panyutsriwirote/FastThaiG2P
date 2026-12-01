@@ -1550,9 +1550,8 @@
     "source": "wiktionary"
   },
   "กรรโหย": {
-    "ipa": "/kan˧.hɔːj˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kan˧.hoːj˩˩˦/",
+    "source": "manual"
   },
   "กรรไตร": {
     "ipa": "/kan˧.traj˧/",
@@ -24715,9 +24714,8 @@
     "model": "claude-opus-4.6"
   },
   "คณะทันตแพทยศาสตร์": {
-    "ipa": "/kʰa˦˥.naʔ˦˥.tʰan˧.ta˨˩.pʰɛːt̚˥˩.ta˨˩.jaʔ˦˥.saːt̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰa˦˥.naʔ˦˥.tʰan˧.ta˨˩.pʰɛːt̚˥˩.tʰa˦˥.ja˦˥.saːt̚˨˩/",
+    "source": "manual"
   },
   "คณะทัวร์": {
     "ipa": "/kʰa˦˥.naʔ˦˥.tʰua̯˧/",
@@ -24802,14 +24800,12 @@
     "model": "claude-opus-4.6"
   },
   "คณะวิศวกรรมศาสตร์": {
-    "ipa": "/kʰa˦˥.naʔ˦˥.wit̚˦˥.sa˨˩.wa˦˥.kam˧.saːt̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰa˦˥.naʔ˦˥.wit̚˦˥.sa˨˩.wa˦˥.kam˧.ma˦˥.saːt̚˨˩/",
+    "source": "manual"
   },
   "คณะศิลปกรรมศาสตร์": {
-    "ipa": "/kʰa˦˥.naʔ˦˥.sin˩˩˦.la˦˥.pa˨˩.kam˧.saːt̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰa˦˥.naʔ˦˥.sin˩˩˦.la˦˥.pa˨˩.kam˧.ma˦˥.saːt̚˨˩/",
+    "source": "manual"
   },
   "คณะศิลปศาสตร์": {
     "ipa": "/kʰa˦˥.naʔ˦˥.sin˩˩˦.la˦˥.pa˨˩.saːt̚˨˩/",
@@ -26789,9 +26785,8 @@
     "model": "claude-opus-4.6"
   },
   "ครีบอก": {
-    "ipa": "/kʰriːp̚˥˩.ʔɔk̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰriːp̚˥˩.ʔok̚˨˩/",
+    "source": "manual"
   },
   "ครีมล้างหน้า": {
     "ipa": "/kʰriːm˧.laːŋ˦˥.naː˥˩/",
@@ -27006,19 +27001,16 @@
     "source": "wiktionary"
   },
   "ครุศาสตรดุษฎีบัณฑิต": {
-    "ipa": "/kʰru˦˥.saːt̚˨˩.tra˨˩.dut̚˨˩.sa˨˩.diː˧.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰa˦˥.ru˦˥.saːt̚˨˩.dut̚˨˩.sa˨˩.diː˧.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "ครุศาสตรบัณฑิต": {
-    "ipa": "/kʰru˦˥.saːt̚˨˩.tra˨˩.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰa˦˥.ru˦˥.saːt̚˨˩.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "ครุศาสตรมหาบัณฑิต": {
-    "ipa": "/kʰru˦˥.saːt̚˨˩.tra˨˩.ma˦˥.haː˩˩˦.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰa˦˥.ru˦˥.saːt̚˨˩.ma˦˥.haː˩˩˦.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "ครุ่น": {
     "ipa": "/kʰrun˥˩/",
@@ -34267,9 +34259,8 @@
     "model": "claude-opus-4.6"
   },
   "คืบก็ทะเล ศอกก็ทะเล": {
-    "ipa": "/kʰɯːp̚˦˥.kɔː˥˩.tʰa˦˥.leː˧.sɔːk̚˨˩.kɔː˥˩.tʰa˦˥.leː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰɯːp̚˥˩.kɔː˥˩.tʰa˦˥.leː˧.sɔːk̚˨˩.kɔː˥˩.tʰa˦˥.leː˧/",
+    "source": "manual"
   },
   "คืบคลาน": {
     "ipa": "/kʰɯːp̚˥˩.kʰlaːn˧/",
@@ -49667,9 +49658,8 @@
     "model": "claude-opus-4.6"
   },
   "ซ้ำๆ ซากๆ": {
-    "ipa": "/sam˦˥.sam˦˥.saːk̚˦˥.saːk̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sam˦˥.sam˦˥.saːk̚˥˩.saːk̚˥˩/",
+    "source": "manual"
   },
   "ฌกส.": {
     "ipa": "/t͡ɕʰɔː˧.kɔː˧.sɔː˩˩˦/",
@@ -50678,9 +50668,8 @@
     "model": "claude-opus-4.6"
   },
   "ดะโต๊ะยุติธรรม": {
-    "ipa": "/da˨˩.toːʔ˦˥.jut̚˦˥.ti˨˩.tʰam˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/da˨˩.toʔ˦˥.jut̚˦˥.ti˨˩.tʰam˧/",
+    "source": "manual"
   },
   "ดัก ๆ": {
     "ipa": "/dak̚˨˩.dak̚˨˩/",
@@ -63772,9 +63761,8 @@
     "model": "claude-opus-4.6"
   },
   "ถ่ายภาพยนตร์": {
-    "ipa": "/tʰaːj˨˩.pʰaːp̚˦˥.pa˦˥.jon˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/tʰaːj˨˩.pʰaːp̚˥˩.pʰa˦˥.jon˧/",
+    "source": "manual"
   },
   "ถ่ายยา": {
     "ipa": "/tʰaːj˨˩.jaː˧/",
@@ -66544,24 +66532,20 @@
     "model": "claude-opus-4.6"
   },
   "ทันตแพทยศาสตรดุษฎีบัณฑิต": {
-    "ipa": "/tʰan˧.ta˨˩.pʰɛːt̚˥˩.ta˨˩.jaʔ˦˥.saːt̚˨˩.tra˨˩.dut̚˨˩.sa˨˩.diː˧.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/tʰan˧.ta˨˩.pʰɛːt̚˥˩.tʰa˦˥.ja˦˥.saːt̚˨˩.dut̚˨˩.sa˨˩.diː˧.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "ทันตแพทยศาสตรบัณฑิต": {
-    "ipa": "/tʰan˧.ta˨˩.pʰɛːt̚˥˩.ta˨˩.jaʔ˦˥.saːt̚˨˩.tra˨˩.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/tʰan˧.ta˨˩.pʰɛːt̚˥˩.tʰa˦˥.ja˦˥.saːt̚˨˩.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "ทันตแพทยศาสตรมหาบัณฑิต": {
-    "ipa": "/tʰan˧.ta˨˩.pʰɛːt̚˥˩.ta˨˩.jaʔ˦˥.saːt̚˨˩.tra˨˩.ma˦˥.haː˩˩˦.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/tʰan˧.ta˨˩.pʰɛːt̚˥˩.tʰa˦˥.ja˦˥.saːt̚˨˩.ma˦˥.haː˩˩˦.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "ทันตแพทยสภา": {
-    "ipa": "/tʰan˧.ta˨˩.pʰɛːt̚˥˩.ta˨˩.jaʔ˦˥.sa˨˩.pʰaː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/tʰan˧.ta˨˩.pʰɛːt̚˥˩.tʰa˦˥.ja˦˥.sa˨˩.pʰaː˧/",
+    "source": "manual"
   },
   "ทันทีทันควัน": {
     "ipa": "/tʰan˧.tʰiː˧.tʰan˧.kʰwan˧/",
@@ -72694,9 +72678,8 @@
     "source": "wiktionary"
   },
   "นมบกอกพร่อง": {
-    "ipa": "/nom˧.bok̚˨˩.ʔɔk̚˨˩.pʰrɔŋ˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/nom˧.bok̚˨˩.ʔok̚˨˩.pʰrɔŋ˥˩/",
+    "source": "manual"
   },
   "นมบอด": {
     "ipa": "/nom˧.bɔːt̚˨˩/",
@@ -76413,14 +76396,12 @@
     "model": "claude-opus-4.6"
   },
   "นิเทศศาสตรบัณฑิต": {
-    "ipa": "/ni˦˥.tʰeːt̚˥˩.sa˨˩.tʰra˨˩.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ni˦˥.tʰeːt̚˥˩.saːt̚˨˩.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "นิเทศศาสตรมหาบัณฑิต": {
-    "ipa": "/ni˦˥.tʰeːt̚˥˩.sa˨˩.tʰra˨˩.ma˦˥.haː˩˩˦.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ni˦˥.tʰeːt̚˥˩.saːt̚˨˩.ma˦˥.haː˩˩˦.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "นิเทศสัมพันธ์": {
     "ipa": "/ni˦˥.tʰeːt̚˥˩.sam˩˩˦.pʰan˧/",
@@ -99225,19 +99206,16 @@
     "model": "claude-opus-4.6"
   },
   "พยาบาลศาสตรดุษฎีบัณฑิต": {
-    "ipa": "/pʰa˦˥.jaː˧.baːn˧.saːt̚˨˩.tra˨˩.dut̚˨˩.sa˨˩.diː˧.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰa˦˥.jaː˧.baːn˧.saːt̚˨˩.dut̚˨˩.sa˨˩.diː˧.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "พยาบาลศาสตรบัณฑิต": {
-    "ipa": "/pʰa˦˥.jaː˧.baːn˧.saːt̚˨˩.tra˨˩.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰa˦˥.jaː˧.baːn˧.saːt̚˨˩.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "พยาบาลศาสตรมหาบัณฑิต": {
-    "ipa": "/pʰa˦˥.jaː˧.baːn˧.saːt̚˨˩.tra˨˩.ma˦˥.haː˩˩˦.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰa˦˥.jaː˧.baːn˧.saːt̚˨˩.ma˦˥.haː˩˩˦.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "พยาบาลศาสตร์": {
     "ipa": "/pʰa˦˥.jaː˧.baːn˧.saːt̚˨˩/",
@@ -101951,9 +101929,8 @@
     "model": "claude-opus-4.6"
   },
   "พฤติกรรมศาสตร์": {
-    "ipa": "/pʰrɯt̚˦˥.ti˨˩.kam˧.saːt̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰrɯt̚˦˥.ti˨˩.kam˧.ma˦˥.saːt̚˨˩/",
+    "source": "manual"
   },
   "พฤติกรรมเบี่ยงเบน": {
     "ipa": "/pʰrɯt̚˦˥.ti˨˩.kam˧.bia̯ŋ˨˩.beːn˧/",
@@ -102135,9 +102112,8 @@
     "model": "claude-opus-4.6"
   },
   "พลองแก้มอ้น": {
-    "ipa": "/pʰlɔːŋ˧.kɛːm˥˩.ʔɔːn˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰlɔːŋ˧.kɛːm˥˩.ʔon˥˩/",
+    "source": "manual"
   },
   "พลอด": {
     "ipa": "/pʰlɔːt̚˥˩/",
@@ -116643,9 +116619,8 @@
     "model": "claude-opus-4.6"
   },
   "มโนช": {
-    "ipa": "/ma˦˥.noːt̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ma˦˥.noːt̚˥˩/",
+    "source": "manual"
   },
   "มโนชญ์": {
     "ipa": "/ma˦˥.noːn˧/",
@@ -135260,8 +135235,8 @@
     "model": "claude-opus-4.6"
   },
   "วชิรพยาบาล": {
-    "ipa": "/wa˦˥.t͡ɕʰa˦˥.ra˦˥.pʰa˦˥.jaː˧.baːn˧/",
-    "source": "wiktionary"
+    "ipa": "/wa˦˥.t͡ɕʰi˦˥.ra˦˥.pʰa˦˥.jaː˧.baːn˧/",
+    "source": "manual"
   },
   "วชิรหัตถ์": {
     "ipa": "/wa˦˥.t͡ɕʰi˦˥.ra˦˥.hat̚˨˩/",
@@ -138528,19 +138503,16 @@
     "model": "claude-opus-4.6"
   },
   "วิทยาศาสตรดุษฎีบัณฑิต": {
-    "ipa": "/wit̚˦˥.tʰa˦˥.jaː˧.saːt̚˨˩.tra˨˩.dut̚˨˩.sa˨˩.diː˧.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/wit̚˦˥.tʰa˦˥.jaː˧.saːt̚˨˩.dut̚˨˩.sa˨˩.diː˧.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "วิทยาศาสตรบัณฑิต": {
-    "ipa": "/wit̚˦˥.tʰa˦˥.jaː˧.saːt̚˨˩.tra˨˩.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/wit̚˦˥.tʰa˦˥.jaː˧.saːt̚˨˩.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "วิทยาศาสตรมหาบัณฑิต": {
-    "ipa": "/wit̚˦˥.tʰa˦˥.jaː˧.saːt̚˨˩.tra˨˩.ma˦˥.haː˩˩˦.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/wit̚˦˥.tʰa˦˥.jaː˧.saːt̚˨˩.ma˦˥.haː˩˩˦.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "วิทยาศาสตร์กายภาพ": {
     "ipa": "/wit̚˦˥.tʰa˦˥.jaː˧.saːt̚˨˩.kaːj˧.ja˦˥.pʰaːp̚˥˩/",
@@ -139386,15 +139358,15 @@
     "source": "manual"
   },
   "วิศวกรรมศาสตรดุษฎีบัณฑิต": {
-    "ipa": "/wit̚˦˥.sa˨˩.wa˦˥.kam˧.saːt̚˨˩.tra˨˩.dut̚˨˩.sa˨˩.diː˧.ban˧.dit̚˨˩/",
+    "ipa": "/wit̚˦˥.sa˨˩.wa˦˥.kam˧.ma˦˥.saːt̚˨˩.dut̚˨˩.sa˨˩.diː˧.ban˧.dit̚˨˩/",
     "source": "manual"
   },
   "วิศวกรรมศาสตรบัณฑิต": {
-    "ipa": "/wit̚˦˥.sa˨˩.wa˦˥.kam˧.saːt̚˨˩.tra˨˩.ban˧.dit̚˨˩/",
+    "ipa": "/wit̚˦˥.sa˨˩.wa˦˥.kam˧.ma˦˥.saːt̚˨˩.ban˧.dit̚˨˩/",
     "source": "manual"
   },
   "วิศวกรรมศาสตรมหาบัณฑิต": {
-    "ipa": "/wit̚˦˥.sa˨˩.wa˦˥.kam˧.saːt̚˨˩.tra˨˩.ma˦˥.haː˩˩˦.ban˧.dit̚˨˩/",
+    "ipa": "/wit̚˦˥.sa˨˩.wa˦˥.kam˧.ma˦˥.saːt̚˨˩.ma˦˥.haː˩˩˦.ban˧.dit̚˨˩/",
     "source": "manual"
   },
   "วิศวกรรมอุตสาหการ": {
@@ -139943,9 +139915,8 @@
     "model": "claude-opus-4.6"
   },
   "วิ่งเหยาะๆ": {
-    "ipa": "/wiŋ˥˩.ja˨˩.jaʔ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/wiŋ˥˩.jɔ˨˩.jɔʔ˨˩/",
+    "source": "manual"
   },
   "วิ่งแข่ง": {
     "ipa": "/wiŋ˥˩.kʰɛːŋ˨˩/",
@@ -142041,19 +142012,16 @@
     "source": "wiktionary"
   },
   "ศิลปศาสตรดุษฎีบัณฑิต": {
-    "ipa": "/sin˩˩˦.la˦˥.pa˨˩.saːt̚˨˩.tra˨˩.dut̚˨˩.sa˨˩.diː˧.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sin˩˩˦.la˦˥.pa˨˩.saːt̚˨˩.dut̚˨˩.sa˨˩.diː˧.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "ศิลปศาสตรบัณฑิต": {
-    "ipa": "/sin˩˩˦.la˦˥.pa˨˩.saːt̚˨˩.tra˨˩.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sin˩˩˦.la˦˥.pa˨˩.saːt̚˨˩.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "ศิลปศาสตรมหาบัณฑิต": {
-    "ipa": "/sin˩˩˦.la˦˥.pa˨˩.saːt̚˨˩.tra˨˩.ma˦˥.haː˩˩˦.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sin˩˩˦.la˦˥.pa˨˩.saːt̚˨˩.ma˦˥.haː˩˩˦.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "ศิลปศึกษา": {
     "ipa": "/sin˩˩˦.la˦˥.pa˨˩.sɯk̚˨˩.saː˩˩˦/",
@@ -143997,19 +143965,16 @@
     "model": "claude-opus-4.6"
   },
   "สถาปัตยกรรมศาสตรดุษฎีบัณฑิต": {
-    "ipa": "/sa˨˩.tʰaː˩˩˦.pat̚˨˩.ta˨˩.ja˦˥.kam˧.saːt̚˨˩.tra˨˩.dut̚˨˩.sa˨˩.diː˧.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.tʰaː˩˩˦.pat̚˨˩.ta˨˩.ja˦˥.kam˧.ma˦˥.saːt̚˨˩.dut̚˨˩.sa˨˩.diː˧.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "สถาปัตยกรรมศาสตรบัณฑิต": {
-    "ipa": "/sa˨˩.tʰaː˩˩˦.pat̚˨˩.ta˨˩.ja˦˥.kam˧.saːt̚˨˩.tra˨˩.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.tʰaː˩˩˦.pat̚˨˩.ta˨˩.ja˦˥.kam˧.ma˦˥.saːt̚˨˩.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "สถาปัตยกรรมศาสตรมหาบัณฑิต": {
-    "ipa": "/sa˨˩.tʰaː˩˩˦.pat̚˨˩.ta˨˩.ja˦˥.kam˧.saːt̚˨˩.tra˨˩.ma˦˥.haː˩˩˦.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.tʰaː˩˩˦.pat̚˨˩.ta˨˩.ja˦˥.kam˧.ma˦˥.saːt̚˨˩.ma˦˥.haː˩˩˦.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "สถาปัตยกรรมศาสตร์": {
     "ipa": "/sa˨˩.tʰaː˩˩˦.pat̚˨˩.ta˨˩.ja˦˥.kam˧.ma˦˥.saːt̚˨˩/",
@@ -149678,24 +149643,20 @@
     "model": "claude-opus-4.6"
   },
   "สัตวแพทยศาสตรดุษฎีบัณฑิต": {
-    "ipa": "/sat̚˨˩.ta˨˩.wa˦˥.pʰɛːt̚˥˩.ta˨˩.ja˦˥.saːt̚˨˩.tra˨˩.dut̚˨˩.sa˨˩.diː˧.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sat̚˨˩.ta˨˩.wa˦˥.pʰɛːt̚˥˩.tʰa˦˥.ja˦˥.saːt̚˨˩.dut̚˨˩.sa˨˩.diː˧.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "สัตวแพทยศาสตรบัณฑิต": {
-    "ipa": "/sat̚˨˩.ta˨˩.wa˦˥.pʰɛːt̚˥˩.ta˨˩.ja˦˥.saːt̚˨˩.tra˨˩.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sat̚˨˩.ta˨˩.wa˦˥.pʰɛːt̚˥˩.tʰa˦˥.ja˦˥.saːt̚˨˩.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "สัตวแพทยศาสตรมหาบัณฑิต": {
-    "ipa": "/sat̚˨˩.ta˨˩.wa˦˥.pʰɛːt̚˥˩.ta˨˩.ja˦˥.saːt̚˨˩.tra˨˩.ma˦˥.haː˩˩˦.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sat̚˨˩.ta˨˩.wa˦˥.pʰɛːt̚˥˩.tʰa˦˥.ja˦˥.saːt̚˨˩.ma˦˥.haː˩˩˦.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "สัตวแพทยศาสตร์": {
-    "ipa": "/sat̚˨˩.ta˨˩.wa˦˥.pʰɛːt̚˥˩.ta˨˩.ja˦˥.saːt̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sat̚˨˩.ta˨˩.wa˦˥.pʰɛːt̚˥˩.tʰa˦˥.ja˦˥.saːt̚˨˩/",
+    "source": "manual"
   },
   "สัตวโลก": {
     "ipa": "/sat̚˨˩.ta˨˩.wa˦˥.loːk̚˥˩/",
@@ -150877,14 +150838,12 @@
     "model": "claude-opus-4.6"
   },
   "สาธารณสุขศาสตรบัณฑิต": {
-    "ipa": "/saː˩˩˦.tʰaː˧.ra˦˥.na˦˥.suk̚˨˩.kʰa˨˩.saːt̚˨˩.tra˨˩.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/saː˩˩˦.tʰaː˧.ra˦˥.na˦˥.suk̚˨˩.kʰa˨˩.saːt̚˨˩.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "สาธารณสุขศาสตรมหาบัณฑิต": {
-    "ipa": "/saː˩˩˦.tʰaː˧.ra˦˥.na˦˥.suk̚˨˩.kʰa˨˩.saːt̚˨˩.tra˨˩.ma˦˥.haː˩˩˦.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/saː˩˩˦.tʰaː˧.ra˦˥.na˦˥.suk̚˨˩.kʰa˨˩.saːt̚˨˩.ma˦˥.haː˩˩˦.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "สาธารณูปการ": {
     "ipa": "/saː˩˩˦.tʰaː˧.ra˦˥.nuː˧.pa˨˩.kaːn˧/",
@@ -170422,19 +170381,16 @@
     "model": "claude-opus-4.6"
   },
   "อักษรศาสตรดุษฎีบัณฑิต": {
-    "ipa": "/ʔak̚˨˩.sɔːn˩˩˦.saːt̚˨˩.tra˨˩.dut̚˨˩.sa˨˩.diː˧.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔak̚˨˩.sɔːn˩˩˦.saːt̚˨˩.dut̚˨˩.sa˨˩.diː˧.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "อักษรศาสตรบัณฑิต": {
-    "ipa": "/ʔak̚˨˩.sɔːn˩˩˦.saːt̚˨˩.tra˨˩.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔak̚˨˩.sɔːn˩˩˦.saːt̚˨˩.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "อักษรศาสตรมหาบัณฑิต": {
-    "ipa": "/ʔak̚˨˩.sɔːn˩˩˦.saːt̚˨˩.tra˨˩.ma˦˥.haː˩˩˦.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔak̚˨˩.sɔːn˩˩˦.saːt̚˨˩.ma˦˥.haː˩˩˦.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "อักษรสมัย": {
     "ipa": "/ʔak̚˨˩.sɔːn˩˩˦.sa˨˩.maj˩˩˦/",
@@ -172149,9 +172105,8 @@
     "model": "claude-opus-4.6"
   },
   "อั้นอ้น": {
-    "ipa": "/ʔan˥˩.ʔɔːn˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔan˥˩.ʔon˥˩/",
+    "source": "manual"
   },
   "อั้ม": {
     "ipa": "/ʔam˥˩/",
@@ -176047,11 +176002,11 @@
     "source": "manual"
   },
   "อุตสาหกรรมศาสตรบัณฑิต": {
-    "ipa": "/ʔut̚˨˩.saː˩˩˦.ha˨˩.kam˧.saːt̚˨˩.ban˧.dit̚˨˩/",
+    "ipa": "/ʔut̚˨˩.saː˩˩˦.ha˨˩.kam˧.ma˦˥.saːt̚˨˩.ban˧.dit̚˨˩/",
     "source": "manual"
   },
   "อุตสาหกรรมศาสตรมหาบัณฑิต": {
-    "ipa": "/ʔut̚˨˩.saː˩˩˦.ha˨˩.kam˧.saːt̚˨˩.ma˦˥.haː˩˩˦.ban˧.dit̚˨˩/",
+    "ipa": "/ʔut̚˨˩.saː˩˩˦.ha˨˩.kam˧.ma˦˥.saːt̚˨˩.ma˦˥.haː˩˩˦.ban˧.dit̚˨˩/",
     "source": "manual"
   },
   "อุตสาหกรรมศิลป์": {
@@ -180245,9 +180200,8 @@
     "source": "manual"
   },
   "เขิน ๆ": {
-    "ipa": "/kʰin˩˩˦.kʰin˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰɤːn˩˩˦.kʰɤːn˩˩˦/",
+    "source": "manual"
   },
   "เขินอาย": {
     "ipa": "/kʰɤːn˩˩˦.ʔaːj˧/",
@@ -188320,9 +188274,8 @@
     "source": "wiktionary"
   },
   "เทพยุดา": {
-    "ipa": "/tʰeːp̚˦˥.pʰa˦˥.ju˦˥.daː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/tʰeːp̚˥˩.pʰa˦˥.ju˦˥.daː˧/",
+    "source": "manual"
   },
   "เทพยเจ้า": {
     "ipa": "/tʰeːp̚˥˩.pʰa˦˥.ja˦˥.t͡ɕaːw˥˩/",
@@ -189623,9 +189576,8 @@
     "model": "claude-opus-4.6"
   },
   "เนียมอ้ม": {
-    "ipa": "/nia̯m˧.ʔɔːm˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/nia̯m˧.ʔom˥˩/",
+    "source": "manual"
   },
   "เนียร": {
     "ipa": "/nia̯n˧/",
@@ -203527,9 +203479,8 @@
     "model": "claude-opus-4.6"
   },
   "เหนียวเหนอะ": {
-    "ipa": "/nia̯w˩˩˦.nɔʔ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/nia̯w˩˩˦.nɤʔ˨˩/",
+    "source": "manual"
   },
   "เหนี่ยง": {
     "ipa": "/nia̯ŋ˨˩/",
@@ -203905,9 +203856,8 @@
     "source": "manual"
   },
   "เหยิบ ๆ": {
-    "ipa": "/jip̚˨˩.jip̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/jɤːp̚˨˩.jɤːp̚˨˩/",
+    "source": "manual"
   },
   "เหยียดยาว": {
     "ipa": "/jia̯t̚˨˩.jaːw˧/",
@@ -204793,9 +204743,8 @@
     "model": "claude-opus-4.6"
   },
   "เห็นอ้ม": {
-    "ipa": "/hen˩˩˦.ʔɔːm˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/hen˩˩˦.ʔom˥˩/",
+    "source": "manual"
   },
   "เห็นเขาขึ้นคานหาม เอามือประสานก้น": {
     "ipa": "/hen˩˩˦.kʰaw˩˩˦.kʰɯn˥˩.kʰaːn˧.haːm˩˩˦.ʔaw˧.mɯː˧.pra˨˩.saːn˩˩˦.kon˥˩/",
@@ -207713,24 +207662,20 @@
     "source": "manual"
   },
   "แขยงแขงขน": {
-    "ipa": "/kʰa˨˩.joŋ˧.kʰɛːŋ˩˩˦.kʰon˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰa˨˩.jɛːŋ˩˩˦.kʰɛːŋ˩˩˦.kʰon˩˩˦/",
+    "source": "manual"
   },
   "แขย็ก": {
-    "ipa": "/kʰa˨˩.jek̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰa˨˩.jɛk̚˦˥/",
+    "source": "manual"
   },
   "แขย็ก ๆ": {
-    "ipa": "/kʰa˨˩.jek̚˦˥.kʰa˨˩.jek̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰa˨˩.jɛk̚˦˥.kʰa˨˩.jɛk̚˦˥/",
+    "source": "manual"
   },
   "แขย็กๆ": {
-    "ipa": "/kʰa˨˩.jek̚˦˥.kʰa˨˩.jek̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰa˨˩.jɛk̚˦˥.kʰa˨˩.jɛk̚˦˥/",
+    "source": "manual"
   },
   "แขย่ง": {
     "ipa": "/kʰa˨˩.joŋ˥˩/",
@@ -208052,9 +207997,8 @@
     "model": "claude-opus-4.6"
   },
   "แคระแกร็น": {
-    "ipa": "/kʰa˦˥.raʔ˦˥.krɛn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰrɛʔ˦˥.krɛn˧/",
+    "source": "manual"
   },
   "แคร็ก": {
     "ipa": "/kʰrɛk̚˦˥/",
@@ -211593,24 +211537,20 @@
     "source": "wiktionary"
   },
   "แพทยศาสตรดุษฎีบัณฑิต": {
-    "ipa": "/pʰɛːt̚˦˥.ja˦˥.saːt̚˨˩.dut̚˨˩.sa˨˩.diː˧.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰɛːt̚˥˩.tʰa˦˥.ja˦˥.saːt̚˨˩.dut̚˨˩.sa˨˩.diː˧.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "แพทยศาสตรบัณฑิต": {
-    "ipa": "/pʰɛːt̚˦˥.ja˦˥.saːt̚˨˩.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰɛːt̚˥˩.tʰa˦˥.ja˦˥.saːt̚˨˩.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "แพทยศาสตรมหาบัณฑิต": {
-    "ipa": "/pʰɛːt̚˦˥.ja˦˥.saːt̚˨˩.ma˦˥.haː˩˩˦.ban˧.dit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰɛːt̚˥˩.tʰa˦˥.ja˦˥.saːt̚˨˩.ma˦˥.haː˩˩˦.ban˧.dit̚˨˩/",
+    "source": "manual"
   },
   "แพทยสภา": {
-    "ipa": "/pʰɛːt̚˦˥.ja˦˥.sa˨˩.pʰaː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰɛːt̚˥˩.tʰa˦˥.ja˦˥.sa˨˩.pʰaː˧/",
+    "source": "manual"
   },
   "แพทยา": {
     "ipa": "/pʰɛːt̚˥˩.tʰa˦˥.jaː˧/",
@@ -213213,9 +213153,8 @@
     "model": "claude-opus-4.6"
   },
   "แรงงานและสวัสดิการสังคม": {
-    "ipa": "/rɛːŋ˧.ŋaːn˧.laʔ˦˥.sa˨˩.wat̚˨˩.di˨˩.kaːn˧.saŋ˩˩˦.kʰom˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/rɛːŋ˧.ŋaːn˧.lɛʔ˦˥.sa˨˩.wat̚˨˩.di˨˩.kaːn˧.saŋ˩˩˦.kʰom˧/",
+    "source": "manual"
   },
   "แรงดลใจ": {
     "ipa": "/rɛːŋ˧.don˧.t͡ɕaj˧/",
@@ -219181,9 +219120,8 @@
     "model": "claude-opus-4.6"
   },
   "โพชฌงคปริตร": {
-    "ipa": "/pʰoːt̚˦˥.t͡ɕʰoŋ˧.kʰa˦˥.pa˨˩.rit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰoːt̚˥˩.t͡ɕʰoŋ˧.kʰa˦˥.pa˨˩.rit̚˨˩/",
+    "source": "manual"
   },
   "โพชฌงค์": {
     "ipa": "/pʰoːt̚˥˩.t͡ɕʰoŋ˧/",
