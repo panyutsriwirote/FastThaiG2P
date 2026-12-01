@@ -8231,14 +8231,12 @@
     "source": "wiktionary"
   },
   "กสร.": {
-    "ipa": "/kɔː˧.sɔː˧.rɔː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kɔː˧.sɔː˩˩˦.rɔː˧/",
+    "source": "manual"
   },
   "กสส.": {
-    "ipa": "/kɔː˧.sɔː˧.sɔː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kɔː˧.sɔː˩˩˦.sɔː˩˩˦/",
+    "source": "manual"
   },
   "กสอ.": {
     "ipa": "/kɔː˧.sɔː˩˩˦.ʔɔː˧/",
@@ -37919,19 +37917,16 @@
     "source": "wiktionary"
   },
   "จส.100": {
-    "ipa": "/t͡ɕɔː˧.sɔː˧.nɯŋ˨˩.rɔːj˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/t͡ɕɔː˧.sɔː˩˩˦.nɯŋ˨˩.rɔːj˦˥/",
+    "source": "manual"
   },
   "จสต.": {
-    "ipa": "/t͡ɕɔː˧.sɔː˧.tɔː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/t͡ɕɔː˧.sɔː˩˩˦.tɔː˧/",
+    "source": "manual"
   },
   "จสอ.": {
-    "ipa": "/t͡ɕɔː˧.sɔː˧.ʔɔː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/t͡ɕɔː˧.sɔː˩˩˦.ʔɔː˧/",
+    "source": "manual"
   },
   "จอกหูหนู": {
     "ipa": "/t͡ɕɔːk̚˨˩.huː˩˩˦.nuː˩˩˦/",
@@ -71161,7 +71156,7 @@
     "model": "claude-opus-4.6"
   },
   "ธนาคารเพื่อการเกษตรและสหกรณ์การเกษตร": {
-    "ipa": "/tʰa˦˥.naː˧.kʰaːn˧.pʰɯa̯˥˩.kaːn˧.ka˨˩.sɛːt̚˨˩.lɛʔ˦˥.sa˨˩.ha˨˩.kɔːn˧.kaːn˧.ka˨˩.seːt̚˨˩/",
+    "ipa": "/tʰa˦˥.naː˧.kʰaːn˧.pʰɯa̯˥˩.kaːn˧.ka˨˩.seːt̚˨˩.lɛʔ˦˥.sa˨˩.ha˨˩.kɔːn˧.kaːn˧.ka˨˩.seːt̚˨˩/",
     "source": "manual"
   },
   "ธนาคารเลือด": {
@@ -75009,8 +75004,8 @@
     "model": "claude-opus-4.6"
   },
   "นามสงเคราะห์": {
-    "ipa": "/naːm˧.ma˦˥.soŋ˩˩˦.kʰrɔʔ˦˥/",
-    "source": "wiktionary"
+    "ipa": "/naːm˧.soŋ˩˩˦.kʰrɔʔ˦˥/",
+    "source": "manual"
   },
   "นามสมญา": {
     "ipa": "/naːm˧.som˩˩˦.jaː˧/",
@@ -84086,9 +84081,8 @@
     "model": "claude-opus-4.6"
   },
   "ปณช.": {
-    "ipa": "/pa˨˩.na˦˥.t͡ɕʰɔː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pɔː˧.nɔː˧.t͡ɕʰɔː˧/",
+    "source": "manual"
   },
   "ปณต": {
     "ipa": "/pa˨˩.not̚˦˥/",
@@ -84096,14 +84090,12 @@
     "model": "claude-opus-4.6"
   },
   "ปณฝ.": {
-    "ipa": "/pa˨˩.na˦˥.fɔː˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pɔː˧.nɔː˧.fɔː˩˩˦/",
+    "source": "manual"
   },
   "ปณศ.": {
-    "ipa": "/pa˨˩.na˦˥.sɔː˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pɔː˧.nɔː˧.sɔː˩˩˦/",
+    "source": "manual"
   },
   "ปณาม": {
     "ipa": "/pa˨˩.naːm˧/",
@@ -100359,9 +100351,8 @@
     "model": "claude-opus-4.6"
   },
   "พระบุรพกษัตริยาธิราช": {
-    "ipa": "/pʰra˦˥.bu˨˩.rop̚˨˩.pa˨˩.ka˨˩.sat̚˨˩.tri˨˩.jaː˧.tʰi˦˥.raːt̚˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰra˦˥.bu˨˩.ra˦˥.pʰa˦˥.ka˨˩.sat̚˨˩.tri˨˩.jaː˧.tʰi˦˥.raːt̚˥˩/",
+    "source": "manual"
   },
   "พระบุรพกษัตริยาธิราชเจ้า": {
     "ipa": "/pʰra˦˥.bu˨˩.rop̚˨˩.pa˨˩.ka˨˩.sat̚˨˩.tri˨˩.jaː˧.tʰi˦˥.raːt̚˥˩.t͡ɕaːw˥˩/",
@@ -102685,9 +102676,8 @@
     "model": "claude-opus-4.6"
   },
   "พสวท.": {
-    "ipa": "/pʰɔː˧.sɔː˧.wɔː˧.tʰɔː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰɔː˧.sɔː˩˩˦.wɔː˧.tʰɔː˧/",
+    "source": "manual"
   },
   "พสุ": {
     "ipa": "/pʰa˦˥.suʔ˨˩/",
@@ -110577,9 +110567,8 @@
     "model": "claude-opus-4.6"
   },
   "มรภ.": {
-    "ipa": "/mɔː˧.ra˦˥.pʰɔː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/mɔː˧.rɔː˧.pʰɔː˧/",
+    "source": "manual"
   },
   "มรรค": {
     "ipa": "/mak̚˦˥/",
@@ -120710,9 +120699,8 @@
     "model": "claude-opus-4.6"
   },
   "ร.ย.ส.ท.": {
-    "ipa": "/rɔː˧.jɔː˧.sɔː˧.tʰɔː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/rɔː˧.jɔː˧.sɔː˩˩˦.tʰɔː˧/",
+    "source": "manual"
   },
   "ร.ร.": {
     "ipa": "/rɔː˧.rɔː˧/",
@@ -129476,9 +129464,8 @@
     "model": "claude-opus-4.6"
   },
   "ลส.ชบ.": {
-    "ipa": "/lɔː˧.sɔː˧.t͡ɕʰɔː˧.bɔː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/lɔː˧.sɔː˩˩˦.t͡ɕʰɔː˧.bɔː˧/",
+    "source": "manual"
   },
   "ลหุ": {
     "ipa": "/la˦˥.huʔ˨˩/",
@@ -139372,7 +139359,7 @@
     "source": "manual"
   },
   "วิศวกรรมแหล่งน้ำ": {
-    "ipa": "/wi˦˥.sa˨˩.wa˨˩.kam˧.lɛŋ˨˩.naːm˦˥/",
+    "ipa": "/wit̚˦˥.sa˨˩.wa˦˥.kam˧.lɛŋ˨˩.naːm˦˥/",
     "source": "manual"
   },
   "วิศวกรรมโยธา": {
@@ -141059,9 +141046,8 @@
     "source": "wiktionary"
   },
   "ศศ.ม.": {
-    "ipa": "/sɔːt̚˨˩.sa˨˩.mɔː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sɔː˩˩˦.sɔː˩˩˦.mɔː˧/",
+    "source": "manual"
   },
   "ศศธร": {
     "ipa": "/sa˨˩.sa˨˩.tʰɔːn˧/",
@@ -142917,9 +142903,8 @@
     "model": "claude-opus-4.6"
   },
   "สขช.": {
-    "ipa": "/sɔː˩˩˦.kʰɔː˧.t͡ɕʰɔː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sɔː˩˩˦.kʰɔː˩˩˦.t͡ɕʰɔː˧/",
+    "source": "manual"
   },
   "สขะ": {
     "ipa": "/sa˨˩.kʰaʔ˨˩/",
@@ -144516,9 +144501,8 @@
     "model": "claude-opus-4.6"
   },
   "สปสช.": {
-    "ipa": "/sɔː˩˩˦.pɔː˧.sɔː˩˩˦.t͡ɕʰɔː˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sɔː˩˩˦.pɔː˧.sɔː˩˩˦.t͡ɕʰɔː˧/",
+    "source": "manual"
   },
   "สปอ.": {
     "ipa": "/sɔː˩˩˦.pɔː˧.ʔɔː˧/",
@@ -144637,9 +144621,8 @@
     "source": "wiktionary"
   },
   "สพช.": {
-    "ipa": "/sɔː˩˩˦.pʰɔː˧.t͡ɕʰɔː˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sɔː˩˩˦.pʰɔː˧.t͡ɕʰɔː˧/",
+    "source": "manual"
   },
   "สพท.": {
     "ipa": "/sɔː˩˩˦.pʰɔː˧.tʰɔː˧/",
@@ -308520,8 +308503,8 @@
     "source": "wiktionary"
   },
   "สกอ.": {
-    "ipa": "/mɔː˧.rɔː˧.nɔː˧/",
-    "source": "wiktionary"
+    "ipa": "/sɔː˩˩˦.kɔː˧.ʔɔː˧/",
+    "source": "manual"
   },
   "มจษ.": {
     "ipa": "/mɔː˧.t͡ɕɔː˧.sɔː˩˩˦/",
@@ -308533,10 +308516,6 @@
   },
   "มบส.": {
     "ipa": "/mɔː˧.bɔː˧.sɔː˩˩˦/",
-    "source": "wiktionary"
-  },
-  "มรภ.อย.": {
-    "ipa": "/mɔː˧.rɔː˧.pʰɔː˧.ʔɔː˧.jɔː˧/",
     "source": "wiktionary"
   },
   "มรภท.": {
