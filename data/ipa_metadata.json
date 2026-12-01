@@ -5227,9 +5227,8 @@
     "model": "claude-opus-4.6"
   },
   "กระแด็ก": {
-    "ipa": "/kra˨˩.dek̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kra˨˩.dɛk̚˨˩/",
+    "source": "manual"
   },
   "กระแด็ก ๆ": {
     "ipa": "/kra˨˩.dɛk̚˨˩.kra˨˩.dɛk̚˨˩/",
@@ -104580,9 +104579,8 @@
     "source": "manual"
   },
   "พิจยะ": {
-    "ipa": "/pʰit̚˦˥.t͡ɕa˨˩.jaʔ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰit̚˦˥.t͡ɕa˨˩.ja˦˥/",
+    "source": "manual"
   },
   "พิจล": {
     "ipa": "/pʰit̚˦˥.t͡ɕon˧/",
@@ -208218,14 +208216,12 @@
     "model": "claude-opus-4.6"
   },
   "แคแกล": {
-    "ipa": "/kʰɛː˧.kleːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰɛː˧.klɛː˧/",
+    "source": "manual"
   },
   "แคแตร": {
-    "ipa": "/kʰɛː˧.treː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰɛː˧.trɛː˧/",
+    "source": "manual"
   },
   "แคแล": {
     "ipa": "/kʰɛː˧.lɛː˧/",
@@ -208773,14 +208769,12 @@
     "model": "claude-opus-4.6"
   },
   "แช็ต": {
-    "ipa": "/t͡ɕʰet̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/t͡ɕʰɛt̚˦˥/",
+    "source": "manual"
   },
   "แช็ตรูม": {
-    "ipa": "/t͡ɕʰet̚˦˥.ruːm˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/t͡ɕʰɛt̚˦˥.ruːm˧/",
+    "source": "manual"
   },
   "แช่งชัก": {
     "ipa": "/t͡ɕʰɛːŋ˥˩.t͡ɕʰak̚˦˥/",
