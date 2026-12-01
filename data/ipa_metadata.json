@@ -790,9 +790,8 @@
     "model": "claude-opus-4.6"
   },
   "กรมการปกครอง": {
-    "ipa": "/krom˧.kaːn˧.pok̚˨˩.krɔːŋ˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/krom˧.kaːn˧.pok̚˨˩.kʰrɔːŋ˧/",
+    "source": "manual"
   },
   "กรมการประกันภัย": {
     "ipa": "/krom˧.kaːn˧.pra˨˩.kan˧.pʰaj˧/",
@@ -14003,9 +14002,8 @@
     "source": "wiktionary"
   },
   "การหนังสือพิมพ์": {
-    "ipa": "/kaːn˧.na˩˩˦.ŋɯː˩˩˦.pʰim˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kaːn˧.naŋ˩˩˦.sɯː˩˩˦.pʰim˧/",
+    "source": "manual"
   },
   "การหมกมุ่น": {
     "ipa": "/kaːn˧.mok̚˨˩.mun˥˩/",
@@ -29756,9 +29754,8 @@
     "model": "claude-opus-4.6"
   },
   "ความหึงหวง": {
-    "ipa": "/kʰwaːm˧.hɯŋ˩˩˦.wua̯ŋ˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kʰwaːm˧.hɯŋ˩˩˦.hua̯ŋ˩˩˦/",
+    "source": "manual"
   },
   "ความห่วงใย": {
     "ipa": "/kʰwaːm˧.hua̯ŋ˨˩.jaj˧/",
@@ -58705,9 +58702,8 @@
     "model": "claude-opus-4.6"
   },
   "ตาลปัตรบังเพลิง": {
-    "ipa": "/taːn˧.la˦˥.pat̚˨˩.baŋ˧.pʰlɤːŋ˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/taː˧.la˦˥.pat̚˨˩.baŋ˧.pʰlɤːŋ˧/",
+    "source": "manual"
   },
   "ตาลปัตรฤๅษี": {
     "ipa": "/taːn˧.la˦˥.pat̚˨˩.rɯː˧.siː˩˩˦/",
@@ -64552,9 +64548,8 @@
     "source": "wiktionary"
   },
   "ทรัพยสิทธิ์": {
-    "ipa": "/tʰrap̚˦˥.pʰa˦˥.ja˦˥.sit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sap̚˦˥.pʰa˦˥.ja˦˥.sit̚˨˩/",
+    "source": "manual"
   },
   "ทรัพยากรธรณี": {
     "ipa": "/sap̚˦˥.pʰa˦˥.jaː˧.kɔːn˧.tʰɔː˧.ra˦˥.niː˧/",
@@ -76825,7 +76820,7 @@
     "source": "manual"
   },
   "นเรศวร์ชนช้าง": {
-    "ipa": "/na˦˥.reːt̚˥˩.t͡ɕon˧.t͡ɕʰaːŋ˦˥/",
+    "ipa": "/na˦˥.reːt̚˥˩.t͡ɕʰon˧.t͡ɕʰaːŋ˦˥/",
     "source": "manual"
   },
   "นเรศูร": {
@@ -76857,7 +76852,7 @@
     "source": "wiktionary"
   },
   "นโรดมสีหนุ": {
-    "ipa": "/na˦˥.roːt̚˨˩.dom˧.siː˩˩˦.ha˨˩.nuʔ˦˥/",
+    "ipa": "/na˦˥.roː˧.dom˧.siː˩˩˦.ha˨˩.nuʔ˦˥/",
     "source": "manual"
   },
   "น็อกเอาต์": {
@@ -79130,9 +79125,8 @@
     "model": "claude-opus-4.6"
   },
   "บริษัทหลักทรัพย์": {
-    "ipa": "/bɔː˧.ri˦˥.sat̚˨˩.lak̚˨˩.t͡ɕʰap̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/bɔː˧.ri˦˥.sat̚˨˩.lak̚˨˩.sap̚˦˥/",
+    "source": "manual"
   },
   "บริษัทฯ": {
     "ipa": "/bɔː˧.ri˦˥.sat̚˨˩/",
@@ -82435,9 +82429,8 @@
     "source": "wiktionary"
   },
   "บุริมสิทธิพิเศษ": {
-    "ipa": "/bu˨˩.rim˧.sit̚˨˩.tʰi˦˥.pʰi˦˥.seːt̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/bu˨˩.rim˧.ma˦˥.sit̚˨˩.pʰi˦˥.seːt̚˨˩/",
+    "source": "manual"
   },
   "บุริมสิทธิสามัญ": {
     "ipa": "/bu˨˩.rim˧.sit̚˨˩.tʰi˦˥.saː˩˩˦.man˧/",
@@ -87743,9 +87736,8 @@
     "model": "claude-opus-4.6"
   },
   "ปลัดกระทรวง": {
-    "ipa": "/pla˨˩.lat̚˨˩.kra˨˩.sua̯ŋ˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pa˨˩.lat̚˨˩.kra˨˩.sua̯ŋ˧/",
+    "source": "manual"
   },
   "ปลัดอำเภอ": {
     "ipa": "/pla˨˩.lat̚˨˩.ʔam˧.pʰɤː˧/",
@@ -126825,9 +126817,8 @@
     "source": "manual"
   },
   "รูปธรรมนามธรรม": {
-    "ipa": "/ruːp̚˥˩.pʰa˦˥.tʰam˧.naːm˧.ma˦˥.tʰam˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ruːp̚˥˩.pa˨˩.tʰam˧.naːm˧.ma˦˥.tʰam˧/",
+    "source": "manual"
   },
   "รูปบูชา": {
     "ipa": "/ruːp̚˥˩.buː˧.t͡ɕʰaː˧/",
@@ -127975,9 +127966,8 @@
     "model": "claude-opus-4.6"
   },
   "ร้องกระจองอแง": {
-    "ipa": "/rɔːŋ˦˥.kra˨˩.t͡ɕɔːŋ˧.ʔɔː˧.ŋɛː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/rɔːŋ˦˥.kra˨˩.t͡ɕɔː˧.ŋɔː˧.ŋɛː˧/",
+    "source": "manual"
   },
   "ร้องขอ": {
     "ipa": "/rɔːŋ˦˥.kʰɔː˩˩˦/",
@@ -139370,7 +139360,7 @@
     "source": "manual"
   },
   "วิศวกรรมอุตสาหการ": {
-    "ipa": "/wit̚˦˥.sa˨˩.wa˦˥.kam˧.ʔut̚˨˩.sa˨˩.haː˩˩˦.kaːn˧/",
+    "ipa": "/wit̚˦˥.sa˨˩.wa˦˥.kam˧.ʔut̚˨˩.saː˩˩˦.ha˨˩.kaːn˧/",
     "source": "manual"
   },
   "วิศวกรรมเคมี": {
@@ -139398,7 +139388,7 @@
     "source": "manual"
   },
   "วิศวกรอุตสาหการ": {
-    "ipa": "/wit̚˦˥.sa˨˩.wa˦˥.kɔːn˧.ʔut̚˨˩.sa˨˩.haː˩˩˦.kaːn˧/",
+    "ipa": "/wit̚˦˥.sa˨˩.wa˦˥.kɔːn˧.ʔut̚˨˩.saː˩˩˦.ha˨˩.kaːn˧/",
     "source": "manual"
   },
   "วิศวกรเหมือนแร่": {
@@ -139418,9 +139408,8 @@
     "source": "wiktionary"
   },
   "วิศวเคมี": {
-    "ipa": "/wi˦˥.sa˨˩.wa˨˩.kʰeː˧.miː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/wit̚˦˥.sa˨˩.wa˦˥.kʰeː˧.miː˧/",
+    "source": "manual"
   },
   "วิศัลย์": {
     "ipa": "/wi˦˥.san˩˩˦/",
@@ -167303,18 +167292,16 @@
     "model": "claude-opus-4.6"
   },
   "อนุชิต": {
-    "ipa": "/ʔa˨˩.nuk̚˦˥.t͡ɕʰit̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔa˨˩.nuʔ˦˥.t͡ɕʰit̚˦˥/",
+    "source": "manual"
   },
   "อนุตร": {
     "ipa": "/ʔa˨˩.nut̚˦˥.ta˨˩.ra˦˥/",
     "source": "manual"
   },
   "อนุบท": {
-    "ipa": "/ʔa˨˩.nuk̚˦˥.bot̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔa˨˩.nuʔ˦˥.bot̚˨˩/",
+    "source": "manual"
   },
   "อนุปริญญา": {
     "ipa": "/ʔa˨˩.nu˦˥.pa˨˩.rin˧.jaː˧/",
@@ -167329,19 +167316,16 @@
     "source": "manual"
   },
   "อนุพงศ์": {
-    "ipa": "/ʔa˨˩.nuk̚˦˥.pʰoŋ˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔa˨˩.nuʔ˦˥.pʰoŋ˧/",
+    "source": "manual"
   },
   "อนุพัทธ์": {
-    "ipa": "/ʔa˨˩.nuk̚˦˥.pʰat̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔa˨˩.nuʔ˦˥.pʰat̚˦˥/",
+    "source": "manual"
   },
   "อนุพันธ์": {
-    "ipa": "/ʔa˨˩.nuk̚˦˥.pʰan˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔa˨˩.nuʔ˦˥.pʰan˧/",
+    "source": "manual"
   },
   "อนุภรรยา": {
     "ipa": "/ʔa˨˩.nu˦˥.pʰan˧.jaː˧/",
@@ -167352,9 +167336,8 @@
     "source": "wiktionary"
   },
   "อนุภาษ": {
-    "ipa": "/ʔa˨˩.nuk̚˦˥.pʰaːt̚˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔa˨˩.nuʔ˦˥.pʰaːt̚˥˩/",
+    "source": "manual"
   },
   "อนุมาตรา": {
     "ipa": "/ʔa˨˩.nuk̚˦˥.maːt̚˨˩.traː˧/",
@@ -172577,7 +172560,7 @@
     "model": "claude-opus-4.6"
   },
   "อาธรรมิก": {
-    "ipa": "/ʔaː˧.tʰan˧.mik̚˦˥/",
+    "ipa": "/ʔaː˧.tʰam˧.mik̚˦˥/",
     "source": "manual"
   },
   "อาธรรมึก": {
@@ -173112,9 +173095,8 @@
     "model": "claude-opus-4.6"
   },
   "อาราธนาธรรม": {
-    "ipa": "/ʔaː˧.raː˧.tʰa˦˥.naː˧.tʰam˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔaː˧.raːt̚˥˩.tʰa˦˥.naː˧.tʰam˧/",
+    "source": "manual"
   },
   "อาราธนาพระปริตร": {
     "ipa": "/ʔaː˧.raːt̚˥˩.tʰa˦˥.naː˧.pʰra˦˥.pa˨˩.rit̚˨˩/",
@@ -200830,9 +200812,8 @@
     "model": "claude-opus-4.6"
   },
   "เสนาพยุห์": {
-    "ipa": "/sa˨˩.naː˧.pʰa˦˥.juʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/seː˩˩˦.naː˧.pʰa˦˥.juʔ˦˥/",
+    "source": "manual"
   },
   "เสนาพยูห์": {
     "ipa": "/sa˨˩.naː˧.pʰa˦˥.juː˧/",
@@ -201354,9 +201335,8 @@
     "source": "manual"
   },
   "เสาวนะ": {
-    "ipa": "/sa˨˩.waː˧.naʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/saw˩˩˦.wa˦˥.naʔ˦˥/",
+    "source": "manual"
   },
   "เสาวนา": {
     "ipa": "/saw˩˩˦.wa˦˥.naː˧/",
@@ -219583,19 +219563,16 @@
     "source": "wiktionary"
   },
   "โภชนบำบัด": {
-    "ipa": "/pʰoːt̚˥˩.t͡ɕʰa˦˥.na˦˥.bam˧.bat̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰoː˧.t͡ɕʰa˦˥.na˦˥.bam˧.bat̚˨˩/",
+    "source": "manual"
   },
   "โภชนวิทยา": {
-    "ipa": "/pʰoːt̚˥˩.t͡ɕʰa˦˥.na˦˥.wit̚˦˥.tʰa˦˥.jaː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰoː˧.t͡ɕʰa˦˥.na˦˥.wit̚˦˥.tʰa˦˥.jaː˧/",
+    "source": "manual"
   },
   "โภชนศาสตร์": {
-    "ipa": "/pʰoːt̚˥˩.t͡ɕʰa˦˥.na˦˥.saːt̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰoː˧.t͡ɕʰa˦˥.na˦˥.saːt̚˨˩/",
+    "source": "manual"
   },
   "โภชนะห้า": {
     "ipa": "/pʰoː˧.t͡ɕʰa˦˥.na˦˥.haː˥˩/",
@@ -219612,9 +219589,8 @@
     "model": "claude-opus-4.6"
   },
   "โภชนเวชศาสตร์": {
-    "ipa": "/pʰoːt̚˥˩.t͡ɕʰa˦˥.na˦˥.weːt̚˥˩.t͡ɕʰa˦˥.saːt̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pʰoː˧.t͡ɕʰa˦˥.na˦˥.weːt̚˥˩.t͡ɕʰa˦˥.saːt̚˨˩/",
+    "source": "manual"
   },
   "โภชย์": {
     "ipa": "/pʰoːt̚˥˩/",
@@ -242936,10 +242912,8 @@
     "pos": "noun"
   },
   "รามาธิบดี": {
-    "ipa": "/raː˧.maː˧.tʰip̚˦˥.bɔː˧.diː˧/",
-    "source": "wiktionary",
-    "pos": "name",
-    "origin": "pali-sanskrit"
+    "ipa": "/raː˧.maː˧.tʰi˦˥.bɔː˧.diː˧/",
+    "source": "manual"
   },
   "ปอดบวม": {
     "ipa": "/pɔːt̚˨˩.bua̯m˧/",
@@ -280612,9 +280586,8 @@
     "pos": "noun"
   },
   "ความหวั่นไหว": {
-    "ipa": "/kʰwaːm˧.hwan˨˩.waj˩˩˦/",
-    "source": "wiktionary",
-    "pos": "noun"
+    "ipa": "/kʰwaːm˧.wan˨˩.waj˩˩˦/",
+    "source": "manual"
   },
   "ความร้อนรน": {
     "ipa": "/kʰwaːm˧.rɔːn˦˥.ron˧/",
@@ -290694,10 +290667,8 @@
     "origin": "pali-sanskrit"
   },
   "บุรพผลคุนี": {
-    "ipa": "/pu˨˩.ra˦˥.pʰa˦˥.pʰon˩˩˦.la˦˥.kʰu˦˥.niː˧/",
-    "source": "wiktionary",
-    "pos": "name",
-    "origin": "pali-sanskrit"
+    "ipa": "/bu˨˩.ra˦˥.pʰa˦˥.pʰon˩˩˦.la˦˥.kʰu˦˥.niː˧/",
+    "source": "manual"
   },
   "อุตรผลคุนี": {
     "ipa": "/ʔut̚˨˩.ta˨˩.ra˦˥.pʰon˩˩˦.la˦˥.kʰu˦˥.niː˧/",
@@ -300930,12 +300901,6 @@
     "pos": "verb",
     "origin": "chinese"
   },
-  "โหราธิบดี": {
-    "ipa": "/hoː˩˩˦.raː˧.tʰip̚˦˥.bɔː˧.diː˧/",
-    "source": "wiktionary",
-    "pos": "name",
-    "origin": "pali-sanskrit"
-  },
   "รดับ": {
     "ipa": "/ra˦˥.dap̚˨˩/",
     "source": "wiktionary",
@@ -302690,11 +302655,6 @@
     "ipa": "/ʔik̚˦˥.kluː˧/",
     "source": "manual"
   },
-  "ผลิตภัณฑ์นม": {
-    "ipa": "/pʰa˨˩.lit̚˨˩.tʰa˦˥.pʰan˧.nom˧/",
-    "source": "wiktionary",
-    "pos": "noun"
-  },
   "ต่อมไพเนียล": {
     "ipa": "/tɔm˨˩.pʰaj˧.nia̯w˥˩/",
     "source": "manual"
@@ -303427,11 +303387,6 @@
     "ipa": "/maj˦˥/",
     "source": "wiktionary",
     "pos": "particle"
-  },
-  "เกล็ดเลือดน้อย": {
-    "ipa": "/kret̚˨˩.lɯa̯t̚˥˩.nɔːj˦˥/",
-    "source": "wiktionary",
-    "pos": "noun"
   },
   "ไลลัก": {
     "ipa": "/laj˧.lak̚˦˥/",
@@ -311517,10 +311472,6 @@
   },
   "วัดกัลยาณ์": {
     "ipa": "/wat̚˦˥.kan˧.la˦˥.jaː˧/",
-    "source": "wiktionary"
-  },
-  "อรุณอมรินทร์": {
-    "ipa": "/ʔa˨˩.run˧.ʔam˧.ma˦˥.rin˧/",
     "source": "wiktionary"
   },
   "บางโคล่": {
