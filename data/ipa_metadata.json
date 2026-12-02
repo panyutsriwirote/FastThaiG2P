@@ -1317,8 +1317,8 @@
     "model": "claude-opus-4.6"
   },
   "กรรตุ": {
-    "ipa": "/kan˧.tuʔ˨˩/",
-    "source": "wiktionary"
+    "ipa": "/kat̚˨˩/",
+    "source": "manual"
   },
   "กรรตุวาจก": {
     "ipa": "/kat̚˨˩.tu˨˩.waː˧.t͡ɕok̚˨˩/",
@@ -1616,9 +1616,8 @@
     "model": "claude-opus-4.6"
   },
   "กรสาปน์": {
-    "ipa": "/kɔːn˧.ra˦˥.saːp̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/kra˨˩.saːp̚˨˩/",
+    "source": "manual"
   },
   "กรสุทธิ์": {
     "ipa": "/ka˨˩.ra˦˥.sut̚˨˩/",
@@ -113202,12 +113201,11 @@
     "model": "claude-opus-4.6"
   },
   "มาคสิร": {
-    "ipa": "/maːk̚˦˥.si˨˩.ra˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/maː˧.kʰa˦˥.si˨˩.ra˦˥/",
+    "source": "manual"
   },
   "มาคสิระ": {
-    "ipa": "/maːk̚˥˩.si˨˩.raʔ˦˥/",
+    "ipa": "/maː˧.kʰa˦˥.si˨˩.ra˦˥/",
     "source": "manual"
   },
   "มาคุ": {
@@ -126801,9 +126799,8 @@
     "source": "manual"
   },
   "รูปพรหม": {
-    "ipa": "/ruːp̚˥˩.pʰrom˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ruːp̚˥˩.pa˨˩.pʰrom˧/",
+    "source": "manual"
   },
   "รูปภพ": {
     "ipa": "/ruːp̚˥˩.pa˨˩.pʰop̚˦˥/",
@@ -135978,9 +135975,8 @@
     "source": "manual"
   },
   "วัคคีย์": {
-    "ipa": "/wak̚˦˥.kiː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/wak̚˦˥.kʰiː˧/",
+    "source": "manual"
   },
   "วัคคุ": {
     "ipa": "/wak̚˦˥.kʰuʔ˦˥/",
@@ -170151,9 +170147,8 @@
     "source": "wiktionary"
   },
   "อะลุ้มอล่วย": {
-    "ipa": "/ʔa˨˩.lum˦˥.ʔa˨˩.lua̯j˥˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔa˨˩.lum˦˥.ʔa˨˩.lua̯j˨˩/",
+    "source": "manual"
   },
   "อะลูมินา": {
     "ipa": "/ʔa˨˩.luː˧.mi˦˥.naː˥˩/",
@@ -172652,9 +172647,8 @@
     "model": "claude-opus-4.6"
   },
   "อาปณะ": {
-    "ipa": "/ʔaː˧.pa˨˩.naʔ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔaː˧.pa˨˩.na˦˥/",
+    "source": "manual"
   },
   "อาปะ": {
     "ipa": "/ʔaː˧.paʔ˨˩/",
@@ -174145,19 +174139,16 @@
     "model": "claude-opus-4.6"
   },
   "อินทรียญาณ": {
-    "ipa": "/ʔin˧.tʰriː˧.ja˦˥.jaːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔin˧.siː˧.ja˦˥.jaːn˧/",
+    "source": "manual"
   },
   "อินทรียสังวร": {
-    "ipa": "/ʔin˧.tʰriː˧.ja˦˥.saŋ˩˩˦.wɔːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔin˧.siː˧.ja˦˥.saŋ˩˩˦.wɔːn˧/",
+    "source": "manual"
   },
   "อินทรียโคจร": {
-    "ipa": "/ʔin˧.tʰriː˧.ja˦˥.kʰoː˧.t͡ɕɔːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔin˧.siː˧.ja˦˥.kʰoː˧.t͡ɕɔːn˧/",
+    "source": "manual"
   },
   "อินทร์บุรี": {
     "ipa": "/ʔin˧.bu˨˩.riː˧/",
@@ -175772,9 +175763,8 @@
     "source": "manual"
   },
   "อุตดม": {
-    "ipa": "/ʔut̚˨˩.ta˨˩.dom˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔut̚˨˩.dom˧/",
+    "source": "manual"
   },
   "อุตดร": {
     "ipa": "/ʔut̚˨˩.dɔːn˧/",
@@ -309535,10 +309525,6 @@
   },
   "อรรธตัตสมะ": {
     "ipa": "/ʔat̚˨˩.tʰa˦˥.tat̚˨˩.sa˨˩.maʔ˦˥/",
-    "source": "wiktionary"
-  },
-  "เบญจวัคคีย์": {
-    "ipa": "/beːn˧.t͡ɕa˨˩.wak̚˦˥.kʰiː˧/",
     "source": "wiktionary"
   },
   "เหตุผลนิยม": {
