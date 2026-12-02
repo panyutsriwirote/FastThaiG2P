@@ -44708,9 +44708,8 @@
     "model": "claude-opus-4.6"
   },
   "ชาตสระ": {
-    "ipa": "/t͡ɕʰaːt̚˥˩.ta˨˩.saʔ˨˩.raʔ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/t͡ɕʰaː˧.ta˨˩.sa˨˩/",
+    "source": "manual"
   },
   "ชาตะ": {
     "ipa": "/t͡ɕʰaː˧.taʔ˨˩/",
@@ -71541,9 +71540,8 @@
     "model": "claude-opus-4.6"
   },
   "ธรรมสามิสร": {
-    "ipa": "/tʰam˧.ma˦˥.saː˩˩˦.mit̚˦˥.sɔːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/tʰam˧.ma˦˥.saː˩˩˦.mit̚˦˥/",
+    "source": "manual"
   },
   "ธรรมสามี": {
     "ipa": "/tʰam˧.ma˦˥.saː˩˩˦.miː˧/",
@@ -150007,9 +150005,8 @@
     "model": "claude-opus-4.6"
   },
   "สัปดสดก": {
-    "ipa": "/sap̚˨˩.pa˨˩.da˨˩.sa˨˩.dok̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sap̚˨˩.da˨˩.sa˨˩.dok̚˨˩/",
+    "source": "manual"
   },
   "สัปดาหะ": {
     "ipa": "/sap̚˨˩.daː˧.haʔ˨˩/",
@@ -161574,9 +161571,8 @@
     "source": "manual"
   },
   "หรัสวมูรดี": {
-    "ipa": "/rat̚˨˩.sa˨˩.waʔ˦˥.muːn˧.diː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ha˨˩.rat̚˦˥.sa˨˩.wa˦˥.muː˧.ra˦˥.diː˧/",
+    "source": "manual"
   },
   "หรัสวางค์": {
     "ipa": "/ha˨˩.rat̚˦˥.sa˨˩.waːŋ˧/",
@@ -170719,9 +170715,8 @@
     "source": "wiktionary"
   },
   "อัญเดียรถีย์": {
-    "ipa": "/ʔan˧.dia̯n˧.tʰiː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔan˧.ja˦˥.dia̯˧.ra˦˥.tʰiː˩˩˦/",
+    "source": "manual"
   },
   "อัฏ": {
     "ipa": "/ʔat̚˨˩.ta˨˩/",
