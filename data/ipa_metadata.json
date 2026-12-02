@@ -6948,18 +6948,16 @@
     "source": "wiktionary"
   },
   "กลัมพก": {
-    "ipa": "/klam˧.pʰok̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ka˨˩.lam˧.pʰok̚˦˥/",
+    "source": "manual"
   },
   "กลัมพร": {
     "ipa": "/ka˨˩.lam˧.pʰɔːn˧/",
     "source": "manual"
   },
   "กลัมพัก": {
-    "ipa": "/klam˧.pʰak̚˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ka˨˩.lam˧.pʰak̚˦˥/",
+    "source": "manual"
   },
   "กลัวน้ำ": {
     "ipa": "/klua̯˧.naːm˦˥/",
@@ -69680,9 +69678,8 @@
     "source": "wiktionary"
   },
   "ทุตวิลัมพิตมาลา": {
-    "ipa": "/tʰut̚˦˥.wi˦˥.lam˧.pʰit̚˦˥.maː˧.laː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/tʰu˦˥.ta˨˩.wi˦˥.lam˧.pʰi˦˥.ta˨˩.maː˧.laː˧/",
+    "source": "manual"
   },
   "ทุติย": {
     "ipa": "/tʰu˦˥.ti˨˩.ja˦˥/",
@@ -86617,9 +86614,8 @@
     "source": "wiktionary"
   },
   "ปรักมะ": {
-    "ipa": "/prak̚˨˩.maʔ˦˥/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pa˨˩.rak̚˦˥.ka˨˩.maʔ˦˥/",
+    "source": "manual"
   },
   "ปรัง": {
     "ipa": "/praŋ˧/",
