@@ -145458,9 +145458,8 @@
     "model": "claude-opus-4.6"
   },
   "สมุจเฉทปหาน": {
-    "ipa": "/sa˨˩.mut̚˨˩.t͡ɕʰeːt̚˨˩.pa˨˩.haːn˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.mut̚˨˩.t͡ɕʰeːt̚˨˩.tʰa˦˥.pa˨˩.haːn˩˩˦/",
+    "source": "manual"
   },
   "สมุฏฐาน": {
     "ipa": "/sa˨˩.mut̚˨˩.tʰaːn˩˩˦/",
@@ -149142,7 +149141,7 @@
     "source": "wiktionary"
   },
   "สังเวชนียสถาน": {
-    "ipa": "/saŋ˩˩˦.weːt̚˥˩.t͡ɕʰa˦˥.niː˧.ja˦˥.sa˨˩.tʰaːn˩˩˦/",
+    "ipa": "/saŋ˩˩˦.weː˧.t͡ɕʰa˦˥.niː˧.ja˦˥.sa˨˩.tʰaːn˩˩˦/",
     "source": "manual"
   },
   "สังโขภ": {
@@ -149660,9 +149659,8 @@
     "model": "claude-opus-4.6"
   },
   "สัตสดก": {
-    "ipa": "/sat̚˨˩.sa˨˩.dok̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sat̚˨˩.ta˨˩.sa˨˩.dok̚˨˩/",
+    "source": "manual"
   },
   "สัตหีบ": {
     "ipa": "/sat̚˨˩.ta˨˩.hiːp̚˨˩/",
@@ -166978,14 +166976,12 @@
     "model": "claude-opus-4.6"
   },
   "อนัญคติ": {
-    "ipa": "/ʔa˨˩.nan˧.kʰa˦˥.tiʔ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔa˨˩.nan˧.ja˦˥.kʰa˦˥.ti˨˩/",
+    "source": "manual"
   },
   "อนัญสาธารณ์": {
-    "ipa": "/ʔa˨˩.nan˧.saː˩˩˦.tʰaːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔa˨˩.nan˧.ja˦˥.saː˩˩˦.tʰaːn˧/",
+    "source": "manual"
   },
   "อนัตถ": {
     "ipa": "/ʔa˨˩.nat̚˦˥.tʰaʔ˨˩/",
@@ -169202,9 +169198,8 @@
     "source": "wiktionary"
   },
   "อสุภกรรมฐาน": {
-    "ipa": "/ʔa˨˩.suʔ˨˩.pʰa˦˥.kam˧.ma˦˥.tʰaːn˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔa˨˩.sup̚˨˩.pʰa˦˥.kam˧.ma˦˥.tʰaːn˩˩˦/",
+    "source": "manual"
   },
   "อสุภสัญญา": {
     "ipa": "/ʔa˨˩.suʔ˨˩.pʰa˦˥.san˩˩˦.jaː˧/",
