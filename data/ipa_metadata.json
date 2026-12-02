@@ -82324,9 +82324,8 @@
     "model": "claude-opus-4.6"
   },
   "บุพพาสาฬหะ": {
-    "ipa": "/bup̚˨˩.pʰaː˧.saː˩˩˦.la˦˥.haʔ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/bup̚˨˩.pʰaː˧.saːn˩˩˦.la˦˥.ha˨˩/",
+    "source": "manual"
   },
   "บุพภาค": {
     "ipa": "/bup̚˨˩.pʰa˦˥.pʰaːk̚˥˩/",
@@ -87013,9 +87012,8 @@
     "model": "claude-opus-4.6"
   },
   "ปริต": {
-    "ipa": "/pa˨˩.rit̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/pa˨˩.rit̚˦˥/",
+    "source": "manual"
   },
   "ปริตตะ": {
     "ipa": "/pa˨˩.rit̚˦˥.ta˨˩.taʔ˨˩/",
@@ -136002,9 +136000,8 @@
     "model": "claude-opus-4.6"
   },
   "วัคคิยะ": {
-    "ipa": "/wak̚˦˥.ki˦˥.jaʔ˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/wak̚˦˥.kʰi˦˥.ja˦˥/",
+    "source": "manual"
   },
   "วัคคีย์": {
     "ipa": "/wak̚˦˥.kiː˧/",
@@ -145050,9 +145047,8 @@
     "source": "wiktionary"
   },
   "สมร": {
-    "ipa": "/sa˨˩.mɔːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.mɔːn˩˩˦/",
+    "source": "manual"
   },
   "สมรด": {
     "ipa": "/som˩˩˦.rot̚˦˥/",
@@ -145060,9 +145056,8 @@
     "model": "claude-opus-4.6"
   },
   "สมรรถ": {
-    "ipa": "/sa˨˩.mat̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sa˨˩.mat̚˦˥/",
+    "source": "manual"
   },
   "สมรรถภาพทางกาย": {
     "ipa": "/sa˨˩.mat̚˦˥.tʰa˨˩.pʰaːp̚˥˩.tʰaːŋ˧.kaːj˧/",
@@ -177012,9 +177007,8 @@
     "model": "claude-opus-4.6"
   },
   "อเจลก": {
-    "ipa": "/ʔa˨˩.t͡ɕeː˧.lok̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔa˨˩.t͡ɕeː˧.lok̚˦˥/",
+    "source": "manual"
   },
   "อเจละ": {
     "ipa": "/ʔa˨˩.t͡ɕeː˧.laʔ˦˥/",
