@@ -78,7 +78,7 @@ THAI_CODAS = sorted({
     "w",        "j",
     # Only in foreign loanwords. No /l/: Thai speakers say a final English /l/ as /w/ or /n/ (เซลล์ /sew˧/,
     # บิลเลียด /bin˧.lia̯t̚˥˩/), so Wiktionary's /l/ codas are rejected here and corrected in the manual overrides.
-    "f", "s", "s̚", "t͡ɕʰ",
+    "f", "s", "t͡ɕʰ",
     # A final consonant followed by /s/: ควินซ์ /kʰwins˦˥/, โรดส์ /roːt̚s˦˥/, ไซเบอร์เนติกส์ /...tik̚s˨˩/
     *(coda + "s" for coda in ("m", "n", "ŋ", "p̚", "t̚", "k̚", "w", "j")),
 }, key=len, reverse=True)
