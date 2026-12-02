@@ -50220,9 +50220,8 @@
     "model": "claude-opus-4.6"
   },
   "ดวงสมร": {
-    "ipa": "/dua̯ŋ˧.sa˨˩.mɔːn˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/dua̯ŋ˧.sa˨˩.mɔːn˩˩˦/",
+    "source": "manual"
   },
   "ดวงหทัย": {
     "ipa": "/dua̯ŋ˧.ha˨˩.tʰaj˧/",
@@ -102131,7 +102130,7 @@
     "model": "claude-opus-4.6"
   },
   "พละพลา": {
-    "ipa": "/pʰa˦˥.la˦˥.pʰla˦˥.pʰlaː˧/",
+    "ipa": "/pʰla˦˥.pʰlaː˧/",
     "source": "manual"
   },
   "พลัค": {
@@ -104722,7 +104721,7 @@
     "model": "claude-opus-4.6"
   },
   "พิธีสรงมูรธาภิเษก": {
-    "ipa": "/pʰi˦˥.tʰiː˧.soŋ˩˩˦.muːn˧.tʰaː˧.pʰi˦˥.seːk̚˨˩/",
+    "ipa": "/pʰi˦˥.tʰiː˧.soŋ˩˩˦.muː˧.ra˦˥.tʰaː˧.pʰi˦˥.seːk̚˨˩/",
     "source": "manual"
   },
   "พิธีสู่ขวัญ": {
@@ -116307,9 +116306,8 @@
     "model": "claude-opus-4.6"
   },
   "มูรธาภิเษก": {
-    "ipa": "/muːn˧.tʰaː˧.pʰi˦˥.seːk̚˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/muː˧.ra˦˥.tʰaː˧.pʰi˦˥.seːk̚˨˩/",
+    "source": "manual"
   },
   "มูลกรณี": {
     "ipa": "/muːn˧.kɔː˧.ra˦˥.niː˧/",
@@ -171484,9 +171482,8 @@
     "model": "claude-opus-4.6"
   },
   "อัปราชัย": {
-    "ipa": "/ʔap̚˨˩.raː˧.t͡ɕʰaj˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/ʔap̚˨˩.pa˨˩.raː˧.t͡ɕʰaj˧/",
+    "source": "manual"
   },
   "อัปรีย์จัญไร": {
     "ipa": "/ʔap̚˨˩.riː˧.t͡ɕan˧.raj˧/",
@@ -172506,7 +172503,7 @@
     "model": "claude-opus-4.6"
   },
   "อาธรรมิก": {
-    "ipa": "/ʔaː˧.tʰam˧.mik̚˦˥/",
+    "ipa": "/ʔaː˧.tʰan˧.mik̚˦˥/",
     "source": "manual"
   },
   "อาธรรมึก": {
@@ -213962,9 +213959,8 @@
     "model": "claude-opus-4.6"
   },
   "แสนา": {
-    "ipa": "/sa˨˩.naː˩˩˦/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/sɛː˩˩˦.naː˧/",
+    "source": "manual"
   },
   "แสนเข็ญ": {
     "ipa": "/sɛːn˩˩˦.kʰen˩˩˦/",
