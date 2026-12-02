@@ -185560,9 +185560,8 @@
     "model": "claude-opus-4.6"
   },
   "เซรา": {
-    "ipa": "/seː˧.raː˧/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/saw˧/",
+    "source": "manual"
   },
   "เซรามิค": {
     "ipa": "/seː˧.raː˧.mik̚˦˥/",
@@ -226317,9 +226316,8 @@
     "model": "claude-opus-4.6"
   },
   "ไปล่": {
-    "ipa": "/paj˧.loː˨˩/",
-    "source": "generated",
-    "model": "claude-opus-4.6"
+    "ipa": "/plaj˨˩/",
+    "source": "manual"
   },
   "ไปล่ปลิว": {
     "ipa": "/paj˧.loː˨˩.pliw˧/",
